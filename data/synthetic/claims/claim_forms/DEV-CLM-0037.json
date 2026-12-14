@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0037",
+  "claim_uuid": "ae3ab0c0-8b11-52c3-bf88-63e8a4c45234",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-012",
+  "employee_uuid": "ea1a98ee-ba21-5936-b32a-5cd489de01a8",
+  "employee_grade": "M2",
+  "department": "Product",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-22",
+  "submission_date": "2026-10-24",
+  "claimed_amount": 433.92,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0039",
+      "bill_uuid": "05ac2f0d-49a6-55e9-bc5d-b222e36b9b87",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-DEV-037",
+      "bill_date": null,
+      "bill_date_raw": "10/11/26",
+      "amount": 433.92,
+      "category": "cabs",
+      "gst_number": "07SYNTH1337F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "21:45",
+        "route": "Airport Pickup",
+        "is_airport_travel": true
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0039.txt"
+    }
+  ]
+}

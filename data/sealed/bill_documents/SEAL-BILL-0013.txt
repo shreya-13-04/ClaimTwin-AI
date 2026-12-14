@@ -1,0 +1,12 @@
+Vendor: Horizon Airport Shuttle
+Invoice Number: INV-SEAL-012
+Invoice Date: 2026-10-20
+GSTIN: 27SYNTH3743F1Z5
+Category: cabs
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Pickup Time: 14:20
+Route: Office to City Center
+Airport Travel: No
+Subtotal: ₹722.49
+GST: ₹36.12
+Total: ₹758.61

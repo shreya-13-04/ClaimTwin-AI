@@ -1,0 +1,10 @@
+*** MetroWay Fleet ***
+Bill #: INV-SEAL-013 | Date: 2026-10-18
+Tax ID (GSTIN): 29SYNTH8078F1Z5
+Service Category: CABS
+Pickup Time: 14:20
+Route: Office to City Center
+Airport Travel: No
+Subtotal: ₹828.51
+GST: ₹41.43
+Total: ₹869.94

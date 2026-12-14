@@ -1,0 +1,41 @@
+{
+  "claim_id": "SEAL-CLM-0020",
+  "claim_uuid": "1b36cc27-3c55-574d-9789-d684824ca444",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-005",
+  "employee_uuid": "03a6efca-c59d-5ec1-860d-f6cd169d5e07",
+  "employee_grade": "L2",
+  "department": "Operations",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-05",
+  "travel_end_date": "2026-10-06",
+  "submission_date": "2026-10-09",
+  "claimed_amount": 5448.05,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0021",
+      "bill_uuid": "a991c44d-7f04-55c4-a218-459d0912fe62",
+      "vendor_name": "Deccan Crest Inn",
+      "vendor_normalized": "deccan crest inn",
+      "bill_number": "INV-SEAL-020",
+      "bill_date": "2026-10-05",
+      "bill_date_raw": "2026-10-05",
+      "amount": 5448.05,
+      "category": "hotels",
+      "gst_number": "27SYNTH6283F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-05",
+        "check_out_date": "2026-10-06",
+        "nights": 1,
+        "nightly_rate": 5448.05,
+        "prior_approval_ref": null,
+        "prior_approval_status": "none"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0021.txt"
+    }
+  ]
+}

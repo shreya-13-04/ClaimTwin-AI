@@ -1,0 +1,34 @@
+{
+  "claim_id": "SEAL-CLM-0002",
+  "claim_uuid": "09a9803f-7f73-5cef-8c93-7f0625d2131f",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-002",
+  "employee_uuid": "c59cfc4f-ca94-57fd-a8b1-3ad719834466",
+  "employee_grade": "M2",
+  "department": "Sales",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-16",
+  "travel_end_date": "2026-10-19",
+  "submission_date": "2026-10-20",
+  "claimed_amount": 560.9,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0002",
+      "bill_uuid": "b8b87688-c68a-588e-a623-5bcff1051c9d",
+      "vendor_name": "Metro Food Services",
+      "vendor_normalized": "metro food services",
+      "bill_number": "INV-SEAL-002",
+      "bill_date": "2026-10-19",
+      "bill_date_raw": "2026-10-19",
+      "amount": 560.9,
+      "category": "meals",
+      "gst_number": "29SYNTH2927F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "sealed/bill_documents/SEAL-BILL-0002.txt"
+    }
+  ]
+}

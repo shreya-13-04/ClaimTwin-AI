@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0055",
+  "claim_uuid": "c5903b10-3768-510d-bfc4-747594241756",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-005",
+  "employee_uuid": "2db3a9f3-c3db-5519-845f-62bc508e2c40",
+  "employee_grade": "L3",
+  "department": "Product",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-09",
+  "travel_end_date": "2026-10-12",
+  "submission_date": "2026-10-15",
+  "claimed_amount": 1069.43,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0057",
+      "bill_uuid": "c74355de-1afe-5baa-ac94-15ec2c7f79e8",
+      "vendor_name": "InterCity Rail Booking",
+      "vendor_normalized": "intercity rail booking",
+      "bill_number": "INV-DEV-055",
+      "bill_date": "2026-10-12",
+      "bill_date_raw": "2026-10-12",
+      "amount": 1069.43,
+      "category": "trains",
+      "gst_number": "27SYNTH7636F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR5883210",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-12"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0057.txt"
+    }
+  ]
+}

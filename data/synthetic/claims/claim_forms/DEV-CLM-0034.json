@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0034",
+  "claim_uuid": "13aafc5b-21d5-5827-a500-bddf3bd6603c",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-009",
+  "employee_uuid": "f4b36184-0301-5918-b499-d440a4ce1090",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-01",
+  "travel_end_date": "2026-10-04",
+  "submission_date": "2026-10-06",
+  "claimed_amount": 557.8,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0036",
+      "bill_uuid": "e76fd124-0c21-5b5a-a2fb-af8e13b054f4",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-DEV-034",
+      "bill_date": "2026-10-02",
+      "bill_date_raw": "2026-10-02",
+      "amount": 557.8,
+      "category": "cabs",
+      "gst_number": "29SYNTH8714F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": null,
+        "route": "Local client visit",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0036.txt"
+    }
+  ]
+}

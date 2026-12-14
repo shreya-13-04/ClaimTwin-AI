@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0009",
+  "claim_uuid": "733c3877-79a8-5a91-abfa-8e27ad7264b2",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-009",
+  "employee_uuid": "f4b36184-0301-5918-b499-d440a4ce1090",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-22",
+  "submission_date": "2026-10-25",
+  "claimed_amount": 1014.9,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0011",
+      "bill_uuid": "217c1751-37f9-50e3-9a0e-0aaef94a9956",
+      "vendor_name": "GreenLeaf Diner",
+      "vendor_normalized": "greenleaf diner",
+      "bill_number": "INV-DEV-009",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 1014.9,
+      "category": "meals",
+      "gst_number": "29SYNTH1884F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0011.txt"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Crestline Residency
+Document Number : INV-SEAL-029-ALT
+Document Date   : 2026-10-04
+GST Registration: 33SYNTH4247F1Z5
+Check-In: 2026-10-03 | Check-Out: 2026-10-04
+Nights: 1 | Nightly Rate: ₹3383.44
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹3293.75
+GST: ₹164.69
+Total: ₹3458.44

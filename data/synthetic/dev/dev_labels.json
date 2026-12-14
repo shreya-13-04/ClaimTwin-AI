@@ -1,0 +1,914 @@
+[
+  {
+    "claim_id": "DEV-CLM-0001",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9319.86 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0002",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9313.68 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0003",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9352.24 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0004",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9327.40 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0005",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9543.14 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0006",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9318.34 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0007",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Two meal bills on 2026-10-21 aggregate to \u20b9594.62, within the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0008",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Two meal bills on 2026-10-15 aggregate to \u20b9509.86, within the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0009",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b91014.90 exceeds the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0010",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b91344.32 exceeds the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0011",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Single meal expense \u20b9881.10 exceeds the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0012",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Initial meal claim of \u20b9430.00 on 2026-10-18 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0013",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cross-claim daily meal aggregation on 2026-10-18 reaches \u20b9890.00 (\u20b9430.00 + \u20b9460.00), exceeding the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0014",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Initial meal claim of \u20b9430.00 on 2026-10-14 is within the \u20b9800.00 daily limit. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0015",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "MEAL-01",
+      "MEAL-02",
+      "MEAL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cross-claim daily meal aggregation on 2026-10-14 reaches \u20b9890.00 (\u20b9430.00 + \u20b9460.00), exceeding the \u20b9800.00 daily cap. (Cited rules: MEAL-01, MEAL-02, MEAL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0016",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal receipt is missing a readable vendor name. (Cited rules: MEAL-03, GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "vendor"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0017",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal receipt is missing the bill date required for daily aggregation. (Cited rules: MEAL-03, GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "bill_date"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0018",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal receipt is missing the bill date required for daily aggregation. (Cited rules: MEAL-03, GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "bill_date"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0019",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal invoice itemizes GST without a vendor GSTIN. (Cited rules: GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "gst_number"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0020",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal receipt contains multiple conflicting totals (\u20b9504.00 vs \u20b9552.00). (Cited rules: MEAL-03, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "amount"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0021",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Meal invoice subtotal + GST conflicts with printed final total. (Cited rules: MEAL-03, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "amount"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0022",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "MEAL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Handwritten meal memo has illegible date and overwritten total. (Cited rules: MEAL-03, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "amount",
+      "bill_date"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0023",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken after 21:00 (22:15) with valid business travel purpose. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0024",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken after 21:00 (22:15) with valid business travel purpose. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0025",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken after 21:00 (22:15) with valid business travel purpose. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0026",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Daytime cab qualifies under explicit airport-related travel exception. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0027",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Daytime cab qualifies under explicit airport-related travel exception. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0028",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Daytime cab qualifies under explicit airport-related travel exception. (Cited rules: CAB-01, CAB-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0029",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken at 14:20 (before 21:00) without airport travel justification. (Cited rules: CAB-01, CAB-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0030",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken at 14:20 (before 21:00) without airport travel justification. (Cited rules: CAB-01, CAB-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0031",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken at 14:20 (before 21:00) without airport travel justification. (Cited rules: CAB-01, CAB-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0032",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab taken at 14:20 (before 21:00) without airport travel justification. (Cited rules: CAB-01, CAB-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0033",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab receipt omits pickup time and shows no airport travel justification. (Cited rules: CAB-01, CAB-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "cab_travel_time"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0034",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-01",
+      "CAB-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab receipt omits pickup time and shows no airport travel justification. (Cited rules: CAB-01, CAB-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "cab_travel_time"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0035",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-02",
+      "CAB-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Claim form is missing the required business travel purpose. (Cited rules: CAB-02, CAB-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "trip_purpose"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0036",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-02",
+      "CAB-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Claim form is missing the required business travel purpose. (Cited rules: CAB-02, CAB-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "trip_purpose"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0037",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-03",
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab receipt contains ambiguous slash-formatted date '10/11/26'. (Cited rules: CAB-03, GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "bill_date"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0038",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "CAB-03",
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Cab receipt contains ambiguous slash-formatted date '10/11/26'. (Cited rules: CAB-03, GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "bill_date"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0039",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b93775.62 is within the \u20b94,000.00 cap. (Cited rules: HOTEL-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0040",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b92638.37 is within the \u20b94,000.00 cap. (Cited rules: HOTEL-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0041",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b93359.05 is within the \u20b94,000.00 cap. (Cited rules: HOTEL-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0042",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "HOTEL-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b95127.87 exceeds \u20b94,000.00 and has valid prior approval reference APR-DEV-042. (Cited rules: HOTEL-01, HOTEL-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0043",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "HOTEL-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b94948.37 exceeds \u20b94,000.00 and has valid prior approval reference APR-DEV-043. (Cited rules: HOTEL-01, HOTEL-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0044",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "HOTEL-01",
+      "HOTEL-02",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b94423.15 exceeds \u20b94,000.00 and has valid prior approval reference APR-DEV-044. (Cited rules: HOTEL-01, HOTEL-02, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0045",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b95830.45 exceeds \u20b94,000.00 without prior approval. (Cited rules: HOTEL-02, HOTEL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0046",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b95230.93 exceeds \u20b94,000.00 without prior approval. (Cited rules: HOTEL-02, HOTEL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0047",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b95098.73 exceeds \u20b94,000.00 without prior approval. (Cited rules: HOTEL-02, HOTEL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0048",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-04",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate \u20b96114.23 exceeds \u20b94,000.00 without prior approval. (Cited rules: HOTEL-02, HOTEL-04, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0049",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate exceeds \u20b94,000.00 and claims prior approval, but prior_approval_ref is missing. (Cited rules: HOTEL-02, HOTEL-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "prior_approval_ref"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0050",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "HOTEL-02",
+      "HOTEL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel nightly rate exceeds \u20b94,000.00 and claims prior approval, but prior_approval_ref is missing. (Cited rules: HOTEL-02, HOTEL-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "prior_approval_ref"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0051",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "HOTEL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Claim form amount (\u20b93750.00) does not match hotel bill total (\u20b93200.00). (Cited rules: HOTEL-03, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "amount"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0052",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "HOTEL-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Claim form amount (\u20b93750.00) does not match hotel bill total (\u20b93200.00). (Cited rules: HOTEL-03, GEN-03, GEN-04).",
+    "edge_case_type": "ambiguous_info",
+    "expected_missing_fields": [
+      "amount"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0053",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel tax invoice itemizes GST without a valid vendor GSTIN. (Cited rules: GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "gst_number"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0054",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-02",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Hotel tax invoice itemizes GST without a valid vendor GSTIN. (Cited rules: GEN-02, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "gst_number"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0055",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket PNR5883210 (BLR -> HYD) on 2026-10-12 aligns with trip window [2026-10-09, 2026-10-12]. (Cited rules: TRAIN-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0056",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket PNR6778445 (DEL -> JAI) on 2026-10-21 aligns with trip window [2026-10-20, 2026-10-22]. (Cited rules: TRAIN-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0057",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket PNR6533128 (MAS -> BLR) on 2026-10-12 aligns with trip window [2026-10-09, 2026-10-12]. (Cited rules: TRAIN-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0058",
+    "expected_decision": "approve",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "GEN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket PNR7811618 (MAS -> BLR) on 2026-10-19 aligns with trip window [2026-10-17, 2026-10-20]. (Cited rules: TRAIN-01, GEN-02, GEN-04).",
+    "edge_case_type": "valid",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0059",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "TRAIN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket travel date 2026-10-30 falls outside trip window [2026-10-16, 2026-10-18]. (Cited rules: TRAIN-01, TRAIN-02, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0060",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "TRAIN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket travel date 2026-10-17 falls outside trip window [2026-10-02, 2026-10-05]. (Cited rules: TRAIN-01, TRAIN-02, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0061",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "TRAIN-01",
+      "TRAIN-02",
+      "GEN-04"
+    ],
+    "expected_reason": "Train ticket travel date 2026-10-29 falls outside trip window [2026-10-14, 2026-10-17]. (Cited rules: TRAIN-01, TRAIN-02, GEN-04).",
+    "edge_case_type": "policy_violation",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0062",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "TRAIN-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Train claim is missing the PNR/ticket number required for verification. (Cited rules: TRAIN-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "ticket_number"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0063",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "TRAIN-03",
+      "GEN-03",
+      "GEN-04"
+    ],
+    "expected_reason": "Train claim is missing the PNR/ticket number required for verification. (Cited rules: TRAIN-03, GEN-03, GEN-04).",
+    "edge_case_type": "missing_info",
+    "expected_missing_fields": [
+      "ticket_number"
+    ]
+  },
+  {
+    "claim_id": "DEV-CLM-0064",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Exact duplicate of bill INV-DEV-001 from Metro Food Services on 2026-10-07 for \u20b9319.86. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_exact",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0065",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Exact duplicate of bill INV-DEV-023 from QuickRide Cabs on 2026-10-16 for \u20b9530.15. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_exact",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0066",
+    "expected_decision": "reject",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Exact duplicate of bill INV-DEV-055 from InterCity Rail Booking on 2026-10-12 for \u20b91069.43. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_exact",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0067",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Bill number INV-DEV-001 collides with an earlier submission from a different vendor; manual verification required. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_bill_number_diff_vendor",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0068",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Bill number INV-DEV-055 collides with an earlier submission from a different vendor; manual verification required. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_bill_number_diff_vendor",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0069",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Same vendor (InterCity Rail Booking) and date (2026-10-12) submitted with conflicting amount \u20b91144.43. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "duplicate_same_vendor_date_diff_amount",
+    "expected_missing_fields": []
+  },
+  {
+    "claim_id": "DEV-CLM-0070",
+    "expected_decision": "needs_more_info",
+    "applicable_rule_ids": [
+      "GEN-01",
+      "GEN-04"
+    ],
+    "expected_reason": "Near-duplicate document sharing vendor, date, and amount with only a minor bill number suffix variation; verification required. (Cited rules: GEN-01, GEN-04).",
+    "edge_case_type": "near_duplicate",
+    "expected_missing_fields": []
+  }
+]

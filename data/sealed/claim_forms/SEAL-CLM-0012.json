@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0012",
+  "claim_uuid": "22678843-9f2b-5e0d-84a7-2f543dd4c146",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-012",
+  "employee_uuid": "bf63623a-0c21-5abc-b7b3-0cce15362af3",
+  "employee_grade": "M2",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 758.61,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0013",
+      "bill_uuid": "07deb0fd-6a01-58a5-bafb-a477b1d3396a",
+      "vendor_name": "Horizon Airport Shuttle",
+      "vendor_normalized": "horizon airport shuttle",
+      "bill_number": "INV-SEAL-012",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": 758.61,
+      "category": "cabs",
+      "gst_number": "27SYNTH3743F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "14:20",
+        "route": "Office to City Center",
+        "is_airport_travel": false
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0013.txt"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "policy_version": "v1",
+  "effective_from": "2026-01-01",
+  "effective_to": null,
+  "rules": [
+    {
+      "rule_number": "GEN-01",
+      "category": "general",
+      "description": "Duplicate bills must be rejected; near-duplicate or conflicting anomalies require verification.",
+      "rule_text": "Exact duplicate bills sharing normalized vendor, bill number, bill date, and amount must be rejected. Conflicting anomalies such as shared bill numbers across vendors, same vendor and date with different amounts, or near-duplicate documents require needs_more_info.",
+      "structured_conditions": {
+        "exact_duplicate_decision": "reject",
+        "near_duplicate_decision": "needs_more_info",
+        "fingerprint_fields": ["vendor_normalized", "bill_number", "bill_date", "amount"]
+      }
+    },
+    {
+      "rule_number": "GEN-02",
+      "category": "general",
+      "description": "Bills must include readable vendor, valid bill date, unambiguous total, and GSTIN when GST is itemized.",
+      "rule_text": "Every supporting bill must contain a readable vendor name, valid bill date, unambiguous total amount, and a valid GSTIN whenever GST is itemized on the invoice.",
+      "structured_conditions": {
+        "required_fields": ["vendor_name", "bill_date", "amount"],
+        "gstin_required_when_tax_itemized": true
+      }
+    },
+    {
+      "rule_number": "GEN-03",
+      "category": "general",
+      "description": "Missing or ambiguous evidence must result in needs_more_info without fabrication.",
+      "rule_text": "Missing critical fields must never be silently fabricated. Ambiguous totals, tax-inclusive vs tax-exclusive conflicts, poorly formatted dates, unclear handwritten receipts, or claim-form vs bill amount mismatches must result in needs_more_info.",
+      "structured_conditions": {
+        "missing_or_ambiguous_decision": "needs_more_info",
+        "forbid_fabrication": true
+      }
+    },
+    {
+      "rule_number": "GEN-04",
+      "category": "general",
+      "description": "Every decision must cite at least one numbered policy rule ID.",
+      "rule_text": "Every compliance decision (approve, reject, needs_more_info) must cite at least one numbered policy rule ID and record an auditable rationale.",
+      "structured_conditions": {
+        "min_rule_citations": 1
+      }
+    },
+    {
+      "rule_number": "GEN-05",
+      "category": "general",
+      "description": "Policy rules are version-isolated by policy_version.",
+      "rule_text": "Claims are evaluated strictly against the rules associated with their declared policy_version. Future policy updates must be added as new versioned rule sets without altering v1 records.",
+      "structured_conditions": {
+        "immutable_versioning": true
+      }
+    },
+    {
+      "rule_number": "MEAL-01",
+      "category": "meals",
+      "description": "Daily meal reimbursement cap is ₹800 per employee per day.",
+      "rule_text": "Meal expenses are reimbursable up to a maximum of ₹800.00 per employee per calendar day (bill_date).",
+      "structured_conditions": {
+        "daily_cap_inr": 800.00,
+        "currency": "INR"
+      }
+    },
+    {
+      "rule_number": "MEAL-02",
+      "category": "meals",
+      "description": "Multiple meal bills on the same date must be aggregated per employee.",
+      "rule_text": "Multiple meal bills submitted by the same employee on the same bill_date within or across non-rejected claims must be aggregated before applying the ₹800.00 daily limit.",
+      "structured_conditions": {
+        "aggregate_by": ["employee_id", "bill_date"],
+        "exclude_claim_statuses": ["rejected"]
+      }
+    },
+    {
+      "rule_number": "MEAL-03",
+      "category": "meals",
+      "description": "Missing or ambiguous meal bill totals or identifiers require needs_more_info.",
+      "rule_text": "Meal claims missing a readable vendor name, bill date, or unambiguous total amount must result in needs_more_info.",
+      "structured_conditions": {
+        "on_missing_or_ambiguous": "needs_more_info"
+      }
+    },
+    {
+      "rule_number": "MEAL-04",
+      "category": "meals",
+      "description": "Meals within ₹800/day are approved; meals exceeding ₹800/day are rejected.",
+      "rule_text": "When required evidence is complete and unambiguous, aggregated daily meal totals <= ₹800.00 are eligible for approval (approve), whereas aggregated daily totals > ₹800.00 must be rejected (reject).",
+      "structured_conditions": {
+        "max_inclusive_inr": 800.00,
+        "within_cap_decision": "approve",
+        "over_cap_decision": "reject"
+      }
+    },
+    {
+      "rule_number": "CAB-01",
+      "category": "cabs",
+      "description": "Cabs are reimbursable after 9 PM (21:00) or for airport-related travel.",
+      "rule_text": "Local cab expenses are reimbursable only when the trip pickup time is at or after 21:00 (up to 04:59) OR when the trip is explicitly documented as airport-related travel.",
+      "structured_conditions": {
+        "eligible_after_hour": 21,
+        "eligible_before_hour": 5,
+        "allow_airport_travel": true
+      }
+    },
+    {
+      "rule_number": "CAB-02",
+      "category": "cabs",
+      "description": "Cab claims must include a valid business travel purpose.",
+      "rule_text": "Every cab claim must state a valid business travel purpose on the claim form.",
+      "structured_conditions": {
+        "require_trip_purpose": true
+      }
+    },
+    {
+      "rule_number": "CAB-03",
+      "category": "cabs",
+      "description": "Missing cab time, justification, or purpose requires needs_more_info.",
+      "rule_text": "Cab claims missing the pickup/travel time (when airport travel is not established), missing a business travel purpose, or missing readable bill details must result in needs_more_info.",
+      "structured_conditions": {
+        "on_missing_evidence": "needs_more_info"
+      }
+    },
+    {
+      "rule_number": "CAB-04",
+      "category": "cabs",
+      "description": "Cab claims before 9 PM without airport justification must be rejected.",
+      "rule_text": "Cab claims with a documented pickup time between 05:00 and 20:59 and no airport-related travel justification must be rejected (reject).",
+      "structured_conditions": {
+        "ineligible_decision": "reject"
+      }
+    },
+    {
+      "rule_number": "HOTEL-01",
+      "category": "hotels",
+      "description": "Hotel expenses up to ₹4,000 per night are eligible without prior approval.",
+      "rule_text": "Hotel room charges up to ₹4,000.00 per night are eligible without prior approval when supported by an authorized business trip.",
+      "structured_conditions": {
+        "nightly_cap_without_approval_inr": 4000.00,
+        "currency": "INR"
+      }
+    },
+    {
+      "rule_number": "HOTEL-02",
+      "category": "hotels",
+      "description": "Hotel expenses above ₹4,000 per night require prior approval reference.",
+      "rule_text": "Hotel expenses with a nightly rate strictly above ₹4,000.00 per night require prior management approval documented via a prior_approval_ref.",
+      "structured_conditions": {
+        "approval_required_above_inr": 4000.00,
+        "required_field": "prior_approval_ref"
+      }
+    },
+    {
+      "rule_number": "HOTEL-03",
+      "category": "hotels",
+      "description": "Missing hotel stay dates, nightly rate, or omitted approval reference requires needs_more_info.",
+      "rule_text": "Hotel claims must include check_in_date, check_out_date, and an unambiguous nightly rate. Missing stay dates, missing nightly rate, or an omitted prior_approval_ref when approval was claimed must result in needs_more_info.",
+      "structured_conditions": {
+        "required_fields": ["check_in_date", "check_out_date", "nightly_rate"],
+        "on_missing_evidence": "needs_more_info"
+      }
+    },
+    {
+      "rule_number": "HOTEL-04",
+      "category": "hotels",
+      "description": "Hotel claims above ₹4,000/night without prior approval must be rejected.",
+      "rule_text": "Hotel claims exceeding ₹4,000.00 per night where prior approval was explicitly not obtained must be rejected (reject).",
+      "structured_conditions": {
+        "unapproved_over_cap_decision": "reject"
+      }
+    },
+    {
+      "rule_number": "TRAIN-01",
+      "category": "trains",
+      "description": "Train expenses must match an approved business trip and travel date window.",
+      "rule_text": "Train tickets must support a documented business trip and the ticket travel date must fall within the claim's [travel_start_date, travel_end_date] window.",
+      "structured_conditions": {
+        "require_trip_purpose": true,
+        "require_date_within_trip_window": true
+      }
+    },
+    {
+      "rule_number": "TRAIN-02",
+      "category": "trains",
+      "description": "Train bills outside the trip window or unrelated to business travel must be rejected.",
+      "rule_text": "Train bills with a travel date outside the declared [travel_start_date, travel_end_date] window or associated with personal/non-business travel must be rejected (reject).",
+      "structured_conditions": {
+        "unrelated_or_out_of_window_decision": "reject"
+      }
+    },
+    {
+      "rule_number": "TRAIN-03",
+      "category": "trains",
+      "description": "Missing train ticket details or unclear totals require needs_more_info.",
+      "rule_text": "Train claims missing ticket details (PNR/ticket number, travel date, route, or unambiguous fare total) or missing a valid business trip purpose must result in needs_more_info.",
+      "structured_conditions": {
+        "required_fields": ["ticket_number", "travel_date", "route", "amount"],
+        "on_missing_evidence": "needs_more_info"
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : UrbanLink Mobility
+Document Number : INV-DEV-032
+Document Date   : 2026-10-20
+GST Registration: 29SYNTH3403F1Z5
+Pickup Time: 14:20
+Route: Office to City Center
+Airport Travel: No
+Subtotal: ₹544.65
+GST: ₹27.23
+Total: ₹571.88

@@ -1,0 +1,10 @@
+*** InterCity Rail Booking ***
+Bill #: INV-DEV-055 | Date: 2026-10-12
+Tax ID (GSTIN): 27SYNTH7636F1Z5
+Service Category: TRAINS
+Ticket / PNR: PNR5883210
+Route: BLR -> HYD
+Travel Date: 2026-10-12
+Subtotal: ₹1018.50
+GST: ₹50.93
+Total: ₹1069.43

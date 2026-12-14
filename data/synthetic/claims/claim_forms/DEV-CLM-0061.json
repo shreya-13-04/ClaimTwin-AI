@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0061",
+  "claim_uuid": "5ba030a5-cb7c-5e03-8ac5-3d1c0e604321",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-011",
+  "employee_uuid": "908b8846-3bc0-53da-ad23-6eae2348577a",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-14",
+  "travel_end_date": "2026-10-17",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 1137.88,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0063",
+      "bill_uuid": "964f757b-1ea0-547c-9c26-9157b1f364d7",
+      "vendor_name": "InterCity Rail Booking",
+      "vendor_normalized": "intercity rail booking",
+      "bill_number": "INV-DEV-061",
+      "bill_date": "2026-10-29",
+      "bill_date_raw": "2026-10-29",
+      "amount": 1137.88,
+      "category": "trains",
+      "gst_number": "33SYNTH1470F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR7312168",
+        "route": "MAS -> BLR",
+        "ticket_travel_date": "2026-10-29"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0063.txt"
+    }
+  ]
+}

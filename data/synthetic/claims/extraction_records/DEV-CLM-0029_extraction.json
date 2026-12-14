@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0029",
+  "vendor": "QuickRide Cabs",
+  "date": "2026-10-11",
+  "amount": 385.74,
+  "category": "cabs",
+  "gst_number": "29SYNTH3885F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0031.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0031",
+      "vendor": "QuickRide Cabs",
+      "date": "2026-10-11",
+      "amount": 385.74,
+      "category": "cabs",
+      "gst_number": "29SYNTH3885F1Z5",
+      "bill_number": "INV-DEV-029",
+      "source_document": "claims/bill_documents/DEV-BILL-0031.txt"
+    }
+  ]
+}

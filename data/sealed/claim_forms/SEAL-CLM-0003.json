@@ -1,0 +1,53 @@
+{
+  "claim_id": "SEAL-CLM-0003",
+  "claim_uuid": "1483725c-1d8e-5db7-822a-5ff3f2a5a741",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-003",
+  "employee_uuid": "b3f93bb9-4563-52b9-b771-1271521255f1",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-02",
+  "travel_end_date": "2026-10-04",
+  "submission_date": "2026-10-05",
+  "claimed_amount": 594.68,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0003",
+      "bill_uuid": "8b3a17d4-0850-5513-ba38-34780d831f2a",
+      "vendor_name": "GreenLeaf Diner",
+      "vendor_normalized": "greenleaf diner",
+      "bill_number": "INV-SEAL-003-1",
+      "bill_date": "2026-10-04",
+      "bill_date_raw": "2026-10-04",
+      "amount": 272.68,
+      "category": "meals",
+      "gst_number": "07SYNTH7078F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Business meal"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0003.txt"
+    },
+    {
+      "bill_id": "SEAL-BILL-0004",
+      "bill_uuid": "da5709f5-d080-5964-9163-5434f5ebe2e7",
+      "vendor_name": "Deccan Tiffin Co.",
+      "vendor_normalized": "deccan tiffin co.",
+      "bill_number": "INV-SEAL-003-2",
+      "bill_date": "2026-10-04",
+      "bill_date_raw": "2026-10-04",
+      "amount": 322.0,
+      "category": "meals",
+      "gst_number": "27SYNTH5439F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Business meal"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0004.txt"
+    }
+  ]
+}

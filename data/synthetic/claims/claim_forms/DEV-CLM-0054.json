@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0054",
+  "claim_uuid": "68ff8377-37bf-5ba9-90f9-cd7c1e561f2b",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-004",
+  "employee_uuid": "998ac3cf-61cf-5b33-b0aa-6a1297fc8a39",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-01",
+  "travel_end_date": "2026-10-02",
+  "submission_date": "2026-10-05",
+  "claimed_amount": 3100.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0056",
+      "bill_uuid": "3fb8354e-76ee-5d24-a713-fd5de86c9ffc",
+      "vendor_name": "Emerald Business Suites",
+      "vendor_normalized": "emerald business suites",
+      "bill_number": "INV-DEV-054",
+      "bill_date": "2026-10-02",
+      "bill_date_raw": "2026-10-02",
+      "amount": 3100.0,
+      "category": "hotels",
+      "gst_number": null,
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-01",
+        "check_out_date": "2026-10-02",
+        "nights": 1,
+        "nightly_rate": 3100.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0056.txt"
+    }
+  ]
+}

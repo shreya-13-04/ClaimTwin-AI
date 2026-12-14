@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0004",
+  "vendor": "Deccan Tiffin Co.",
+  "date": "2026-10-20",
+  "amount": 327.4,
+  "category": "meals",
+  "gst_number": "29SYNTH8723F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0004.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0004",
+      "vendor": "Deccan Tiffin Co.",
+      "date": "2026-10-20",
+      "amount": 327.4,
+      "category": "meals",
+      "gst_number": "29SYNTH8723F1Z5",
+      "bill_number": "INV-DEV-004",
+      "source_document": "claims/bill_documents/DEV-BILL-0004.txt"
+    }
+  ]
+}

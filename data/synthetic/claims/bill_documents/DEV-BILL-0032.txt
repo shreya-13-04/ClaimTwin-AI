@@ -1,0 +1,12 @@
+Vendor: Horizon Airport Shuttle
+Invoice Number: INV-DEV-030
+Invoice Date: 2026-10-05
+GSTIN: 27SYNTH8416F1Z5
+Category: cabs
+Purpose Ref: Client onboarding workshop in Bengaluru
+Pickup Time: 14:20
+Route: Office to City Center
+Airport Travel: No
+Subtotal: ₹558.84
+GST: ₹27.94
+Total: ₹586.78

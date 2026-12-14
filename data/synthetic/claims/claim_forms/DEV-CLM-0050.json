@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0050",
+  "claim_uuid": "6920d67e-95b4-5c6f-afe5-e24c0cdd0549",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-025",
+  "employee_uuid": "bbc94641-a118-5d10-9b1d-12e2213359ac",
+  "employee_grade": "M1",
+  "department": "Product",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-17",
+  "travel_end_date": "2026-10-18",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 4750.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0052",
+      "bill_uuid": "c093b848-b22a-5042-ba3c-76dc71215baf",
+      "vendor_name": "Emerald Business Suites",
+      "vendor_normalized": "emerald business suites",
+      "bill_number": "INV-DEV-050",
+      "bill_date": "2026-10-17",
+      "bill_date_raw": "2026-10-17",
+      "amount": 4750.0,
+      "category": "hotels",
+      "gst_number": "27SYNTH6364F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-17",
+        "check_out_date": "2026-10-18",
+        "nights": 1,
+        "nightly_rate": 4750.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "claimed_but_reference_missing"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0052.txt"
+    }
+  ]
+}

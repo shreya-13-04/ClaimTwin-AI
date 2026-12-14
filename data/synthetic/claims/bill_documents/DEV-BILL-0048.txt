@@ -1,0 +1,10 @@
+*** Crestline Residency ***
+Bill #: INV-DEV-046 | Date: 2026-10-21
+Tax ID (GSTIN): 29SYNTH9507F1Z5
+Service Category: HOTELS
+Check-In: 2026-10-18 | Check-Out: 2026-10-20
+Nights: 2 | Nightly Rate: ₹5230.93
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹9963.68
+GST: ₹498.18
+Total: ₹10461.86

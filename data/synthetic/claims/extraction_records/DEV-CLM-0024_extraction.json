@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0024",
+  "vendor": "MetroWay Fleet",
+  "date": "2026-10-07",
+  "amount": 483.66,
+  "category": "cabs",
+  "gst_number": "27SYNTH3869F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0026.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0026",
+      "vendor": "MetroWay Fleet",
+      "date": "2026-10-07",
+      "amount": 483.66,
+      "category": "cabs",
+      "gst_number": "27SYNTH3869F1Z5",
+      "bill_number": "INV-DEV-024",
+      "source_document": "claims/bill_documents/DEV-BILL-0026.txt"
+    }
+  ]
+}

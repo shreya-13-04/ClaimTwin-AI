@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0025",
+  "claim_uuid": "47de712d-45b1-5daf-a960-5b3ecab494ad",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-025",
+  "employee_uuid": "bbc94641-a118-5d10-9b1d-12e2213359ac",
+  "employee_grade": "M1",
+  "department": "Product",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-16",
+  "travel_end_date": "2026-10-17",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 836.44,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0027",
+      "bill_uuid": "ae721674-9321-5792-9bf0-9c3a1a7f126e",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-DEV-025",
+      "bill_date": "2026-10-16",
+      "bill_date_raw": "2026-10-16",
+      "amount": 836.44,
+      "category": "cabs",
+      "gst_number": "27SYNTH6135F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:15",
+        "route": "Office to Residence",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0027.txt"
+    }
+  ]
+}

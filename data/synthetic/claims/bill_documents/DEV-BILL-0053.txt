@@ -1,0 +1,12 @@
+Vendor: Deccan Crest Inn
+Invoice Number: INV-DEV-051
+Invoice Date: 2026-10-15
+GSTIN: 07SYNTH7953F1Z5
+Category: hotels
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Check-In: 2026-10-14 | Check-Out: 2026-10-15
+Nights: 1 | Nightly Rate: ₹3200.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹3047.62
+GST: ₹152.38
+Total: ₹3200.00

@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0062",
+  "claim_uuid": "3dc01fc1-32e3-5808-aa6a-0e70ed83eb94",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-012",
+  "employee_uuid": "ea1a98ee-ba21-5936-b32a-5cd489de01a8",
+  "employee_grade": "M2",
+  "department": "Product",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-16",
+  "travel_end_date": "2026-10-18",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 2201.55,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0064",
+      "bill_uuid": "582af0cc-86af-54d5-8cf8-1883db6bbb2d",
+      "vendor_name": "Southern Rail Desk",
+      "vendor_normalized": "southern rail desk",
+      "bill_number": "INV-DEV-062",
+      "bill_date": "2026-10-16",
+      "bill_date_raw": "2026-10-16",
+      "amount": 2201.55,
+      "category": "trains",
+      "gst_number": "33SYNTH8524F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": null,
+        "route": "BOM -> PNQ",
+        "ticket_travel_date": "2026-10-16"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0064.txt"
+    }
+  ]
+}

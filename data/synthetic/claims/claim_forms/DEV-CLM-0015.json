@@ -1,0 +1,36 @@
+{
+  "claim_id": "DEV-CLM-0015",
+  "claim_uuid": "c7b6e96a-5ba1-5fcc-bac7-e950747c63d4",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-014",
+  "employee_uuid": "2eadc12c-d6a6-5e63-bd9e-7477571e2a3a",
+  "employee_grade": "L3",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-14",
+  "travel_end_date": "2026-10-16",
+  "submission_date": "2026-10-18",
+  "claimed_amount": 460.0,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0017",
+      "bill_uuid": "b1a532e2-6c2a-5fa2-a7a2-8a6478d0d027",
+      "vendor_name": "Deccan Tiffin Co.",
+      "vendor_normalized": "deccan tiffin co.",
+      "bill_number": "INV-DEV-015",
+      "bill_date": "2026-10-14",
+      "bill_date_raw": "2026-10-14",
+      "amount": 460.0,
+      "category": "meals",
+      "gst_number": "29SYNTH2772F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Dinner"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0017.txt"
+    }
+  ]
+}

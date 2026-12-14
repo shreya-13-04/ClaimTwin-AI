@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0011",
+  "vendor": "UrbanLink Mobility",
+  "date": "2026-10-18",
+  "amount": 322.71,
+  "category": "cabs",
+  "gst_number": "07SYNTH7562F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0012.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0012",
+      "vendor": "UrbanLink Mobility",
+      "date": "2026-10-18",
+      "amount": 322.71,
+      "category": "cabs",
+      "gst_number": "07SYNTH7562F1Z5",
+      "bill_number": "INV-SEAL-011",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0012.txt"
+    }
+  ]
+}

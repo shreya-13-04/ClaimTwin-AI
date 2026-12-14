@@ -1,0 +1,12 @@
+Vendor: HarborView Suites
+Invoice Number: INV-DEV-048
+Invoice Date: 2026-10-01
+GSTIN: 29SYNTH2505F1Z5
+Category: hotels
+Purpose Ref: Enterprise customer QBR in Pune
+Check-In: 2026-10-01 | Check-Out: 2026-10-03
+Nights: 2 | Nightly Rate: ₹6114.23
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹11646.15
+GST: ₹582.31
+Total: ₹12228.46

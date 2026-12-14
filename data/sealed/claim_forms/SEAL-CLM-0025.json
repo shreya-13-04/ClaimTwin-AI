@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0025",
+  "claim_uuid": "4a51c961-5769-5fa3-bba6-47e6c3cb3fda",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-010",
+  "employee_uuid": "f4e84cf3-acdb-5d6c-a2ac-4299ccad5976",
+  "employee_grade": "M1",
+  "department": "Finance",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-01",
+  "travel_end_date": "2026-10-03",
+  "submission_date": "2026-10-04",
+  "claimed_amount": 1577.09,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0026",
+      "bill_uuid": "a1362320-013d-590c-b087-4bf25e63ad43",
+      "vendor_name": "Southern Rail Desk",
+      "vendor_normalized": "southern rail desk",
+      "bill_number": "INV-SEAL-025",
+      "bill_date": "2026-10-15",
+      "bill_date_raw": "2026-10-15",
+      "amount": 1577.09,
+      "category": "trains",
+      "gst_number": "33SYNTH9658F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR7444789",
+        "route": "DEL -> JAI",
+        "ticket_travel_date": "2026-10-15"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0026.txt"
+    }
+  ]
+}

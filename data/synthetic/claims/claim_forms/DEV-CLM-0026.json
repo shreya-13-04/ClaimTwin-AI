@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0026",
+  "claim_uuid": "74be2865-cd5e-59e6-a4c0-0ccca1b40091",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-001",
+  "employee_uuid": "2dd03c26-e5cb-5d1a-a4be-4f14446a4eec",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-06",
+  "travel_end_date": "2026-10-07",
+  "submission_date": "2026-10-10",
+  "claimed_amount": 851.32,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0028",
+      "bill_uuid": "08c9bb59-7fff-5e1b-8981-8bb885970611",
+      "vendor_name": "Horizon Airport Shuttle",
+      "vendor_normalized": "horizon airport shuttle",
+      "bill_number": "INV-DEV-026",
+      "bill_date": "2026-10-06",
+      "bill_date_raw": "2026-10-06",
+      "amount": 851.32,
+      "category": "cabs",
+      "gst_number": "33SYNTH9086F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "10:40",
+        "route": "Airport Terminal 2 to Hotel",
+        "is_airport_travel": true
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0028.txt"
+    }
+  ]
+}

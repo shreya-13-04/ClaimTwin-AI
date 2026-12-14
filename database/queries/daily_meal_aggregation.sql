@@ -15,7 +15,7 @@ INNER JOIN claims AS c
     ON c.claim_id = b.claim_id
 INNER JOIN employees AS e
     ON e.employee_id = c.employee_id
-WHERE LOWER(b.category) = 'meal'
+WHERE LOWER(b.category) IN ('meal', 'meals')
   AND c.status <> 'rejected'
 GROUP BY
     e.employee_id,

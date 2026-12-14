@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0027",
+  "claim_uuid": "e4e06f87-fb06-5355-838d-110dcacd5d20",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-002",
+  "employee_uuid": "f7b518fa-56c8-5998-a92a-8fef76e69b6e",
+  "employee_grade": "L4",
+  "department": "Engineering",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-10",
+  "travel_end_date": "2026-10-13",
+  "submission_date": "2026-10-16",
+  "claimed_amount": 412.27,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0029",
+      "bill_uuid": "158e3881-b893-508f-9f2e-8bf4ac7ff2b8",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-DEV-027",
+      "bill_date": "2026-10-13",
+      "bill_date_raw": "2026-10-13",
+      "amount": 412.27,
+      "category": "cabs",
+      "gst_number": "27SYNTH4022F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "10:40",
+        "route": "Airport Terminal 2 to Hotel",
+        "is_airport_travel": true
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0029.txt"
+    }
+  ]
+}

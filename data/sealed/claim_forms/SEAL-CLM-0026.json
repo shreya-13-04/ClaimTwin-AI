@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0026",
+  "claim_uuid": "52e55571-1b14-5e36-9443-b507b9fabc19",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-011",
+  "employee_uuid": "84cb76fe-92b5-5e3e-b0aa-64bb76d44bf0",
+  "employee_grade": "M2",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-08",
+  "travel_end_date": "2026-10-09",
+  "submission_date": "2026-10-11",
+  "claimed_amount": 1154.91,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0027",
+      "bill_uuid": "569ae969-af9e-53be-b27e-9e66440b56b9",
+      "vendor_name": "RailConnect Express",
+      "vendor_normalized": "railconnect express",
+      "bill_number": "INV-SEAL-026",
+      "bill_date": "2026-10-09",
+      "bill_date_raw": "2026-10-09",
+      "amount": 1154.91,
+      "category": "trains",
+      "gst_number": "27SYNTH7284F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": null,
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-09"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0027.txt"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Vendor: Saffron Spice Bistro
+Invoice Number: INV-SEAL-001
+Invoice Date: 2026-10-15
+GSTIN: 07SYNTH4690F1Z5
+Category: meals
+Purpose Ref: Partner integration review in Hyderabad
+Subtotal: ₹368.08
+GST: ₹18.40
+Total: ₹386.48

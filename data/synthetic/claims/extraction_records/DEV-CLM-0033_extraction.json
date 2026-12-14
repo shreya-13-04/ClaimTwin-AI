@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0033",
+  "vendor": "Horizon Airport Shuttle",
+  "date": "2026-10-04",
+  "amount": 383.81,
+  "category": "cabs",
+  "gst_number": "29SYNTH6340F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "cab_travel_time"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0035.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0035",
+      "vendor": "Horizon Airport Shuttle",
+      "date": "2026-10-04",
+      "amount": 383.81,
+      "category": "cabs",
+      "gst_number": "29SYNTH6340F1Z5",
+      "bill_number": "INV-DEV-033",
+      "source_document": "claims/bill_documents/DEV-BILL-0035.txt"
+    }
+  ]
+}

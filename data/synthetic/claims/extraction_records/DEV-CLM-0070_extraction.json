@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0070",
+  "vendor": "InterCity Rail Booking",
+  "date": "2026-10-12",
+  "amount": 1069.43,
+  "category": "trains",
+  "gst_number": "27SYNTH7636F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0072.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0072",
+      "vendor": "InterCity Rail Booking",
+      "date": "2026-10-12",
+      "amount": 1069.43,
+      "category": "trains",
+      "gst_number": "27SYNTH7636F1Z5",
+      "bill_number": "INV-DEV-055-A",
+      "source_document": "claims/bill_documents/DEV-BILL-0072.txt"
+    }
+  ]
+}

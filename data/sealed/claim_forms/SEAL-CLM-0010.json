@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0010",
+  "claim_uuid": "7e9345ba-9fba-5026-9b5d-19c3c778dbf0",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-010",
+  "employee_uuid": "f4e84cf3-acdb-5d6c-a2ac-4299ccad5976",
+  "employee_grade": "M1",
+  "department": "Finance",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-21",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 412.67,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0011",
+      "bill_uuid": "241dc73a-72b6-5813-9e53-58ea28599947",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-SEAL-010",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 412.67,
+      "category": "cabs",
+      "gst_number": "33SYNTH5451F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:15",
+        "route": "Office to Residence",
+        "is_airport_travel": false
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0011.txt"
+    }
+  ]
+}

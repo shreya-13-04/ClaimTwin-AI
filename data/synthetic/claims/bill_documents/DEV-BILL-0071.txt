@@ -1,0 +1,12 @@
+Vendor: InterCity Rail Booking
+Invoice Number: INV-DEV-069-ALT
+Invoice Date: 2026-10-12
+GSTIN: 27SYNTH7636F1Z5
+Category: trains
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Ticket / PNR: PNR5883210
+Route: BLR -> HYD
+Travel Date: 2026-10-12
+Subtotal: ₹1089.93
+GST: ₹54.50
+Total: ₹1144.43

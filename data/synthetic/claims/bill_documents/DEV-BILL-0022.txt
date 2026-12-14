@@ -1,0 +1,9 @@
+=== DECCAN TIFFIN CO. ===
+Receipt No: INV-DEV-020
+Date: 2026-10-20
+GSTIN: 27SYNTH5146F1Z5
+Description: Business meals
+Subtotal: INR 480.00
+Service Charge (optional): INR 48.00
+Printed Total: INR 504.00
+Hand-noted Final Paid?: INR 552.00

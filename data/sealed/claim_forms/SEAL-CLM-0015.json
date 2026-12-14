@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0015",
+  "claim_uuid": "47fa572c-ee7f-5c74-9543-fbd4c9f05d90",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-015",
+  "employee_uuid": "0c757605-89d9-5c76-a738-6b55353f3319",
+  "employee_grade": "L3",
+  "department": "Operations",
+  "trip_purpose": "",
+  "travel_start_date": "2026-10-08",
+  "travel_end_date": "2026-10-11",
+  "submission_date": "2026-10-13",
+  "claimed_amount": 445.09,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0016",
+      "bill_uuid": "19415594-c7f2-59c2-9af3-a1657fef1155",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-SEAL-015",
+      "bill_date": "2026-10-11",
+      "bill_date_raw": "2026-10-11",
+      "amount": 445.09,
+      "category": "cabs",
+      "gst_number": "27SYNTH5037F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:30",
+        "route": "Client site to Hotel",
+        "is_airport_travel": false
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0016.txt"
+    }
+  ]
+}

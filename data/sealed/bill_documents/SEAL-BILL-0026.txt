@@ -1,0 +1,10 @@
+*** Southern Rail Desk ***
+Bill #: INV-SEAL-025 | Date: 2026-10-15
+Tax ID (GSTIN): 33SYNTH9658F1Z5
+Service Category: TRAINS
+Ticket / PNR: PNR7444789
+Route: DEL -> JAI
+Travel Date: 2026-10-15
+Subtotal: ₹1501.99
+GST: ₹75.10
+Total: ₹1577.09

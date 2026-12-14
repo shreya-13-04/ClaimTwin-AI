@@ -1,0 +1,7 @@
+*** Metro Food Services ***
+Bill #: INV-DEV-001 | Date: 2026-10-07
+Tax ID (GSTIN): 29SYNTH6435F1Z5
+Service Category: MEALS
+Subtotal: ₹304.63
+GST: ₹15.23
+Total: ₹319.86

@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0006",
+  "vendor": "GreenLeaf Diner",
+  "date": "2026-10-07",
+  "amount": 460.0,
+  "category": "meals",
+  "gst_number": "29SYNTH1946F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0007.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0007",
+      "vendor": "GreenLeaf Diner",
+      "date": "2026-10-07",
+      "amount": 460.0,
+      "category": "meals",
+      "gst_number": "29SYNTH1946F1Z5",
+      "bill_number": "INV-SEAL-006",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0007.txt"
+    }
+  ]
+}

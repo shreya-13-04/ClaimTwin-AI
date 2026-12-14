@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0028",
+  "claim_uuid": "c1ca8508-c922-5b27-8fdd-2aea1ba51ba2",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-013",
+  "employee_uuid": "4090e3a5-b1fd-5edc-8072-c2c33214078f",
+  "employee_grade": "L4",
+  "department": "Product",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-09",
+  "travel_end_date": "2026-10-10",
+  "submission_date": "2026-10-12",
+  "claimed_amount": 412.67,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0029",
+      "bill_uuid": "2783bae4-c1dc-5a87-b95d-9ab0460093be",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-SEAL-010",
+      "bill_date": "2026-10-10",
+      "bill_date_raw": "2026-10-10",
+      "amount": 412.67,
+      "category": "cabs",
+      "gst_number": "07SYNTH4284F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:15",
+        "route": "Office to Residence",
+        "is_airport_travel": false
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0029.txt"
+    }
+  ]
+}

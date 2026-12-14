@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0052",
+  "vendor": "Crestline Residency",
+  "date": "2026-10-07",
+  "amount": 3200.0,
+  "category": "hotels",
+  "gst_number": "27SYNTH1639F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "amount"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0054.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0054",
+      "vendor": "Crestline Residency",
+      "date": "2026-10-07",
+      "amount": 3200.0,
+      "category": "hotels",
+      "gst_number": "27SYNTH1639F1Z5",
+      "bill_number": "INV-DEV-052",
+      "source_document": "claims/bill_documents/DEV-BILL-0054.txt"
+    }
+  ]
+}

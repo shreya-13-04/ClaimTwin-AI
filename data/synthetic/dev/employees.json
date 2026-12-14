@@ -1,0 +1,152 @@
+[
+  {
+    "employee_id": "DEV-EMP-001",
+    "employee_uuid": "2dd03c26-e5cb-5d1a-a4be-4f14446a4eec",
+    "grade": "L2",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-002",
+    "employee_uuid": "f7b518fa-56c8-5998-a92a-8fef76e69b6e",
+    "grade": "L4",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-003",
+    "employee_uuid": "69699181-422c-50d0-9ced-f086d4c04956",
+    "grade": "L2",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-004",
+    "employee_uuid": "998ac3cf-61cf-5b33-b0aa-6a1297fc8a39",
+    "grade": "M1",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-005",
+    "employee_uuid": "2db3a9f3-c3db-5519-845f-62bc508e2c40",
+    "grade": "L3",
+    "department": "Product"
+  },
+  {
+    "employee_id": "DEV-EMP-006",
+    "employee_uuid": "691b9b3c-6e4f-5f6a-88a8-3c9a557caa5b",
+    "grade": "L2",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-007",
+    "employee_uuid": "5e1e37c7-38cf-52d0-9068-9aa8ee23e55a",
+    "grade": "L4",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-008",
+    "employee_uuid": "9905fdbd-9bfe-51e9-905d-034fbbf8a7f1",
+    "grade": "M2",
+    "department": "Operations"
+  },
+  {
+    "employee_id": "DEV-EMP-009",
+    "employee_uuid": "f4b36184-0301-5918-b499-d440a4ce1090",
+    "grade": "L4",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-010",
+    "employee_uuid": "42d3fa0e-4239-587b-b342-ab9f7eaa0205",
+    "grade": "L4",
+    "department": "Operations"
+  },
+  {
+    "employee_id": "DEV-EMP-011",
+    "employee_uuid": "908b8846-3bc0-53da-ad23-6eae2348577a",
+    "grade": "L4",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-012",
+    "employee_uuid": "ea1a98ee-ba21-5936-b32a-5cd489de01a8",
+    "grade": "M2",
+    "department": "Product"
+  },
+  {
+    "employee_id": "DEV-EMP-013",
+    "employee_uuid": "143fec11-df5e-5ae2-9e6a-a4155921e424",
+    "grade": "L4",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-014",
+    "employee_uuid": "2eadc12c-d6a6-5e63-bd9e-7477571e2a3a",
+    "grade": "L3",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-015",
+    "employee_uuid": "e5fedc03-3657-529c-b7c4-50a740862f56",
+    "grade": "L3",
+    "department": "Operations"
+  },
+  {
+    "employee_id": "DEV-EMP-016",
+    "employee_uuid": "2b78a8ef-d885-5fe3-937d-dced8e89acef",
+    "grade": "L4",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-017",
+    "employee_uuid": "4f1d5fde-7e26-57e2-8549-c7a8ab4ecc6f",
+    "grade": "M2",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-018",
+    "employee_uuid": "9e56e3f9-bc42-5584-bffa-3a6e815ec895",
+    "grade": "L4",
+    "department": "Finance"
+  },
+  {
+    "employee_id": "DEV-EMP-019",
+    "employee_uuid": "61db3794-e459-5a01-9695-d0a101b43b40",
+    "grade": "M2",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-020",
+    "employee_uuid": "e1007222-c421-557f-a723-b693555b65e0",
+    "grade": "M1",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-021",
+    "employee_uuid": "e5017909-6bf7-5efc-bdb2-e226c8192103",
+    "grade": "M2",
+    "department": "Finance"
+  },
+  {
+    "employee_id": "DEV-EMP-022",
+    "employee_uuid": "56458726-be22-590c-ac8b-2e52643fe096",
+    "grade": "M1",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-023",
+    "employee_uuid": "4f54a036-32b5-5fa7-ad50-81b01e1c868a",
+    "grade": "M2",
+    "department": "Engineering"
+  },
+  {
+    "employee_id": "DEV-EMP-024",
+    "employee_uuid": "ee371cb5-4ac2-5069-85c8-b419fa7563d2",
+    "grade": "M1",
+    "department": "Sales"
+  },
+  {
+    "employee_id": "DEV-EMP-025",
+    "employee_uuid": "bbc94641-a118-5d10-9b1d-12e2213359ac",
+    "grade": "M1",
+    "department": "Product"
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0027",
+  "vendor": "Saffron Spice Bistro",
+  "date": "2026-10-15",
+  "amount": 386.48,
+  "category": "meals",
+  "gst_number": "07SYNTH4690F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0028.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0028",
+      "vendor": "Saffron Spice Bistro",
+      "date": "2026-10-15",
+      "amount": 386.48,
+      "category": "meals",
+      "gst_number": "07SYNTH4690F1Z5",
+      "bill_number": "INV-SEAL-001",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0028.txt"
+    }
+  ]
+}

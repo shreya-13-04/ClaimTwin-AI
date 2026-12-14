@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0038",
+  "claim_uuid": "17c7bc95-e218-5a74-a764-2979f694dea4",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-013",
+  "employee_uuid": "143fec11-df5e-5ae2-9e6a-a4155921e424",
+  "employee_grade": "L4",
+  "department": "Engineering",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-21",
+  "travel_end_date": "2026-10-22",
+  "submission_date": "2026-10-23",
+  "claimed_amount": 389.71,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0040",
+      "bill_uuid": "b0fb666d-7857-506e-a511-27cba4405e0c",
+      "vendor_name": "UrbanLink Mobility",
+      "vendor_normalized": "urbanlink mobility",
+      "bill_number": "INV-DEV-038",
+      "bill_date": null,
+      "bill_date_raw": "10/11/26",
+      "amount": 389.71,
+      "category": "cabs",
+      "gst_number": "07SYNTH3783F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "21:45",
+        "route": "Airport Pickup",
+        "is_airport_travel": true
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0040.txt"
+    }
+  ]
+}

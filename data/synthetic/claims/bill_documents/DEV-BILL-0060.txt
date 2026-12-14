@@ -1,0 +1,10 @@
+*** InterCity Rail Booking ***
+Bill #: INV-DEV-058 | Date: 2026-10-19
+Tax ID (GSTIN): 07SYNTH3727F1Z5
+Service Category: TRAINS
+Ticket / PNR: PNR7811618
+Route: MAS -> BLR
+Travel Date: 2026-10-19
+Subtotal: ₹1569.23
+GST: ₹78.46
+Total: ₹1647.69

@@ -1,0 +1,8 @@
+Vendor: Saffron Spice Bistro
+Invoice Number: INV-DEV-021
+Invoice Date: 2026-10-12
+GSTIN: 07SYNTH7397F1Z5
+Description: Business lunch (tax-inclusive vs tax-exclusive conflict)
+Subtotal (Tax-Excl): ₹500.00
+CGST + SGST (5%): ₹25.00
+Total Marked (Tax-Incl?): ₹500.00

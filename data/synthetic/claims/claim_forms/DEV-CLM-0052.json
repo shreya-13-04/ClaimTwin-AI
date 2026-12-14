@@ -1,0 +1,42 @@
+{
+  "claim_id": "DEV-CLM-0052",
+  "claim_uuid": "0d8b5744-23cb-5d6b-ab4f-909f082ba1fa",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-002",
+  "employee_uuid": "f7b518fa-56c8-5998-a92a-8fef76e69b6e",
+  "employee_grade": "L4",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-04",
+  "travel_end_date": "2026-10-07",
+  "submission_date": "2026-10-08",
+  "claimed_amount": 3750.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0054",
+      "bill_uuid": "e105f563-9816-5fdb-a5f4-8424ac908fd4",
+      "vendor_name": "Crestline Residency",
+      "vendor_normalized": "crestline residency",
+      "bill_number": "INV-DEV-052",
+      "bill_date": "2026-10-07",
+      "bill_date_raw": "2026-10-07",
+      "amount": 3200.0,
+      "category": "hotels",
+      "gst_number": "27SYNTH1639F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-04",
+        "check_out_date": "2026-10-05",
+        "nights": 1,
+        "nightly_rate": 3200.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required",
+        "claimed_form_amount_override": 3750.0
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0054.txt"
+    }
+  ]
+}

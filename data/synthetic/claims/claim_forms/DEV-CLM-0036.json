@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0036",
+  "claim_uuid": "9254ef7e-4354-5a3f-a207-673063855410",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-011",
+  "employee_uuid": "908b8846-3bc0-53da-ad23-6eae2348577a",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "",
+  "travel_start_date": "2026-10-02",
+  "travel_end_date": "2026-10-05",
+  "submission_date": "2026-10-07",
+  "claimed_amount": 634.92,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0038",
+      "bill_uuid": "8779a653-be31-528a-ba5a-fb06a269727c",
+      "vendor_name": "Horizon Airport Shuttle",
+      "vendor_normalized": "horizon airport shuttle",
+      "bill_number": "INV-DEV-036",
+      "bill_date": "2026-10-04",
+      "bill_date_raw": "2026-10-04",
+      "amount": 634.92,
+      "category": "cabs",
+      "gst_number": "33SYNTH8923F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:30",
+        "route": "Client site to Hotel",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0038.txt"
+    }
+  ]
+}

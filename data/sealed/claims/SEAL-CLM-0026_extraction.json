@@ -1,0 +1,25 @@
+{
+  "claim_id": "SEAL-CLM-0026",
+  "vendor": "RailConnect Express",
+  "date": "2026-10-09",
+  "amount": 1154.91,
+  "category": "trains",
+  "gst_number": "27SYNTH7284F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "ticket_number"
+  ],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0027.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0027",
+      "vendor": "RailConnect Express",
+      "date": "2026-10-09",
+      "amount": 1154.91,
+      "category": "trains",
+      "gst_number": "27SYNTH7284F1Z5",
+      "bill_number": "INV-SEAL-026",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0027.txt"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0013",
+  "vendor": "Metro Food Services",
+  "date": "2026-10-18",
+  "amount": 460.0,
+  "category": "meals",
+  "gst_number": "27SYNTH2615F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0015.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0015",
+      "vendor": "Metro Food Services",
+      "date": "2026-10-18",
+      "amount": 460.0,
+      "category": "meals",
+      "gst_number": "27SYNTH2615F1Z5",
+      "bill_number": "INV-DEV-013",
+      "source_document": "claims/bill_documents/DEV-BILL-0015.txt"
+    }
+  ]
+}

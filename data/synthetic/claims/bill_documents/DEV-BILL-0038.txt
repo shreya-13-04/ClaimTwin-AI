@@ -1,0 +1,12 @@
+Vendor: Horizon Airport Shuttle
+Invoice Number: INV-DEV-036
+Invoice Date: 2026-10-04
+GSTIN: 33SYNTH8923F1Z5
+Category: cabs
+Purpose Ref: [MISSING]
+Pickup Time: 22:30
+Route: Client site to Hotel
+Airport Travel: No
+Subtotal: ₹604.69
+GST: ₹30.23
+Total: ₹634.92

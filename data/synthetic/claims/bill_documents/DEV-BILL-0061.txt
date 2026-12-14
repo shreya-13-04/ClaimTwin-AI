@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : RailConnect Express
+Document Number : INV-DEV-059
+Document Date   : 2026-10-30
+GST Registration: 07SYNTH1260F1Z5
+Ticket / PNR: PNR9483552
+Route: BLR -> HYD
+Travel Date: 2026-10-30
+Subtotal: ₹1957.07
+GST: ₹97.85
+Total: ₹2054.92

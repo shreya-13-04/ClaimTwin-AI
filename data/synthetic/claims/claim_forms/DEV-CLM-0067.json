@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0067",
+  "claim_uuid": "1c27b856-d873-5a3d-abf7-957f332babd8",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-017",
+  "employee_uuid": "4f1d5fde-7e26-57e2-8549-c7a8ab4ecc6f",
+  "employee_grade": "M2",
+  "department": "Sales",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-23",
+  "claimed_amount": 319.86,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0069",
+      "bill_uuid": "21b53df6-1853-53aa-b21d-5e3d9d59f248",
+      "vendor_name": "Saffron Spice Bistro",
+      "vendor_normalized": "saffron spice bistro",
+      "bill_number": "INV-DEV-001",
+      "bill_date": "2026-10-19",
+      "bill_date_raw": "2026-10-19",
+      "amount": 319.86,
+      "category": "meals",
+      "gst_number": "07SYNTH6576F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0069.txt"
+    }
+  ]
+}

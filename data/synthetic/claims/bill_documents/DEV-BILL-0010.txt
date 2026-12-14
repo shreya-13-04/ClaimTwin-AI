@@ -1,0 +1,9 @@
+Vendor: Saffron Spice Bistro
+Invoice Number: INV-DEV-008-2
+Invoice Date: 2026-10-15
+GSTIN: 29SYNTH1389F1Z5
+Category: meals
+Purpose Ref: Enterprise customer QBR in Pune
+Subtotal: ₹271.60
+GST: ₹13.58
+Total: ₹285.18

@@ -1,0 +1,7 @@
+*** Deccan Tiffin Co. ***
+Bill #: INV-SEAL-003-2 | Date: 2026-10-04
+Tax ID (GSTIN): 27SYNTH5439F1Z5
+Service Category: MEALS
+Subtotal: ₹306.67
+GST: ₹15.33
+Total: ₹322.00

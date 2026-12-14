@@ -1,0 +1,41 @@
+{
+  "claim_id": "SEAL-CLM-0029",
+  "claim_uuid": "2dfa0a7f-f422-56d6-a4f8-310071721a30",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-014",
+  "employee_uuid": "d4443f5d-330f-5401-aadb-f44a77f4707a",
+  "employee_grade": "L3",
+  "department": "Product",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-19",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 3458.44,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0030",
+      "bill_uuid": "f457f883-683b-55e3-bb49-2c029df2ce00",
+      "vendor_name": "Crestline Residency",
+      "vendor_normalized": "crestline residency",
+      "bill_number": "INV-SEAL-029-ALT",
+      "bill_date": "2026-10-04",
+      "bill_date_raw": "2026-10-04",
+      "amount": 3458.44,
+      "category": "hotels",
+      "gst_number": "33SYNTH4247F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-03",
+        "check_out_date": "2026-10-04",
+        "nights": 1,
+        "nightly_rate": 3383.44,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0030.txt"
+    }
+  ]
+}

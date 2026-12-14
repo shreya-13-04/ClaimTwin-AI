@@ -1,0 +1,10 @@
+*** MetroWay Fleet ***
+Bill #: INV-DEV-031 | Date: 2026-10-09
+Tax ID (GSTIN): 33SYNTH9853F1Z5
+Service Category: CABS
+Pickup Time: 14:20
+Route: Office to City Center
+Airport Travel: No
+Subtotal: ₹521.33
+GST: ₹26.07
+Total: ₹547.40

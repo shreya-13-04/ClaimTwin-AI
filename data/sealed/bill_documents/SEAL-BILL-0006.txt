@@ -1,0 +1,8 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Deccan Tiffin Co.
+Document Number : INV-SEAL-005
+Document Date   : 2026-10-07
+GST Registration: 07SYNTH1031F1Z5
+Subtotal: ₹409.52
+GST: ₹20.48
+Total: ₹430.00

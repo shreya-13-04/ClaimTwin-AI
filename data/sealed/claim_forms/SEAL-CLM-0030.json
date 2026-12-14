@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0030",
+  "claim_uuid": "3431e7c0-d5fe-51e3-8241-3e515dc4fc9d",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-015",
+  "employee_uuid": "0c757605-89d9-5c76-a738-6b55353f3319",
+  "employee_grade": "L3",
+  "department": "Operations",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-23",
+  "claimed_amount": 1282.37,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0031",
+      "bill_uuid": "1053a9ae-bacc-58c3-907c-454d9d56dc4a",
+      "vendor_name": "Southern Rail Desk",
+      "vendor_normalized": "southern rail desk",
+      "bill_number": "INV-SEAL-024-A",
+      "bill_date": "2026-10-18",
+      "bill_date_raw": "2026-10-18",
+      "amount": 1282.37,
+      "category": "trains",
+      "gst_number": "33SYNTH3017F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR9884291",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-18"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0031.txt"
+    }
+  ]
+}

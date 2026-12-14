@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0058",
+  "claim_uuid": "362c9c49-70c3-530c-b7ab-41ead8756655",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-008",
+  "employee_uuid": "9905fdbd-9bfe-51e9-905d-034fbbf8a7f1",
+  "employee_grade": "M2",
+  "department": "Operations",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-17",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-21",
+  "claimed_amount": 1647.69,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0060",
+      "bill_uuid": "43664d99-f78c-5f1e-a29a-d80182bba26a",
+      "vendor_name": "InterCity Rail Booking",
+      "vendor_normalized": "intercity rail booking",
+      "bill_number": "INV-DEV-058",
+      "bill_date": "2026-10-19",
+      "bill_date_raw": "2026-10-19",
+      "amount": 1647.69,
+      "category": "trains",
+      "gst_number": "07SYNTH3727F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR7811618",
+        "route": "MAS -> BLR",
+        "ticket_travel_date": "2026-10-19"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0060.txt"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Vendor: Metro Food Services
+Invoice Number: INV-DEV-012
+Invoice Date: 2026-10-18
+GSTIN: 33SYNTH6585F1Z5
+Category: meals
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Subtotal: ₹409.52
+GST: ₹20.48
+Total: ₹430.00

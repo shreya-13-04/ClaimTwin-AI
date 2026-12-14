@@ -1,0 +1,34 @@
+{
+  "claim_id": "SEAL-CLM-0008",
+  "claim_uuid": "fcacc620-6ba9-5cd6-858e-e69552ab26ab",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-008",
+  "employee_uuid": "86405902-fc2e-5906-8dc0-9762efb60849",
+  "employee_grade": "M1",
+  "department": "Sales",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-07",
+  "travel_end_date": "2026-10-08",
+  "submission_date": "2026-10-09",
+  "claimed_amount": null,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0009",
+      "bill_uuid": "1c219cdb-0798-507c-abbc-0675a68e0f62",
+      "vendor_name": "Deccan Tiffin Co.",
+      "vendor_normalized": "deccan tiffin co.",
+      "bill_number": "INV-SEAL-008",
+      "bill_date": "2026-10-08",
+      "bill_date_raw": "2026-10-08",
+      "amount": null,
+      "category": "meals",
+      "gst_number": "33SYNTH2722F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "sealed/bill_documents/SEAL-BILL-0009.txt"
+    }
+  ]
+}

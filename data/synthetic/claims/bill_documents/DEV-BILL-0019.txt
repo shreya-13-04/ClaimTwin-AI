@@ -1,0 +1,8 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Deccan Tiffin Co.
+Document Number : INV-DEV-017
+Document Date   : [DATE MISSING]
+GST Registration: 27SYNTH6728F1Z5
+Subtotal: ₹485.71
+GST: ₹24.29
+Total: ₹510.00

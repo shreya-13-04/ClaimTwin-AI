@@ -1,0 +1,10 @@
+*** Emerald Business Suites ***
+Bill #: INV-SEAL-019 | Date: 2026-10-17
+Tax ID (GSTIN): 07SYNTH5753F1Z5
+Service Category: HOTELS
+Check-In: 2026-10-15 | Check-Out: 2026-10-16
+Nights: 1 | Nightly Rate: ₹5055.74
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹4814.99
+GST: ₹240.75
+Total: ₹5055.74

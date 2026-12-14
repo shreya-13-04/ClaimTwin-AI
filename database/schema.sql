@@ -90,3 +90,22 @@ CREATE TABLE IF NOT EXISTS audit_events (
     CONSTRAINT fk_audit_events_claim
         FOREIGN KEY (claim_id) REFERENCES claims (claim_id) ON DELETE CASCADE
 );
+
+CREATE TABLE IF NOT EXISTS claim_history (
+    history_id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+    employee_id UUID NOT NULL,
+    expense_date DATE NOT NULL,
+    vendor VARCHAR(255) NOT NULL,
+    vendor_normalized VARCHAR(255) NOT NULL,
+    bill_number VARCHAR(128) NOT NULL,
+    amount NUMERIC(12, 2) NOT NULL,
+    category VARCHAR(64) NOT NULL,
+    source_claim_id UUID,
+    created_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+    CONSTRAINT fk_claim_history_employee
+        FOREIGN KEY (employee_id) REFERENCES employees (employee_id) ON DELETE RESTRICT,
+    CONSTRAINT fk_claim_history_source_claim
+        FOREIGN KEY (source_claim_id) REFERENCES claims (claim_id) ON DELETE SET NULL,
+    CONSTRAINT ck_claim_history_non_negative_amount
+        CHECK (amount >= 0)
+);

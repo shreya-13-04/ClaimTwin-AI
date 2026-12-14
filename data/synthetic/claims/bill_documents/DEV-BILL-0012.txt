@@ -1,0 +1,7 @@
+*** SpiceRoute Kitchen ***
+Bill #: INV-DEV-010 | Date: 2026-10-09
+Tax ID (GSTIN): 33SYNTH6850F1Z5
+Service Category: MEALS
+Subtotal: ₹1280.30
+GST: ₹64.02
+Total: ₹1344.32

@@ -1,0 +1,12 @@
+Vendor: QuickRide Cabs
+Invoice Number: INV-SEAL-015
+Invoice Date: 2026-10-11
+GSTIN: 27SYNTH5037F1Z5
+Category: cabs
+Purpose Ref: [MISSING]
+Pickup Time: 22:30
+Route: Client site to Hotel
+Airport Travel: No
+Subtotal: ₹423.90
+GST: ₹21.19
+Total: ₹445.09

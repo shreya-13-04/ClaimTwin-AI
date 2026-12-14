@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0038",
+  "vendor": "UrbanLink Mobility",
+  "date": null,
+  "amount": 389.71,
+  "category": "cabs",
+  "gst_number": "07SYNTH3783F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "bill_date"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0040.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0040",
+      "vendor": "UrbanLink Mobility",
+      "date": null,
+      "amount": 389.71,
+      "category": "cabs",
+      "gst_number": "07SYNTH3783F1Z5",
+      "bill_number": "INV-DEV-038",
+      "source_document": "claims/bill_documents/DEV-BILL-0040.txt"
+    }
+  ]
+}

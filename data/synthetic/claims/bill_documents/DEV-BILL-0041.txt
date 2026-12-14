@@ -1,0 +1,12 @@
+Vendor: Deccan Crest Inn
+Invoice Number: INV-DEV-039
+Invoice Date: 2026-10-09
+GSTIN: 33SYNTH8120F1Z5
+Category: hotels
+Purpose Ref: Client onboarding workshop in Bengaluru
+Check-In: 2026-10-09 | Check-Out: 2026-10-11
+Nights: 2 | Nightly Rate: ₹3775.62
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹7191.66
+GST: ₹359.58
+Total: ₹7551.24

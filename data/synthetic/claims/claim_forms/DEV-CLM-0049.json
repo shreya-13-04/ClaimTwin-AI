@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0049",
+  "claim_uuid": "38334588-4dbe-5643-8b40-f24024cab92e",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-024",
+  "employee_uuid": "ee371cb5-4ac2-5069-85c8-b419fa7563d2",
+  "employee_grade": "M1",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-15",
+  "travel_end_date": "2026-10-16",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 4750.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0051",
+      "bill_uuid": "feddce1b-ea1e-5250-9d04-8f30b8b0981d",
+      "vendor_name": "HarborView Suites",
+      "vendor_normalized": "harborview suites",
+      "bill_number": "INV-DEV-049",
+      "bill_date": "2026-10-16",
+      "bill_date_raw": "2026-10-16",
+      "amount": 4750.0,
+      "category": "hotels",
+      "gst_number": "27SYNTH2937F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-15",
+        "check_out_date": "2026-10-16",
+        "nights": 1,
+        "nightly_rate": 4750.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "claimed_but_reference_missing"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0051.txt"
+    }
+  ]
+}

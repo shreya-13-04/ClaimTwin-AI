@@ -49,6 +49,10 @@ class Employee(Base):
         back_populates="employee",
         cascade="save-update, merge",
     )
+    history_records: Mapped[list["ClaimHistory"]] = relationship(
+        back_populates="employee",
+        cascade="save-update, merge",
+    )
 
 
 class Claim(Base):
@@ -290,3 +294,52 @@ class AuditEvent(Base):
     )
 
     claim: Mapped["Claim"] = relationship(back_populates="audit_events")
+
+
+class ClaimHistory(Base):
+    """Historical expense ledger used for digital-twin baselines and analytical workloads."""
+
+    __tablename__ = "claim_history"
+    __table_args__ = (
+        CheckConstraint("amount >= 0", name="ck_claim_history_non_negative_amount"),
+        Index("idx_claim_history_employee_date", "employee_id", "expense_date"),
+        Index(
+            "idx_claim_history_bill_lookup",
+            "vendor_normalized",
+            "bill_number",
+            "expense_date",
+            "amount",
+        ),
+        Index("idx_claim_history_category_date", "category", "expense_date"),
+    )
+
+    history_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        primary_key=True,
+        default=uuid.uuid4,
+        server_default=text("gen_random_uuid()"),
+    )
+    employee_id: Mapped[uuid.UUID] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("employees.employee_id", ondelete="RESTRICT"),
+        nullable=False,
+    )
+    expense_date: Mapped[date] = mapped_column(Date, nullable=False)
+    vendor: Mapped[str] = mapped_column(String(255), nullable=False)
+    vendor_normalized: Mapped[str] = mapped_column(String(255), nullable=False)
+    bill_number: Mapped[str] = mapped_column(String(128), nullable=False)
+    amount: Mapped[Decimal] = mapped_column(Numeric(12, 2), nullable=False)
+    category: Mapped[str] = mapped_column(String(64), nullable=False)
+    source_claim_id: Mapped[Optional[uuid.UUID]] = mapped_column(
+        Uuid(as_uuid=True),
+        ForeignKey("claims.claim_id", ondelete="SET NULL"),
+        nullable=True,
+    )
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True),
+        nullable=False,
+        server_default=func.now(),
+    )
+
+    employee: Mapped["Employee"] = relationship(back_populates="history_records")
+

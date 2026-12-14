@@ -1,0 +1,7 @@
+*** Saffron Spice Bistro ***
+Bill #: INV-SEAL-007 | Date: [DATE MISSING]
+Tax ID (GSTIN): 29SYNTH7523F1Z5
+Service Category: MEALS
+Subtotal: ₹485.71
+GST: ₹24.29
+Total: ₹510.00

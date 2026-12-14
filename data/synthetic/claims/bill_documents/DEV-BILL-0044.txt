@@ -1,0 +1,12 @@
+Vendor: Crestline Residency
+Invoice Number: INV-DEV-042
+Invoice Date: 2026-10-12
+GSTIN: 29SYNTH1033F1Z5
+Category: hotels
+Purpose Ref: Regional compliance audit in Mumbai
+Check-In: 2026-10-11 | Check-Out: 2026-10-13
+Nights: 2 | Nightly Rate: ₹5127.87
+Prior Approval Ref: APR-DEV-042
+Subtotal: ₹9767.37
+GST: ₹488.37
+Total: ₹10255.74

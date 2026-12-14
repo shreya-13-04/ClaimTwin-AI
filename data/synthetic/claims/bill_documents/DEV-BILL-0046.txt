@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Emerald Business Suites
+Document Number : INV-DEV-044
+Document Date   : 2026-10-21
+GST Registration: 27SYNTH4502F1Z5
+Check-In: 2026-10-20 | Check-Out: 2026-10-22
+Nights: 2 | Nightly Rate: ₹4423.15
+Prior Approval Ref: APR-DEV-044
+Subtotal: ₹8425.05
+GST: ₹421.25
+Total: ₹8846.30

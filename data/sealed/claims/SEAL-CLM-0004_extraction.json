@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0004",
+  "vendor": "Metro Food Services",
+  "date": "2026-10-02",
+  "amount": 1081.67,
+  "category": "meals",
+  "gst_number": "07SYNTH3022F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0005.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0005",
+      "vendor": "Metro Food Services",
+      "date": "2026-10-02",
+      "amount": 1081.67,
+      "category": "meals",
+      "gst_number": "07SYNTH3022F1Z5",
+      "bill_number": "INV-SEAL-004",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0005.txt"
+    }
+  ]
+}

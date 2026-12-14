@@ -1,0 +1,33 @@
+{
+  "claim_id": "DEV-CLM-0008",
+  "vendor": "GreenLeaf Diner",
+  "date": "2026-10-15",
+  "amount": 224.68,
+  "category": "meals",
+  "gst_number": "27SYNTH5737F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0009.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0009",
+      "vendor": "GreenLeaf Diner",
+      "date": "2026-10-15",
+      "amount": 224.68,
+      "category": "meals",
+      "gst_number": "27SYNTH5737F1Z5",
+      "bill_number": "INV-DEV-008-1",
+      "source_document": "claims/bill_documents/DEV-BILL-0009.txt"
+    },
+    {
+      "bill_id": "DEV-BILL-0010",
+      "vendor": "Saffron Spice Bistro",
+      "date": "2026-10-15",
+      "amount": 285.18,
+      "category": "meals",
+      "gst_number": "29SYNTH1389F1Z5",
+      "bill_number": "INV-DEV-008-2",
+      "source_document": "claims/bill_documents/DEV-BILL-0010.txt"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : MetroWay Fleet
+Document Number : INV-DEV-035
+Document Date   : 2026-10-19
+GST Registration: 07SYNTH1625F1Z5
+Pickup Time: 22:30
+Route: Client site to Hotel
+Airport Travel: No
+Subtotal: ₹399.86
+GST: ₹19.99
+Total: ₹419.85

@@ -1,0 +1,12 @@
+Vendor: Emerald Business Suites
+Invoice Number: INV-DEV-054
+Invoice Date: 2026-10-02
+GSTIN: [NOT PROVIDED]
+Category: hotels
+Purpose Ref: Partner integration review in Hyderabad
+Check-In: 2026-10-01 | Check-Out: 2026-10-02
+Nights: 1 | Nightly Rate: ₹3100.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹2952.38
+GST: ₹147.62
+Total: ₹3100.00

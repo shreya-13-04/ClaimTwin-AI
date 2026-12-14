@@ -1,0 +1,12 @@
+Vendor: Southern Rail Desk
+Invoice Number: INV-SEAL-024-A
+Invoice Date: 2026-10-18
+GSTIN: 33SYNTH3017F1Z5
+Category: trains
+Purpose Ref: Regional compliance audit in Mumbai
+Ticket / PNR: PNR9884291
+Route: BLR -> HYD
+Travel Date: 2026-10-18
+Subtotal: ₹1221.30
+GST: ₹61.07
+Total: ₹1282.37

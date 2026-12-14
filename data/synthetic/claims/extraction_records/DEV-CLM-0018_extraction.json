@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0018",
+  "vendor": "SpiceRoute Kitchen",
+  "date": null,
+  "amount": 510.0,
+  "category": "meals",
+  "gst_number": "29SYNTH2392F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "bill_date"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0020.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0020",
+      "vendor": "SpiceRoute Kitchen",
+      "date": null,
+      "amount": 510.0,
+      "category": "meals",
+      "gst_number": "29SYNTH2392F1Z5",
+      "bill_number": "INV-DEV-018",
+      "source_document": "claims/bill_documents/DEV-BILL-0020.txt"
+    }
+  ]
+}

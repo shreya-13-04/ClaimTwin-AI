@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0050",
+  "vendor": "Emerald Business Suites",
+  "date": "2026-10-17",
+  "amount": 4750.0,
+  "category": "hotels",
+  "gst_number": "27SYNTH6364F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "prior_approval_ref"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0052.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0052",
+      "vendor": "Emerald Business Suites",
+      "date": "2026-10-17",
+      "amount": 4750.0,
+      "category": "hotels",
+      "gst_number": "27SYNTH6364F1Z5",
+      "bill_number": "INV-DEV-050",
+      "source_document": "claims/bill_documents/DEV-BILL-0052.txt"
+    }
+  ]
+}

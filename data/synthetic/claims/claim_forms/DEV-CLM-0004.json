@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0004",
+  "claim_uuid": "9586c704-c1e5-58ef-b1c6-ee171c46d376",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-004",
+  "employee_uuid": "998ac3cf-61cf-5b33-b0aa-6a1297fc8a39",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-17",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 327.4,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0004",
+      "bill_uuid": "ff221235-d422-51f8-a3cb-921359774256",
+      "vendor_name": "Deccan Tiffin Co.",
+      "vendor_normalized": "deccan tiffin co.",
+      "bill_number": "INV-DEV-004",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": 327.4,
+      "category": "meals",
+      "gst_number": "29SYNTH8723F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0004.txt"
+    }
+  ]
+}

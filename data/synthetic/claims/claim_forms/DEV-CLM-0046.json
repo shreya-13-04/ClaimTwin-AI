@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0046",
+  "claim_uuid": "d0982ee4-2fc8-506e-b4e4-f6d028178690",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-021",
+  "employee_uuid": "e5017909-6bf7-5efc-bdb2-e226c8192103",
+  "employee_grade": "M2",
+  "department": "Finance",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-21",
+  "submission_date": "2026-10-23",
+  "claimed_amount": 10461.86,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0048",
+      "bill_uuid": "62305158-ac8b-5c05-a8fb-b5e3ac676ef0",
+      "vendor_name": "Crestline Residency",
+      "vendor_normalized": "crestline residency",
+      "bill_number": "INV-DEV-046",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 10461.86,
+      "category": "hotels",
+      "gst_number": "29SYNTH9507F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-18",
+        "check_out_date": "2026-10-20",
+        "nights": 2,
+        "nightly_rate": 5230.93,
+        "prior_approval_ref": null,
+        "prior_approval_status": "none"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0048.txt"
+    }
+  ]
+}

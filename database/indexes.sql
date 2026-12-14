@@ -37,3 +37,13 @@ CREATE INDEX IF NOT EXISTS idx_audit_events_claim_created_at
 
 CREATE INDEX IF NOT EXISTS idx_audit_events_event_type
     ON audit_events (event_type);
+
+-- Historical expense workload indexes (50k+ rows)
+CREATE INDEX IF NOT EXISTS idx_claim_history_employee_date
+    ON claim_history (employee_id, expense_date DESC);
+
+CREATE INDEX IF NOT EXISTS idx_claim_history_bill_lookup
+    ON claim_history (vendor_normalized, bill_number, expense_date, amount);
+
+CREATE INDEX IF NOT EXISTS idx_claim_history_category_date
+    ON claim_history (category, expense_date);

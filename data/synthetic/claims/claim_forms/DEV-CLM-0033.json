@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0033",
+  "claim_uuid": "1c5337d7-7544-5c97-bdf7-b26e109957cb",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-008",
+  "employee_uuid": "9905fdbd-9bfe-51e9-905d-034fbbf8a7f1",
+  "employee_grade": "M2",
+  "department": "Operations",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-03",
+  "travel_end_date": "2026-10-05",
+  "submission_date": "2026-10-07",
+  "claimed_amount": 383.81,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0035",
+      "bill_uuid": "b58c7c43-9a71-58ed-9d48-0dfa20bd363d",
+      "vendor_name": "Horizon Airport Shuttle",
+      "vendor_normalized": "horizon airport shuttle",
+      "bill_number": "INV-DEV-033",
+      "bill_date": "2026-10-04",
+      "bill_date_raw": "2026-10-04",
+      "amount": 383.81,
+      "category": "cabs",
+      "gst_number": "29SYNTH6340F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": null,
+        "route": "Local client visit",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0035.txt"
+    }
+  ]
+}

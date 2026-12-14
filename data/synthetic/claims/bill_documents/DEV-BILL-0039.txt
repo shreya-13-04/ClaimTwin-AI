@@ -1,0 +1,10 @@
+*** QuickRide Cabs ***
+Bill #: INV-DEV-037 | Date: 10/11/26
+Tax ID (GSTIN): 07SYNTH1337F1Z5
+Service Category: CABS
+Pickup Time: 21:45
+Route: Airport Pickup
+Airport Travel: Yes
+Subtotal: ₹413.26
+GST: ₹20.66
+Total: ₹433.92

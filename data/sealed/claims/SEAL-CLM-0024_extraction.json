@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0024",
+  "vendor": "Southern Rail Desk",
+  "date": "2026-10-18",
+  "amount": 1282.37,
+  "category": "trains",
+  "gst_number": "33SYNTH3017F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0025.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0025",
+      "vendor": "Southern Rail Desk",
+      "date": "2026-10-18",
+      "amount": 1282.37,
+      "category": "trains",
+      "gst_number": "33SYNTH3017F1Z5",
+      "bill_number": "INV-SEAL-024",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0025.txt"
+    }
+  ]
+}

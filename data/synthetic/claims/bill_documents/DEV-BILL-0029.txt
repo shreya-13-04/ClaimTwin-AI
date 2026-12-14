@@ -1,0 +1,12 @@
+Vendor: MetroWay Fleet
+Invoice Number: INV-DEV-027
+Invoice Date: 2026-10-13
+GSTIN: 27SYNTH4022F1Z5
+Category: cabs
+Purpose Ref: Enterprise customer QBR in Pune
+Pickup Time: 10:40
+Route: Airport Terminal 2 to Hotel
+Airport Travel: Yes
+Subtotal: ₹392.64
+GST: ₹19.63
+Total: ₹412.27

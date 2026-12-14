@@ -1,0 +1,34 @@
+{
+  "claim_id": "SEAL-CLM-0001",
+  "claim_uuid": "ae53dd3b-f230-5a1d-ab52-1860f7983b68",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-001",
+  "employee_uuid": "d6c4bc7b-a443-59cb-a1ad-c14680ae5d30",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-12",
+  "travel_end_date": "2026-10-15",
+  "submission_date": "2026-10-16",
+  "claimed_amount": 386.48,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0001",
+      "bill_uuid": "1515315c-f1e3-57dd-8a60-3ab0526abf3e",
+      "vendor_name": "Saffron Spice Bistro",
+      "vendor_normalized": "saffron spice bistro",
+      "bill_number": "INV-SEAL-001",
+      "bill_date": "2026-10-15",
+      "bill_date_raw": "2026-10-15",
+      "amount": 386.48,
+      "category": "meals",
+      "gst_number": "07SYNTH4690F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "sealed/bill_documents/SEAL-BILL-0001.txt"
+    }
+  ]
+}

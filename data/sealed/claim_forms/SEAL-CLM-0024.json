@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0024",
+  "claim_uuid": "6196728e-d22a-5396-a0b9-6341d08a716a",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-009",
+  "employee_uuid": "8c5cf780-330b-5a48-bfe6-9a6c2b4098be",
+  "employee_grade": "L4",
+  "department": "Product",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-16",
+  "travel_end_date": "2026-10-18",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 1282.37,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0025",
+      "bill_uuid": "389ca443-6517-5f06-b591-0e256ec56307",
+      "vendor_name": "Southern Rail Desk",
+      "vendor_normalized": "southern rail desk",
+      "bill_number": "INV-SEAL-024",
+      "bill_date": "2026-10-18",
+      "bill_date_raw": "2026-10-18",
+      "amount": 1282.37,
+      "category": "trains",
+      "gst_number": "33SYNTH3017F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR9884291",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-18"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0025.txt"
+    }
+  ]
+}

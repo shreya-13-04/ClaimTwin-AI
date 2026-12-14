@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : QuickRide Cabs
+Document Number : INV-DEV-023
+Document Date   : 2026-10-16
+GST Registration: 27SYNTH2786F1Z5
+Pickup Time: 22:15
+Route: Office to Residence
+Airport Travel: No
+Subtotal: ₹504.90
+GST: ₹25.25
+Total: ₹530.15

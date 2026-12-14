@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0070",
+  "claim_uuid": "2e32913f-9cf0-53ba-9f50-07bbe9adbd2a",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-020",
+  "employee_uuid": "e1007222-c421-557f-a723-b693555b65e0",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-10",
+  "travel_end_date": "2026-10-12",
+  "submission_date": "2026-10-13",
+  "claimed_amount": 1069.43,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0072",
+      "bill_uuid": "d54b5b71-88fa-5b00-8d34-6a1424991c0e",
+      "vendor_name": "InterCity Rail Booking",
+      "vendor_normalized": "intercity rail booking",
+      "bill_number": "INV-DEV-055-A",
+      "bill_date": "2026-10-12",
+      "bill_date_raw": "2026-10-12",
+      "amount": 1069.43,
+      "category": "trains",
+      "gst_number": "27SYNTH7636F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR5883210",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-12"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0072.txt"
+    }
+  ]
+}

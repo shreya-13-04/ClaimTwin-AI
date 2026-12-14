@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0003",
+  "claim_uuid": "e8d38434-803f-57e7-80fc-124fecd80793",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-003",
+  "employee_uuid": "69699181-422c-50d0-9ced-f086d4c04956",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-13",
+  "travel_end_date": "2026-10-14",
+  "submission_date": "2026-10-16",
+  "claimed_amount": 352.24,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0003",
+      "bill_uuid": "34b6acbd-09e6-52ae-b8f4-5d4cd359dbf6",
+      "vendor_name": "Saffron Spice Bistro",
+      "vendor_normalized": "saffron spice bistro",
+      "bill_number": "INV-DEV-003",
+      "bill_date": "2026-10-14",
+      "bill_date_raw": "2026-10-14",
+      "amount": 352.24,
+      "category": "meals",
+      "gst_number": "07SYNTH1563F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0003.txt"
+    }
+  ]
+}

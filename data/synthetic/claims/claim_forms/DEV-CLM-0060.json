@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0060",
+  "claim_uuid": "e5e2ce9b-9abc-5c4c-86a6-a27ea5144921",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-010",
+  "employee_uuid": "42d3fa0e-4239-587b-b342-ab9f7eaa0205",
+  "employee_grade": "L4",
+  "department": "Operations",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-02",
+  "travel_end_date": "2026-10-05",
+  "submission_date": "2026-10-06",
+  "claimed_amount": 1496.06,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0062",
+      "bill_uuid": "05b2ca3e-e32a-5f02-bc79-f8025fea055d",
+      "vendor_name": "RailConnect Express",
+      "vendor_normalized": "railconnect express",
+      "bill_number": "INV-DEV-060",
+      "bill_date": "2026-10-17",
+      "bill_date_raw": "2026-10-17",
+      "amount": 1496.06,
+      "category": "trains",
+      "gst_number": "27SYNTH6768F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR4370245",
+        "route": "DEL -> JAI",
+        "ticket_travel_date": "2026-10-17"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0062.txt"
+    }
+  ]
+}

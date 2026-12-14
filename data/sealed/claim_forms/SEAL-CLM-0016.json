@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0016",
+  "claim_uuid": "c41a9e6f-70ea-5cbd-9b80-e55c1e5af65d",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-001",
+  "employee_uuid": "d6c4bc7b-a443-59cb-a1ad-c14680ae5d30",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-01",
+  "travel_end_date": "2026-10-04",
+  "submission_date": "2026-10-07",
+  "claimed_amount": 666.45,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0017",
+      "bill_uuid": "e0cfcc20-1331-5ae8-8623-a8ca1b0cb798",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-SEAL-016",
+      "bill_date": null,
+      "bill_date_raw": "10/11/26",
+      "amount": 666.45,
+      "category": "cabs",
+      "gst_number": "07SYNTH4958F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "21:45",
+        "route": "Airport Pickup",
+        "is_airport_travel": true
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0017.txt"
+    }
+  ]
+}

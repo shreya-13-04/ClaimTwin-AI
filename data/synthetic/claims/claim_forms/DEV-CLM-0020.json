@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0020",
+  "claim_uuid": "bfd74fc1-a1c6-5a53-90cc-a6a6495dd746",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-020",
+  "employee_uuid": "e1007222-c421-557f-a723-b693555b65e0",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-21",
+  "claimed_amount": null,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0022",
+      "bill_uuid": "39e364bf-5e1c-531c-b68a-466b802de03f",
+      "vendor_name": "Deccan Tiffin Co.",
+      "vendor_normalized": "deccan tiffin co.",
+      "bill_number": "INV-DEV-020",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": null,
+      "category": "meals",
+      "gst_number": "27SYNTH5146F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0022.txt"
+    }
+  ]
+}

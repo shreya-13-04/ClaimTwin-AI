@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0047",
+  "claim_uuid": "f1745eea-b425-5e54-8239-63c327b56683",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-022",
+  "employee_uuid": "56458726-be22-590c-ac8b-2e52643fe096",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-08",
+  "travel_end_date": "2026-10-10",
+  "submission_date": "2026-10-12",
+  "claimed_amount": 10197.46,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0049",
+      "bill_uuid": "afe26540-301e-54e6-8fdc-22c480877031",
+      "vendor_name": "Crestline Residency",
+      "vendor_normalized": "crestline residency",
+      "bill_number": "INV-DEV-047",
+      "bill_date": "2026-10-10",
+      "bill_date_raw": "2026-10-10",
+      "amount": 10197.46,
+      "category": "hotels",
+      "gst_number": "33SYNTH1218F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-08",
+        "check_out_date": "2026-10-10",
+        "nights": 2,
+        "nightly_rate": 5098.73,
+        "prior_approval_ref": null,
+        "prior_approval_status": "none"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0049.txt"
+    }
+  ]
+}

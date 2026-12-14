@@ -1,0 +1,9 @@
+Vendor: GreenLeaf Diner
+Invoice Number: INV-SEAL-006
+Invoice Date: 2026-10-07
+GSTIN: 29SYNTH1946F1Z5
+Category: meals
+Purpose Ref: Partner integration review in Hyderabad
+Subtotal: ₹438.10
+GST: ₹21.90
+Total: ₹460.00

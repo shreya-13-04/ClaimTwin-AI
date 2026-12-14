@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0053",
+  "vendor": "HarborView Suites",
+  "date": "2026-10-07",
+  "amount": 3100.0,
+  "category": "hotels",
+  "gst_number": null,
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "gst_number"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0055.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0055",
+      "vendor": "HarborView Suites",
+      "date": "2026-10-07",
+      "amount": 3100.0,
+      "category": "hotels",
+      "gst_number": null,
+      "bill_number": "INV-DEV-053",
+      "source_document": "claims/bill_documents/DEV-BILL-0055.txt"
+    }
+  ]
+}

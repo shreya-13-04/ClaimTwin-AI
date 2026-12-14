@@ -1,0 +1,8 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : GreenLeaf Diner
+Document Number : INV-DEV-008-1
+Document Date   : 2026-10-15
+GST Registration: 27SYNTH5737F1Z5
+Subtotal: ₹213.98
+GST: ₹10.70
+Total: ₹224.68

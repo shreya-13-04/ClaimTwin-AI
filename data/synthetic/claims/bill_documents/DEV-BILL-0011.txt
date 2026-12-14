@@ -1,0 +1,9 @@
+Vendor: GreenLeaf Diner
+Invoice Number: INV-DEV-009
+Invoice Date: 2026-10-21
+GSTIN: 29SYNTH1884F1Z5
+Category: meals
+Purpose Ref: Enterprise customer QBR in Pune
+Subtotal: ₹966.57
+GST: ₹48.33
+Total: ₹1014.90

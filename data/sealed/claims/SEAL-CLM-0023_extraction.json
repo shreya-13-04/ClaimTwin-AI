@@ -1,0 +1,25 @@
+{
+  "claim_id": "SEAL-CLM-0023",
+  "vendor": "Emerald Business Suites",
+  "date": "2026-10-21",
+  "amount": 3100.0,
+  "category": "hotels",
+  "gst_number": null,
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "gst_number"
+  ],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0024.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0024",
+      "vendor": "Emerald Business Suites",
+      "date": "2026-10-21",
+      "amount": 3100.0,
+      "category": "hotels",
+      "gst_number": null,
+      "bill_number": "INV-SEAL-023",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0024.txt"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "claim_id": "SEAL-CLM-0018",
+  "claim_uuid": "e16f108d-ddd0-590a-8371-9035fc546595",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-003",
+  "employee_uuid": "b3f93bb9-4563-52b9-b771-1271521255f1",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-08",
+  "travel_end_date": "2026-10-10",
+  "submission_date": "2026-10-11",
+  "claimed_amount": 10805.14,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0019",
+      "bill_uuid": "43534c06-3cb2-58fe-8a7e-5f5d390c6490",
+      "vendor_name": "Crestline Residency",
+      "vendor_normalized": "crestline residency",
+      "bill_number": "INV-SEAL-018",
+      "bill_date": "2026-10-10",
+      "bill_date_raw": "2026-10-10",
+      "amount": 10805.14,
+      "category": "hotels",
+      "gst_number": "29SYNTH4221F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-08",
+        "check_out_date": "2026-10-10",
+        "nights": 2,
+        "nightly_rate": 5402.57,
+        "prior_approval_ref": "APR-SEAL-018",
+        "prior_approval_status": "approved"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0019.txt"
+    }
+  ]
+}

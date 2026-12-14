@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0013",
+  "claim_uuid": "4071f7dd-3fd5-563d-bf10-678f3b42795d",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-013",
+  "employee_uuid": "4090e3a5-b1fd-5edc-8072-c2c33214078f",
+  "employee_grade": "L4",
+  "department": "Product",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-17",
+  "travel_end_date": "2026-10-18",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 869.94,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0014",
+      "bill_uuid": "4e4798e4-99c0-5c17-a994-1fd1972732c9",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-SEAL-013",
+      "bill_date": "2026-10-18",
+      "bill_date_raw": "2026-10-18",
+      "amount": 869.94,
+      "category": "cabs",
+      "gst_number": "29SYNTH8078F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "14:20",
+        "route": "Office to City Center",
+        "is_airport_travel": false
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0014.txt"
+    }
+  ]
+}

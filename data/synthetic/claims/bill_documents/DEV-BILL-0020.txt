@@ -1,0 +1,9 @@
+Vendor: SpiceRoute Kitchen
+Invoice Number: INV-DEV-018
+Invoice Date: [DATE MISSING]
+GSTIN: 29SYNTH2392F1Z5
+Category: meals
+Purpose Ref: Partner integration review in Hyderabad
+Subtotal: ₹485.71
+GST: ₹24.29
+Total: ₹510.00

@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0044",
+  "claim_uuid": "4184c7f8-0fc3-5e24-b3b9-3ac80fac64ee",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-019",
+  "employee_uuid": "61db3794-e459-5a01-9695-d0a101b43b40",
+  "employee_grade": "M2",
+  "department": "Engineering",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-23",
+  "submission_date": "2026-10-25",
+  "claimed_amount": 8846.3,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0046",
+      "bill_uuid": "11ad357b-d2e3-5e7d-8515-6616ce3fc476",
+      "vendor_name": "Emerald Business Suites",
+      "vendor_normalized": "emerald business suites",
+      "bill_number": "INV-DEV-044",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 8846.3,
+      "category": "hotels",
+      "gst_number": "27SYNTH4502F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-20",
+        "check_out_date": "2026-10-22",
+        "nights": 2,
+        "nightly_rate": 4423.15,
+        "prior_approval_ref": "APR-DEV-044",
+        "prior_approval_status": "approved"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0046.txt"
+    }
+  ]
+}

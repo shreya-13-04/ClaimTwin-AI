@@ -1,0 +1,10 @@
+*** QuickRide Cabs ***
+Bill #: INV-SEAL-010 | Date: 2026-10-10
+Tax ID (GSTIN): 07SYNTH4284F1Z5
+Service Category: CABS
+Pickup Time: 22:15
+Route: Office to Residence
+Airport Travel: No
+Subtotal: ₹393.02
+GST: ₹19.65
+Total: ₹412.67

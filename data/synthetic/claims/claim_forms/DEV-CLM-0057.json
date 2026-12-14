@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0057",
+  "claim_uuid": "2bb34fbe-166a-57e8-86f2-be868e32b833",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-007",
+  "employee_uuid": "5e1e37c7-38cf-52d0-9068-9aa8ee23e55a",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-09",
+  "travel_end_date": "2026-10-12",
+  "submission_date": "2026-10-13",
+  "claimed_amount": 2308.55,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0059",
+      "bill_uuid": "87071301-8ed1-5283-994b-72e1e9979569",
+      "vendor_name": "RailConnect Express",
+      "vendor_normalized": "railconnect express",
+      "bill_number": "INV-DEV-057",
+      "bill_date": "2026-10-12",
+      "bill_date_raw": "2026-10-12",
+      "amount": 2308.55,
+      "category": "trains",
+      "gst_number": "29SYNTH4246F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR6533128",
+        "route": "MAS -> BLR",
+        "ticket_travel_date": "2026-10-12"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0059.txt"
+    }
+  ]
+}

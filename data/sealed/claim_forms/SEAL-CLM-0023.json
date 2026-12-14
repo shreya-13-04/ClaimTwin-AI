@@ -1,0 +1,41 @@
+{
+  "claim_id": "SEAL-CLM-0023",
+  "claim_uuid": "75374852-42f0-50ef-855b-7c302af841d0",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-008",
+  "employee_uuid": "86405902-fc2e-5906-8dc0-9762efb60849",
+  "employee_grade": "M1",
+  "department": "Sales",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-21",
+  "travel_end_date": "2026-10-24",
+  "submission_date": "2026-10-25",
+  "claimed_amount": 3100.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0024",
+      "bill_uuid": "ba85be0f-e7f3-5c70-af2e-07bb69c02b3a",
+      "vendor_name": "Emerald Business Suites",
+      "vendor_normalized": "emerald business suites",
+      "bill_number": "INV-SEAL-023",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 3100.0,
+      "category": "hotels",
+      "gst_number": null,
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-21",
+        "check_out_date": "2026-10-22",
+        "nights": 1,
+        "nightly_rate": 3100.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0024.txt"
+    }
+  ]
+}

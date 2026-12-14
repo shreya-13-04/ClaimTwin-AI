@@ -1,0 +1,7 @@
+*** [VENDOR ILLEGIBLE / MISSING] ***
+Bill #: INV-DEV-016 | Date: 2026-10-20
+Tax ID (GSTIN): 07SYNTH6419F1Z5
+Service Category: MEALS
+Subtotal: ₹400.00
+GST: ₹20.00
+Total: ₹420.00

@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0031",
+  "claim_uuid": "b9e33326-e148-52a8-abda-81d3adb75d66",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-006",
+  "employee_uuid": "691b9b3c-6e4f-5f6a-88a8-3c9a557caa5b",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-09",
+  "travel_end_date": "2026-10-11",
+  "submission_date": "2026-10-12",
+  "claimed_amount": 547.4,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0033",
+      "bill_uuid": "744985e5-dc82-5a1b-ad54-6a2a4d499151",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-DEV-031",
+      "bill_date": "2026-10-09",
+      "bill_date_raw": "2026-10-09",
+      "amount": 547.4,
+      "category": "cabs",
+      "gst_number": "33SYNTH9853F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "14:20",
+        "route": "Office to City Center",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0033.txt"
+    }
+  ]
+}

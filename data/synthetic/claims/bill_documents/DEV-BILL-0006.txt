@@ -1,0 +1,9 @@
+Vendor: Metro Food Services
+Invoice Number: INV-DEV-006
+Invoice Date: 2026-10-13
+GSTIN: 07SYNTH9418F1Z5
+Category: meals
+Purpose Ref: Regional compliance audit in Mumbai
+Subtotal: ₹303.18
+GST: ₹15.16
+Total: ₹318.34

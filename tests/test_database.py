@@ -209,7 +209,7 @@ def test_sql_files_exist_and_contain_expected_definitions() -> None:
 
     assert "GROUP BY" in meal_sql
     assert "SUM(b.amount)" in meal_sql
-    assert "LOWER(b.category) = 'meal'" in meal_sql
+    assert "LOWER(b.category) IN ('meal', 'meals')" in meal_sql
 
 
 def test_normalize_database_url_and_missing_config(

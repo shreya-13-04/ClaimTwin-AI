@@ -1,0 +1,12 @@
+Vendor: InterCity Rail Booking
+Invoice Number: INV-DEV-063
+Invoice Date: 2026-10-15
+GSTIN: 33SYNTH1295F1Z5
+Category: trains
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Ticket / PNR: [MISSING]
+Route: MAS -> BLR
+Travel Date: 2026-10-15
+Subtotal: ₹1396.74
+GST: ₹69.84
+Total: ₹1466.58

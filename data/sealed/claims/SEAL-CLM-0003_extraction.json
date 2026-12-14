@@ -1,0 +1,33 @@
+{
+  "claim_id": "SEAL-CLM-0003",
+  "vendor": "GreenLeaf Diner",
+  "date": "2026-10-04",
+  "amount": 272.68,
+  "category": "meals",
+  "gst_number": "07SYNTH7078F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0003.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0003",
+      "vendor": "GreenLeaf Diner",
+      "date": "2026-10-04",
+      "amount": 272.68,
+      "category": "meals",
+      "gst_number": "07SYNTH7078F1Z5",
+      "bill_number": "INV-SEAL-003-1",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0003.txt"
+    },
+    {
+      "bill_id": "SEAL-BILL-0004",
+      "vendor": "Deccan Tiffin Co.",
+      "date": "2026-10-04",
+      "amount": 322.0,
+      "category": "meals",
+      "gst_number": "27SYNTH5439F1Z5",
+      "bill_number": "INV-SEAL-003-2",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0004.txt"
+    }
+  ]
+}

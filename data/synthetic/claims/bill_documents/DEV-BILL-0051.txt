@@ -1,0 +1,10 @@
+*** HarborView Suites ***
+Bill #: INV-DEV-049 | Date: 2026-10-16
+Tax ID (GSTIN): 27SYNTH2937F1Z5
+Service Category: HOTELS
+Check-In: 2026-10-15 | Check-Out: 2026-10-16
+Nights: 1 | Nightly Rate: ₹4750.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹4523.81
+GST: ₹226.19
+Total: ₹4750.00

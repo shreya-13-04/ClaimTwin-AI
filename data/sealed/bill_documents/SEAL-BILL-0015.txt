@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : MetroWay Fleet
+Document Number : INV-SEAL-014
+Document Date   : 2026-10-15
+GST Registration: 07SYNTH7826F1Z5
+Pickup Time: [NOT RECORDED]
+Route: Local client visit
+Airport Travel: No
+Subtotal: ₹556.70
+GST: ₹27.84
+Total: ₹584.54

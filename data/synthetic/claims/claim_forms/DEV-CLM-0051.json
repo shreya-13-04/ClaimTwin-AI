@@ -1,0 +1,42 @@
+{
+  "claim_id": "DEV-CLM-0051",
+  "claim_uuid": "8e01bd54-7c28-538a-98f0-95e35b5d0708",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-001",
+  "employee_uuid": "2dd03c26-e5cb-5d1a-a4be-4f14446a4eec",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-14",
+  "travel_end_date": "2026-10-15",
+  "submission_date": "2026-10-18",
+  "claimed_amount": 3750.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0053",
+      "bill_uuid": "fb21a497-7e20-5763-9e4f-1a98e765fecb",
+      "vendor_name": "Deccan Crest Inn",
+      "vendor_normalized": "deccan crest inn",
+      "bill_number": "INV-DEV-051",
+      "bill_date": "2026-10-15",
+      "bill_date_raw": "2026-10-15",
+      "amount": 3200.0,
+      "category": "hotels",
+      "gst_number": "07SYNTH7953F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-14",
+        "check_out_date": "2026-10-15",
+        "nights": 1,
+        "nightly_rate": 3200.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required",
+        "claimed_form_amount_override": 3750.0
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0053.txt"
+    }
+  ]
+}

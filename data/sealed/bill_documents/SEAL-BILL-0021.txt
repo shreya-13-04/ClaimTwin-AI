@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Deccan Crest Inn
+Document Number : INV-SEAL-020
+Document Date   : 2026-10-05
+GST Registration: 27SYNTH6283F1Z5
+Check-In: 2026-10-05 | Check-Out: 2026-10-06
+Nights: 1 | Nightly Rate: ₹5448.05
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹5188.62
+GST: ₹259.43
+Total: ₹5448.05

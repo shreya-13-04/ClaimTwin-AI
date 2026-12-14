@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0012",
+  "vendor": "Horizon Airport Shuttle",
+  "date": "2026-10-20",
+  "amount": 758.61,
+  "category": "cabs",
+  "gst_number": "27SYNTH3743F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0013.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0013",
+      "vendor": "Horizon Airport Shuttle",
+      "date": "2026-10-20",
+      "amount": 758.61,
+      "category": "cabs",
+      "gst_number": "27SYNTH3743F1Z5",
+      "bill_number": "INV-SEAL-012",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0013.txt"
+    }
+  ]
+}

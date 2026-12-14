@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0040",
+  "claim_uuid": "67c22474-b528-5c29-9f86-d1eba82a38b8",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-015",
+  "employee_uuid": "e5fedc03-3657-529c-b7c4-50a740862f56",
+  "employee_grade": "L3",
+  "department": "Operations",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-21",
+  "submission_date": "2026-10-24",
+  "claimed_amount": 2638.37,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0042",
+      "bill_uuid": "a27d0966-a934-5767-990c-d9e7c902413f",
+      "vendor_name": "HarborView Suites",
+      "vendor_normalized": "harborview suites",
+      "bill_number": "INV-DEV-040",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": 2638.37,
+      "category": "hotels",
+      "gst_number": "07SYNTH6658F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-19",
+        "check_out_date": "2026-10-20",
+        "nights": 1,
+        "nightly_rate": 2638.37,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0042.txt"
+    }
+  ]
+}

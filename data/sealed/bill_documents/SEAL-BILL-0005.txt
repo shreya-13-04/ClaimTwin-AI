@@ -1,0 +1,7 @@
+*** Metro Food Services ***
+Bill #: INV-SEAL-004 | Date: 2026-10-02
+Tax ID (GSTIN): 07SYNTH3022F1Z5
+Service Category: MEALS
+Subtotal: ₹1030.16
+GST: ₹51.51
+Total: ₹1081.67

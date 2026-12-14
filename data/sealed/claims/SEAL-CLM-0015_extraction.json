@@ -1,0 +1,25 @@
+{
+  "claim_id": "SEAL-CLM-0015",
+  "vendor": "QuickRide Cabs",
+  "date": "2026-10-11",
+  "amount": 445.09,
+  "category": "cabs",
+  "gst_number": "27SYNTH5037F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "trip_purpose"
+  ],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0016.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0016",
+      "vendor": "QuickRide Cabs",
+      "date": "2026-10-11",
+      "amount": 445.09,
+      "category": "cabs",
+      "gst_number": "27SYNTH5037F1Z5",
+      "bill_number": "INV-SEAL-015",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0016.txt"
+    }
+  ]
+}

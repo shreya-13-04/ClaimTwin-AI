@@ -1,0 +1,10 @@
+*** Emerald Business Suites ***
+Bill #: INV-DEV-043 | Date: 2026-10-22
+Tax ID (GSTIN): 29SYNTH8366F1Z5
+Service Category: HOTELS
+Check-In: 2026-10-21 | Check-Out: 2026-10-23
+Nights: 2 | Nightly Rate: ₹4948.37
+Prior Approval Ref: APR-DEV-043
+Subtotal: ₹9425.47
+GST: ₹471.27
+Total: ₹9896.74

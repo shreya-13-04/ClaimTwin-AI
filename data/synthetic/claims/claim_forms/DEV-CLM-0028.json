@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0028",
+  "claim_uuid": "61a59327-68a9-5d04-a575-3efdcc7eb4f1",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-003",
+  "employee_uuid": "69699181-422c-50d0-9ced-f086d4c04956",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-23",
+  "submission_date": "2026-10-24",
+  "claimed_amount": 825.87,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0030",
+      "bill_uuid": "233aef3d-f2c5-54e3-a21c-17ea620a2260",
+      "vendor_name": "Horizon Airport Shuttle",
+      "vendor_normalized": "horizon airport shuttle",
+      "bill_number": "INV-DEV-028",
+      "bill_date": "2026-10-23",
+      "bill_date_raw": "2026-10-23",
+      "amount": 825.87,
+      "category": "cabs",
+      "gst_number": "33SYNTH6325F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "10:40",
+        "route": "Airport Terminal 2 to Hotel",
+        "is_airport_travel": true
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0030.txt"
+    }
+  ]
+}

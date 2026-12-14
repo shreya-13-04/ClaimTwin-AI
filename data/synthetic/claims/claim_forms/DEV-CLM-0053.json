@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0053",
+  "claim_uuid": "2016f1a6-a950-5937-ae86-be3a6c550a11",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-003",
+  "employee_uuid": "69699181-422c-50d0-9ced-f086d4c04956",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-07",
+  "travel_end_date": "2026-10-09",
+  "submission_date": "2026-10-11",
+  "claimed_amount": 3100.0,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0055",
+      "bill_uuid": "cd73f3a7-b188-5084-84d3-a2a8a492c01b",
+      "vendor_name": "HarborView Suites",
+      "vendor_normalized": "harborview suites",
+      "bill_number": "INV-DEV-053",
+      "bill_date": "2026-10-07",
+      "bill_date_raw": "2026-10-07",
+      "amount": 3100.0,
+      "category": "hotels",
+      "gst_number": null,
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-07",
+        "check_out_date": "2026-10-08",
+        "nights": 1,
+        "nightly_rate": 3100.0,
+        "prior_approval_ref": null,
+        "prior_approval_status": "not_required"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0055.txt"
+    }
+  ]
+}

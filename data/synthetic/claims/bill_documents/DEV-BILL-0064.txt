@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Southern Rail Desk
+Document Number : INV-DEV-062
+Document Date   : 2026-10-16
+GST Registration: 33SYNTH8524F1Z5
+Ticket / PNR: [MISSING]
+Route: BOM -> PNQ
+Travel Date: 2026-10-16
+Subtotal: ₹2096.71
+GST: ₹104.84
+Total: ₹2201.55

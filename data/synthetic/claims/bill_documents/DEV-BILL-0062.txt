@@ -1,0 +1,12 @@
+Vendor: RailConnect Express
+Invoice Number: INV-DEV-060
+Invoice Date: 2026-10-17
+GSTIN: 27SYNTH6768F1Z5
+Category: trains
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Ticket / PNR: PNR4370245
+Route: DEL -> JAI
+Travel Date: 2026-10-17
+Subtotal: ₹1424.82
+GST: ₹71.24
+Total: ₹1496.06

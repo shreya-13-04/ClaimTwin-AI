@@ -1,0 +1,29 @@
+{
+  "claim_count": 70,
+  "bill_count": 72,
+  "category_counts": {
+    "cabs": 17,
+    "hotels": 16,
+    "meals": 24,
+    "trains": 13
+  },
+  "decision_counts": {
+    "approve": 26,
+    "needs_more_info": 25,
+    "reject": 19
+  },
+  "edge_case_counts": {
+    "ambiguous_info": 7,
+    "duplicate_bill_number_diff_vendor": 2,
+    "duplicate_exact": 3,
+    "duplicate_same_vendor_date_diff_amount": 1,
+    "missing_info": 14,
+    "near_duplicate": 1,
+    "policy_violation": 16,
+    "valid": 26
+  },
+  "seed": 20260101,
+  "dataset_version": "1.0.0",
+  "policy_version": "v1",
+  "generation_timestamp": "2026-10-31T00:00:00Z"
+}

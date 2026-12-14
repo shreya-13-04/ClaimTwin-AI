@@ -1,0 +1,12 @@
+Vendor: Crestline Residency
+Invoice Number: INV-SEAL-018
+Invoice Date: 2026-10-10
+GSTIN: 29SYNTH4221F1Z5
+Category: hotels
+Purpose Ref: Enterprise customer QBR in Pune
+Check-In: 2026-10-08 | Check-Out: 2026-10-10
+Nights: 2 | Nightly Rate: ₹5402.57
+Prior Approval Ref: APR-SEAL-018
+Subtotal: ₹10290.61
+GST: ₹514.53
+Total: ₹10805.14

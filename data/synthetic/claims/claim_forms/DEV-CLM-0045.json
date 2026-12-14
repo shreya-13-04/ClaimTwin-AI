@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0045",
+  "claim_uuid": "20246038-26d9-50fa-a83a-a8b2bae5d814",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-020",
+  "employee_uuid": "e1007222-c421-557f-a723-b693555b65e0",
+  "employee_grade": "M1",
+  "department": "Engineering",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-09",
+  "travel_end_date": "2026-10-12",
+  "submission_date": "2026-10-15",
+  "claimed_amount": 5830.45,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0047",
+      "bill_uuid": "b10a4952-1eb0-5e34-90b2-9946f53c7261",
+      "vendor_name": "Deccan Crest Inn",
+      "vendor_normalized": "deccan crest inn",
+      "bill_number": "INV-DEV-045",
+      "bill_date": "2026-10-10",
+      "bill_date_raw": "2026-10-10",
+      "amount": 5830.45,
+      "category": "hotels",
+      "gst_number": "27SYNTH7045F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-09",
+        "check_out_date": "2026-10-10",
+        "nights": 1,
+        "nightly_rate": 5830.45,
+        "prior_approval_ref": null,
+        "prior_approval_status": "none"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0047.txt"
+    }
+  ]
+}

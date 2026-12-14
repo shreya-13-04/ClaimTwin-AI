@@ -1,0 +1,10 @@
+*** Horizon Airport Shuttle ***
+Bill #: INV-DEV-028 | Date: 2026-10-23
+Tax ID (GSTIN): 33SYNTH6325F1Z5
+Service Category: CABS
+Pickup Time: 10:40
+Route: Airport Terminal 2 to Hotel
+Airport Travel: Yes
+Subtotal: ₹786.54
+GST: ₹39.33
+Total: ₹825.87

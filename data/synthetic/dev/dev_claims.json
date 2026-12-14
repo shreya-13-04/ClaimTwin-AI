@@ -1,0 +1,492 @@
+[
+  {
+    "claim_id": "DEV-CLM-0001",
+    "claim_uuid": "a53d4fc3-a1a1-5b8b-8d8b-4101a01f8682",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0001.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0001_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0002",
+    "claim_uuid": "894380c6-28ef-5e70-9471-60fe53be8440",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0002.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0002_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0003",
+    "claim_uuid": "e8d38434-803f-57e7-80fc-124fecd80793",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0003.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0003_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0004",
+    "claim_uuid": "9586c704-c1e5-58ef-b1c6-ee171c46d376",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0004.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0004_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0005",
+    "claim_uuid": "4408a6c8-4e16-58e7-925c-ff7a0bc675fb",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0005.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0005_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0006",
+    "claim_uuid": "d6ed559f-4454-5c4b-8db5-2655a3e31243",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0006.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0006_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0007",
+    "claim_uuid": "c765072f-3e1a-599c-8ef3-f1e6b367db7d",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0007.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0007_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0008",
+    "claim_uuid": "433e846b-eefe-522b-b2c6-84c9b9181af0",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0008.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0008_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0009",
+    "claim_uuid": "733c3877-79a8-5a91-abfa-8e27ad7264b2",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0009.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0009_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0010",
+    "claim_uuid": "952f9b3f-95d0-52fb-ad0e-c1b0e1fc04a0",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0010.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0010_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0011",
+    "claim_uuid": "c12430d7-59fa-54f8-af2c-118b0c70ead2",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0011.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0011_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0012",
+    "claim_uuid": "778f09cd-57c3-515f-b60c-a9fdc3cdd8de",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0012.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0012_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0013",
+    "claim_uuid": "b376a5fa-2863-5e0d-ae58-aad17510d41a",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0013.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0013_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0014",
+    "claim_uuid": "8d002610-8451-5346-ba6a-366b68506260",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0014.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0014_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0015",
+    "claim_uuid": "c7b6e96a-5ba1-5fcc-bac7-e950747c63d4",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0015.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0015_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0016",
+    "claim_uuid": "bee9167f-6cae-5c8d-9cd9-3293d7b75811",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0016.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0016_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0017",
+    "claim_uuid": "6fe66855-e6ff-5fa0-a54d-1446e05b8464",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0017.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0017_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0018",
+    "claim_uuid": "1ee91a31-f9d9-530a-b813-0e821a8c1832",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0018.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0018_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0019",
+    "claim_uuid": "d6a6bd36-9803-506f-b151-c2c45a1e6ffe",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0019.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0019_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0020",
+    "claim_uuid": "bfd74fc1-a1c6-5a53-90cc-a6a6495dd746",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0020.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0020_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0021",
+    "claim_uuid": "fa41b2e7-9ae4-5c13-bef1-316573783573",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0021.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0021_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0022",
+    "claim_uuid": "630e06ba-583a-54b5-8e31-4fb0cc21e117",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0022.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0022_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0023",
+    "claim_uuid": "6da63d96-6fd2-580b-90b6-95f144a3e9f7",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0023.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0023_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0024",
+    "claim_uuid": "879ebb91-8eed-5668-81cf-603c5c05da95",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0024.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0024_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0025",
+    "claim_uuid": "47de712d-45b1-5daf-a960-5b3ecab494ad",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0025.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0025_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0026",
+    "claim_uuid": "74be2865-cd5e-59e6-a4c0-0ccca1b40091",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0026.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0026_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0027",
+    "claim_uuid": "e4e06f87-fb06-5355-838d-110dcacd5d20",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0027.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0027_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0028",
+    "claim_uuid": "61a59327-68a9-5d04-a575-3efdcc7eb4f1",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0028.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0028_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0029",
+    "claim_uuid": "24418fcc-7029-529e-ad23-fcb5a8f6e63a",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0029.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0029_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0030",
+    "claim_uuid": "c5c668cd-bd57-5e63-968b-1204ac4ff5b2",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0030.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0030_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0031",
+    "claim_uuid": "b9e33326-e148-52a8-abda-81d3adb75d66",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0031.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0031_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0032",
+    "claim_uuid": "4e96ac22-5baa-599c-b5ac-ff487b076a24",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0032.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0032_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0033",
+    "claim_uuid": "1c5337d7-7544-5c97-bdf7-b26e109957cb",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0033.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0033_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0034",
+    "claim_uuid": "13aafc5b-21d5-5827-a500-bddf3bd6603c",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0034.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0034_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0035",
+    "claim_uuid": "cedd6f7a-b8a7-5516-ad4a-a7e0ed168a40",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0035.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0035_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0036",
+    "claim_uuid": "9254ef7e-4354-5a3f-a207-673063855410",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0036.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0036_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0037",
+    "claim_uuid": "ae3ab0c0-8b11-52c3-bf88-63e8a4c45234",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0037.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0037_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0038",
+    "claim_uuid": "17c7bc95-e218-5a74-a764-2979f694dea4",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0038.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0038_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0039",
+    "claim_uuid": "c3065828-5abc-556e-8f35-00ffcaedf9fa",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0039.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0039_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0040",
+    "claim_uuid": "67c22474-b528-5c29-9f86-d1eba82a38b8",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0040.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0040_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0041",
+    "claim_uuid": "328e13ff-e5fc-5f51-a2df-d29677eaf13f",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0041.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0041_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0042",
+    "claim_uuid": "30a70d27-7513-5067-b2fd-92a73665e778",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0042.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0042_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0043",
+    "claim_uuid": "14025fee-1c71-51ab-b2fd-57692f143310",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0043.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0043_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0044",
+    "claim_uuid": "4184c7f8-0fc3-5e24-b3b9-3ac80fac64ee",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0044.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0044_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0045",
+    "claim_uuid": "20246038-26d9-50fa-a83a-a8b2bae5d814",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0045.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0045_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0046",
+    "claim_uuid": "d0982ee4-2fc8-506e-b4e4-f6d028178690",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0046.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0046_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0047",
+    "claim_uuid": "f1745eea-b425-5e54-8239-63c327b56683",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0047.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0047_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0048",
+    "claim_uuid": "4cf399f5-cbc1-5f4c-8094-9c21f6bd3eb9",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0048.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0048_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0049",
+    "claim_uuid": "38334588-4dbe-5643-8b40-f24024cab92e",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0049.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0049_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0050",
+    "claim_uuid": "6920d67e-95b4-5c6f-afe5-e24c0cdd0549",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0050.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0050_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0051",
+    "claim_uuid": "8e01bd54-7c28-538a-98f0-95e35b5d0708",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0051.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0051_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0052",
+    "claim_uuid": "0d8b5744-23cb-5d6b-ab4f-909f082ba1fa",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0052.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0052_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0053",
+    "claim_uuid": "2016f1a6-a950-5937-ae86-be3a6c550a11",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0053.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0053_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0054",
+    "claim_uuid": "68ff8377-37bf-5ba9-90f9-cd7c1e561f2b",
+    "category": "hotels",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0054.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0054_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0055",
+    "claim_uuid": "c5903b10-3768-510d-bfc4-747594241756",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0055.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0055_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0056",
+    "claim_uuid": "fdd5f966-e47f-57e2-b83c-cdc8f7063195",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0056.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0056_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0057",
+    "claim_uuid": "2bb34fbe-166a-57e8-86f2-be868e32b833",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0057.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0057_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0058",
+    "claim_uuid": "362c9c49-70c3-530c-b7ab-41ead8756655",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0058.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0058_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0059",
+    "claim_uuid": "d62205d4-576a-5d45-b4eb-b8f438bde14b",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0059.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0059_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0060",
+    "claim_uuid": "e5e2ce9b-9abc-5c4c-86a6-a27ea5144921",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0060.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0060_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0061",
+    "claim_uuid": "5ba030a5-cb7c-5e03-8ac5-3d1c0e604321",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0061.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0061_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0062",
+    "claim_uuid": "3dc01fc1-32e3-5808-aa6a-0e70ed83eb94",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0062.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0062_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0063",
+    "claim_uuid": "409628b0-842d-5684-a678-7e65258f2eb7",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0063.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0063_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0064",
+    "claim_uuid": "6270cbe3-9c62-5949-bfbe-f0c8de5be413",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0064.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0064_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0065",
+    "claim_uuid": "addad11c-ccb7-5b50-8ba6-7a4b78c1602e",
+    "category": "cabs",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0065.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0065_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0066",
+    "claim_uuid": "fb8ce33d-eaee-5772-91da-f383323d95e2",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0066.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0066_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0067",
+    "claim_uuid": "1c27b856-d873-5a3d-abf7-957f332babd8",
+    "category": "meals",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0067.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0067_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0068",
+    "claim_uuid": "ac1a715c-3c56-5246-a29f-c3224eb3849a",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0068.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0068_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0069",
+    "claim_uuid": "b6c0432d-ef9f-5ea4-a783-91f3cca16263",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0069.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0069_extraction.json"
+  },
+  {
+    "claim_id": "DEV-CLM-0070",
+    "claim_uuid": "2e32913f-9cf0-53ba-9f50-07bbe9adbd2a",
+    "category": "trains",
+    "claim_form_path": "claims/claim_forms/DEV-CLM-0070.json",
+    "extraction_path": "claims/extraction_records/DEV-CLM-0070_extraction.json"
+  }
+]

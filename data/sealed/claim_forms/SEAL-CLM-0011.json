@@ -1,0 +1,38 @@
+{
+  "claim_id": "SEAL-CLM-0011",
+  "claim_uuid": "b276213f-2b73-5502-aa32-599c20b0f70b",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-011",
+  "employee_uuid": "84cb76fe-92b5-5e3e-b0aa-64bb76d44bf0",
+  "employee_grade": "M2",
+  "department": "Sales",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-19",
+  "submission_date": "2026-10-20",
+  "claimed_amount": 322.71,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0012",
+      "bill_uuid": "d73d12b6-7116-55f7-8d01-0225c87721f9",
+      "vendor_name": "UrbanLink Mobility",
+      "vendor_normalized": "urbanlink mobility",
+      "bill_number": "INV-SEAL-011",
+      "bill_date": "2026-10-18",
+      "bill_date_raw": "2026-10-18",
+      "amount": 322.71,
+      "category": "cabs",
+      "gst_number": "07SYNTH7562F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "10:40",
+        "route": "Airport Terminal 2 to Hotel",
+        "is_airport_travel": true
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0012.txt"
+    }
+  ]
+}

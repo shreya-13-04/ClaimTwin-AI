@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : HarborView Suites
+Document Number : INV-DEV-053
+Document Date   : 2026-10-07
+GST Registration: [NOT PROVIDED]
+Check-In: 2026-10-07 | Check-Out: 2026-10-08
+Nights: 1 | Nightly Rate: ₹3100.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹2952.38
+GST: ₹147.62
+Total: ₹3100.00

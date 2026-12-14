@@ -1,0 +1,9 @@
+Vendor: Deccan Tiffin Co.
+Invoice Number: INV-DEV-015
+Invoice Date: 2026-10-14
+GSTIN: 29SYNTH2772F1Z5
+Category: meals
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Subtotal: ₹438.10
+GST: ₹21.90
+Total: ₹460.00

@@ -1,0 +1,12 @@
+Vendor: RailConnect Express
+Invoice Number: INV-DEV-057
+Invoice Date: 2026-10-12
+GSTIN: 29SYNTH4246F1Z5
+Category: trains
+Purpose Ref: Partner integration review in Hyderabad
+Ticket / PNR: PNR6533128
+Route: MAS -> BLR
+Travel Date: 2026-10-12
+Subtotal: ₹2198.62
+GST: ₹109.93
+Total: ₹2308.55

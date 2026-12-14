@@ -1,0 +1,9 @@
+Vendor: Saffron Spice Bistro
+Invoice Number: INV-DEV-003
+Invoice Date: 2026-10-14
+GSTIN: 07SYNTH1563F1Z5
+Category: meals
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Subtotal: ₹335.47
+GST: ₹16.77
+Total: ₹352.24

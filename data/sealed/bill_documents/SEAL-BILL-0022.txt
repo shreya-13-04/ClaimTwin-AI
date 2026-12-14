@@ -1,0 +1,12 @@
+Vendor: Crestline Residency
+Invoice Number: INV-SEAL-021
+Invoice Date: 2026-10-18
+GSTIN: 33SYNTH3924F1Z5
+Category: hotels
+Purpose Ref: Regional compliance audit in Mumbai
+Check-In: 2026-10-15 | Check-Out: 2026-10-17
+Nights: 2 | Nightly Rate: ₹4750.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹9047.62
+GST: ₹452.38
+Total: ₹9500.00

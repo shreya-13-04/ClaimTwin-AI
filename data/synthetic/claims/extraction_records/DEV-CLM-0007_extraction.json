@@ -1,0 +1,33 @@
+{
+  "claim_id": "DEV-CLM-0007",
+  "vendor": "SpiceRoute Kitchen",
+  "date": "2026-10-21",
+  "amount": 326.56,
+  "category": "meals",
+  "gst_number": "29SYNTH5723F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0007.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0007",
+      "vendor": "SpiceRoute Kitchen",
+      "date": "2026-10-21",
+      "amount": 326.56,
+      "category": "meals",
+      "gst_number": "29SYNTH5723F1Z5",
+      "bill_number": "INV-DEV-007-1",
+      "source_document": "claims/bill_documents/DEV-BILL-0007.txt"
+    },
+    {
+      "bill_id": "DEV-BILL-0008",
+      "vendor": "Saffron Spice Bistro",
+      "date": "2026-10-21",
+      "amount": 268.06,
+      "category": "meals",
+      "gst_number": "33SYNTH7898F1Z5",
+      "bill_number": "INV-DEV-007-2",
+      "source_document": "claims/bill_documents/DEV-BILL-0008.txt"
+    }
+  ]
+}

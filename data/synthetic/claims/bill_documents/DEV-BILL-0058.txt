@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Southern Rail Desk
+Document Number : INV-DEV-056
+Document Date   : 2026-10-21
+GST Registration: 07SYNTH1513F1Z5
+Ticket / PNR: PNR6778445
+Route: DEL -> JAI
+Travel Date: 2026-10-21
+Subtotal: ₹692.70
+GST: ₹34.64
+Total: ₹727.34

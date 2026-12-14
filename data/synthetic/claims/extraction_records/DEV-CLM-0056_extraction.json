@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0056",
+  "vendor": "Southern Rail Desk",
+  "date": "2026-10-21",
+  "amount": 727.34,
+  "category": "trains",
+  "gst_number": "07SYNTH1513F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0058.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0058",
+      "vendor": "Southern Rail Desk",
+      "date": "2026-10-21",
+      "amount": 727.34,
+      "category": "trains",
+      "gst_number": "07SYNTH1513F1Z5",
+      "bill_number": "INV-DEV-056",
+      "source_document": "claims/bill_documents/DEV-BILL-0058.txt"
+    }
+  ]
+}

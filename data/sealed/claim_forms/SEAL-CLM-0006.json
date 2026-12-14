@@ -1,0 +1,36 @@
+{
+  "claim_id": "SEAL-CLM-0006",
+  "claim_uuid": "ef4d19dd-51fa-5b98-a0a9-2b3b25e2cdbc",
+  "dataset_split": "sealed",
+  "policy_version": "v1",
+  "synthetic_employee_id": "SEAL-EMP-005",
+  "employee_uuid": "03a6efca-c59d-5ec1-860d-f6cd169d5e07",
+  "employee_grade": "L2",
+  "department": "Operations",
+  "trip_purpose": "Partner integration review in Hyderabad",
+  "travel_start_date": "2026-10-07",
+  "travel_end_date": "2026-10-10",
+  "submission_date": "2026-10-13",
+  "claimed_amount": 460.0,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0007",
+      "bill_uuid": "0ce98096-f574-55eb-a93f-7e37f82b4a39",
+      "vendor_name": "GreenLeaf Diner",
+      "vendor_normalized": "greenleaf diner",
+      "bill_number": "INV-SEAL-006",
+      "bill_date": "2026-10-07",
+      "bill_date_raw": "2026-10-07",
+      "amount": 460.0,
+      "category": "meals",
+      "gst_number": "29SYNTH1946F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Dinner"
+      },
+      "source_document": "sealed/bill_documents/SEAL-BILL-0007.txt"
+    }
+  ]
+}

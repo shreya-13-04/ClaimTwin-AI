@@ -1,0 +1,53 @@
+{
+  "claim_id": "DEV-CLM-0007",
+  "claim_uuid": "c765072f-3e1a-599c-8ef3-f1e6b367db7d",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-007",
+  "employee_uuid": "5e1e37c7-38cf-52d0-9068-9aa8ee23e55a",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-21",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 594.62,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0007",
+      "bill_uuid": "7b1ff092-8aca-5708-b202-c3ef020d5bc5",
+      "vendor_name": "SpiceRoute Kitchen",
+      "vendor_normalized": "spiceroute kitchen",
+      "bill_number": "INV-DEV-007-1",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 326.56,
+      "category": "meals",
+      "gst_number": "29SYNTH5723F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Business meal"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0007.txt"
+    },
+    {
+      "bill_id": "DEV-BILL-0008",
+      "bill_uuid": "e636b2b0-f283-5e7a-912c-8e18293433a4",
+      "vendor_name": "Saffron Spice Bistro",
+      "vendor_normalized": "saffron spice bistro",
+      "bill_number": "INV-DEV-007-2",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 268.06,
+      "category": "meals",
+      "gst_number": "33SYNTH7898F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Business meal"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0008.txt"
+    }
+  ]
+}

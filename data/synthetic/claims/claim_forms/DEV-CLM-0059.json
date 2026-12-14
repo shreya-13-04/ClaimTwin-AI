@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0059",
+  "claim_uuid": "d62205d4-576a-5d45-b4eb-b8f438bde14b",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-009",
+  "employee_uuid": "f4b36184-0301-5918-b499-d440a4ce1090",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-16",
+  "travel_end_date": "2026-10-18",
+  "submission_date": "2026-10-21",
+  "claimed_amount": 2054.92,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0061",
+      "bill_uuid": "707662f6-a9ad-581b-8e05-28696f15270f",
+      "vendor_name": "RailConnect Express",
+      "vendor_normalized": "railconnect express",
+      "bill_number": "INV-DEV-059",
+      "bill_date": "2026-10-30",
+      "bill_date_raw": "2026-10-30",
+      "amount": 2054.92,
+      "category": "trains",
+      "gst_number": "07SYNTH1260F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR9483552",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-30"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0061.txt"
+    }
+  ]
+}

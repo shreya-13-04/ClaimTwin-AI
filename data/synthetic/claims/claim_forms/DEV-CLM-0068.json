@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0068",
+  "claim_uuid": "ac1a715c-3c56-5246-a29f-c3224eb3849a",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-018",
+  "employee_uuid": "9e56e3f9-bc42-5584-bffa-3a6e815ec895",
+  "employee_grade": "L4",
+  "department": "Finance",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-01",
+  "travel_end_date": "2026-10-04",
+  "submission_date": "2026-10-05",
+  "claimed_amount": 1069.43,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0070",
+      "bill_uuid": "f6cc4523-ab29-550d-a80f-600747e3bb57",
+      "vendor_name": "RailConnect Express",
+      "vendor_normalized": "railconnect express",
+      "bill_number": "INV-DEV-055",
+      "bill_date": "2026-10-02",
+      "bill_date_raw": "2026-10-02",
+      "amount": 1069.43,
+      "category": "trains",
+      "gst_number": "07SYNTH3618F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR5883210",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-12"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0070.txt"
+    }
+  ]
+}

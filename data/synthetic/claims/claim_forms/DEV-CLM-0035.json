@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0035",
+  "claim_uuid": "cedd6f7a-b8a7-5516-ad4a-a7e0ed168a40",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-010",
+  "employee_uuid": "42d3fa0e-4239-587b-b342-ab9f7eaa0205",
+  "employee_grade": "L4",
+  "department": "Operations",
+  "trip_purpose": "",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-22",
+  "submission_date": "2026-10-24",
+  "claimed_amount": 419.85,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0037",
+      "bill_uuid": "92248864-befe-556e-a7e2-77baf60465d2",
+      "vendor_name": "MetroWay Fleet",
+      "vendor_normalized": "metroway fleet",
+      "bill_number": "INV-DEV-035",
+      "bill_date": "2026-10-19",
+      "bill_date_raw": "2026-10-19",
+      "amount": 419.85,
+      "category": "cabs",
+      "gst_number": "07SYNTH1625F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:30",
+        "route": "Client site to Hotel",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0037.txt"
+    }
+  ]
+}

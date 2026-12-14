@@ -1,0 +1,8 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Metro Food Services
+Document Number : INV-SEAL-002
+Document Date   : 2026-10-19
+GST Registration: 29SYNTH2927F1Z5
+Subtotal: ₹534.19
+GST: ₹26.71
+Total: ₹560.90

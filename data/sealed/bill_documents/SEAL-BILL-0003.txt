@@ -1,0 +1,9 @@
+Vendor: GreenLeaf Diner
+Invoice Number: INV-SEAL-003-1
+Invoice Date: 2026-10-04
+GSTIN: 07SYNTH7078F1Z5
+Category: meals
+Purpose Ref: Vendor infrastructure inspection in Chennai
+Subtotal: ₹259.70
+GST: ₹12.98
+Total: ₹272.68

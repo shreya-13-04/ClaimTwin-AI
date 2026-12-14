@@ -1,0 +1,12 @@
+Vendor: Deccan Crest Inn
+Invoice Number: INV-DEV-045
+Invoice Date: 2026-10-10
+GSTIN: 27SYNTH7045F1Z5
+Category: hotels
+Purpose Ref: Regional compliance audit in Mumbai
+Check-In: 2026-10-09 | Check-Out: 2026-10-10
+Nights: 1 | Nightly Rate: ₹5830.45
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹5552.81
+GST: ₹277.64
+Total: ₹5830.45

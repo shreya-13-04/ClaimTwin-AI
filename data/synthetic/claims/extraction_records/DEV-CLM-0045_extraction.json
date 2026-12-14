@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0045",
+  "vendor": "Deccan Crest Inn",
+  "date": "2026-10-10",
+  "amount": 5830.45,
+  "category": "hotels",
+  "gst_number": "27SYNTH7045F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0047.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0047",
+      "vendor": "Deccan Crest Inn",
+      "date": "2026-10-10",
+      "amount": 5830.45,
+      "category": "hotels",
+      "gst_number": "27SYNTH7045F1Z5",
+      "bill_number": "INV-DEV-045",
+      "source_document": "claims/bill_documents/DEV-BILL-0047.txt"
+    }
+  ]
+}

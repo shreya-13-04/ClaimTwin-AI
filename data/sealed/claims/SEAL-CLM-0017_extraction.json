@@ -1,0 +1,23 @@
+{
+  "claim_id": "SEAL-CLM-0017",
+  "vendor": "Crestline Residency",
+  "date": "2026-10-04",
+  "amount": 3383.44,
+  "category": "hotels",
+  "gst_number": "33SYNTH4247F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0018.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0018",
+      "vendor": "Crestline Residency",
+      "date": "2026-10-04",
+      "amount": 3383.44,
+      "category": "hotels",
+      "gst_number": "33SYNTH4247F1Z5",
+      "bill_number": "INV-SEAL-017",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0018.txt"
+    }
+  ]
+}

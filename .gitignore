@@ -1,4 +1,3 @@
-
 # Python
 __pycache__/
 *.py[cod]
@@ -19,8 +18,11 @@ env/
 .coverage
 htmlcov/
 
-# Generated data
+# Generated large datasets & isolated sealed ground-truth labels
 data/generated/
+data/synthetic/historical/
+data/sealed/labels/
+data/sealed/predictions/
 *.db
 
 # OS

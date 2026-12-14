@@ -1,0 +1,25 @@
+{
+  "claim_id": "DEV-CLM-0019",
+  "vendor": "Saffron Spice Bistro",
+  "date": "2026-10-06",
+  "amount": 525.0,
+  "category": "meals",
+  "gst_number": null,
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "gst_number"
+  ],
+  "source_document": "claims/bill_documents/DEV-BILL-0021.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0021",
+      "vendor": "Saffron Spice Bistro",
+      "date": "2026-10-06",
+      "amount": 525.0,
+      "category": "meals",
+      "gst_number": null,
+      "bill_number": "INV-DEV-019",
+      "source_document": "claims/bill_documents/DEV-BILL-0021.txt"
+    }
+  ]
+}

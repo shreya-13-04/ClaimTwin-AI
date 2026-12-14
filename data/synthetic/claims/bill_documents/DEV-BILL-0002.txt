@@ -1,0 +1,8 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Saffron Spice Bistro
+Document Number : INV-DEV-002
+Document Date   : 2026-10-11
+GST Registration: 07SYNTH9865F1Z5
+Subtotal: ₹298.74
+GST: ₹14.94
+Total: ₹313.68

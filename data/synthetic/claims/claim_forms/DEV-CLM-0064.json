@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0064",
+  "claim_uuid": "6270cbe3-9c62-5949-bfbe-f0c8de5be413",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-014",
+  "employee_uuid": "2eadc12c-d6a6-5e63-bd9e-7477571e2a3a",
+  "employee_grade": "L3",
+  "department": "Engineering",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-13",
+  "travel_end_date": "2026-10-15",
+  "submission_date": "2026-10-16",
+  "claimed_amount": 319.86,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0066",
+      "bill_uuid": "02f27abc-e112-5910-8f60-72a5b4f418b9",
+      "vendor_name": "Metro Food Services",
+      "vendor_normalized": "metro food services",
+      "bill_number": "INV-DEV-001",
+      "bill_date": "2026-10-07",
+      "bill_date_raw": "2026-10-07",
+      "amount": 319.86,
+      "category": "meals",
+      "gst_number": "29SYNTH6435F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0066.txt"
+    }
+  ]
+}

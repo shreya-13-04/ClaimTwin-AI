@@ -1,0 +1,25 @@
+{
+  "claim_id": "SEAL-CLM-0022",
+  "vendor": "HarborView Suites",
+  "date": "2026-10-13",
+  "amount": 3200.0,
+  "category": "hotels",
+  "gst_number": "07SYNTH4483F1Z5",
+  "extraction_status": "incomplete",
+  "missing_fields": [
+    "amount"
+  ],
+  "source_document": "sealed/bill_documents/SEAL-BILL-0023.txt",
+  "bills": [
+    {
+      "bill_id": "SEAL-BILL-0023",
+      "vendor": "HarborView Suites",
+      "date": "2026-10-13",
+      "amount": 3200.0,
+      "category": "hotels",
+      "gst_number": "07SYNTH4483F1Z5",
+      "bill_number": "INV-SEAL-022",
+      "source_document": "sealed/bill_documents/SEAL-BILL-0023.txt"
+    }
+  ]
+}

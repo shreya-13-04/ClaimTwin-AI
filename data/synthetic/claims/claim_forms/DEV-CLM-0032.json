@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0032",
+  "claim_uuid": "4e96ac22-5baa-599c-b5ac-ff487b076a24",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-007",
+  "employee_uuid": "5e1e37c7-38cf-52d0-9068-9aa8ee23e55a",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-23",
+  "submission_date": "2026-10-24",
+  "claimed_amount": 571.88,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0034",
+      "bill_uuid": "7723c04b-dd27-551f-a1ce-0e7d1ad893e6",
+      "vendor_name": "UrbanLink Mobility",
+      "vendor_normalized": "urbanlink mobility",
+      "bill_number": "INV-DEV-032",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": 571.88,
+      "category": "cabs",
+      "gst_number": "29SYNTH3403F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "14:20",
+        "route": "Office to City Center",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0034.txt"
+    }
+  ]
+}

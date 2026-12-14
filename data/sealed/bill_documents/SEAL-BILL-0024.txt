@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Emerald Business Suites
+Document Number : INV-SEAL-023
+Document Date   : 2026-10-21
+GST Registration: [NOT PROVIDED]
+Check-In: 2026-10-21 | Check-Out: 2026-10-22
+Nights: 1 | Nightly Rate: ₹3100.00
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹2952.38
+GST: ₹147.62
+Total: ₹3100.00

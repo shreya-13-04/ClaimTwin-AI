@@ -1,0 +1,41 @@
+{
+  "claim_id": "DEV-CLM-0043",
+  "claim_uuid": "14025fee-1c71-51ab-b2fd-57692f143310",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-018",
+  "employee_uuid": "9e56e3f9-bc42-5584-bffa-3a6e815ec895",
+  "employee_grade": "L4",
+  "department": "Finance",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-21",
+  "travel_end_date": "2026-10-24",
+  "submission_date": "2026-10-25",
+  "claimed_amount": 9896.74,
+  "currency": "INR",
+  "category": "hotels",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0045",
+      "bill_uuid": "10f9ffb4-269a-58eb-807a-e80081fabff5",
+      "vendor_name": "Emerald Business Suites",
+      "vendor_normalized": "emerald business suites",
+      "bill_number": "INV-DEV-043",
+      "bill_date": "2026-10-22",
+      "bill_date_raw": "2026-10-22",
+      "amount": 9896.74,
+      "category": "hotels",
+      "gst_number": "29SYNTH8366F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "check_in_date": "2026-10-21",
+        "check_out_date": "2026-10-23",
+        "nights": 2,
+        "nightly_rate": 4948.37,
+        "prior_approval_ref": "APR-DEV-043",
+        "prior_approval_status": "approved"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0045.txt"
+    }
+  ]
+}

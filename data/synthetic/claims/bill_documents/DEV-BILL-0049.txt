@@ -1,0 +1,11 @@
+TAX INVOICE (SYNTHETIC)
+Merchant Name   : Crestline Residency
+Document Number : INV-DEV-047
+Document Date   : 2026-10-10
+GST Registration: 33SYNTH1218F1Z5
+Check-In: 2026-10-08 | Check-Out: 2026-10-10
+Nights: 2 | Nightly Rate: ₹5098.73
+Prior Approval Ref: [NOT PROVIDED]
+Subtotal: ₹9711.87
+GST: ₹485.59
+Total: ₹10197.46

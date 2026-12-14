@@ -1,0 +1,36 @@
+{
+  "claim_id": "DEV-CLM-0013",
+  "claim_uuid": "b376a5fa-2863-5e0d-ae58-aad17510d41a",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-012",
+  "employee_uuid": "ea1a98ee-ba21-5936-b32a-5cd489de01a8",
+  "employee_grade": "M2",
+  "department": "Product",
+  "trip_purpose": "Vendor infrastructure inspection in Chennai",
+  "travel_start_date": "2026-10-18",
+  "travel_end_date": "2026-10-20",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 460.0,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0015",
+      "bill_uuid": "b93f9dd9-9c1b-5edf-be28-142e229ba969",
+      "vendor_name": "Metro Food Services",
+      "vendor_normalized": "metro food services",
+      "bill_number": "INV-DEV-013",
+      "bill_date": "2026-10-18",
+      "bill_date_raw": "2026-10-18",
+      "amount": 460.0,
+      "category": "meals",
+      "gst_number": "27SYNTH2615F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "meal_type": "Dinner"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0015.txt"
+    }
+  ]
+}

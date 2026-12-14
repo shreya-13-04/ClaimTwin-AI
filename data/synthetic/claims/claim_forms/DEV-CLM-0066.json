@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0066",
+  "claim_uuid": "fb8ce33d-eaee-5772-91da-f383323d95e2",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-016",
+  "employee_uuid": "2b78a8ef-d885-5fe3-937d-dced8e89acef",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-02",
+  "travel_end_date": "2026-10-04",
+  "submission_date": "2026-10-06",
+  "claimed_amount": 1069.43,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0068",
+      "bill_uuid": "cf12d47c-5dd9-5278-b105-aa7a8bac5738",
+      "vendor_name": "InterCity Rail Booking",
+      "vendor_normalized": "intercity rail booking",
+      "bill_number": "INV-DEV-055",
+      "bill_date": "2026-10-12",
+      "bill_date_raw": "2026-10-12",
+      "amount": 1069.43,
+      "category": "trains",
+      "gst_number": "27SYNTH7636F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR5883210",
+        "route": "BLR -> HYD",
+        "ticket_travel_date": "2026-10-12"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0068.txt"
+    }
+  ]
+}

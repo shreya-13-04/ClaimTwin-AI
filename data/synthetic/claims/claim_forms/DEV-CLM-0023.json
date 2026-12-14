@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0023",
+  "claim_uuid": "6da63d96-6fd2-580b-90b6-95f144a3e9f7",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-023",
+  "employee_uuid": "4f54a036-32b5-5fa7-ad50-81b01e1c868a",
+  "employee_grade": "M2",
+  "department": "Engineering",
+  "trip_purpose": "Regional compliance audit in Mumbai",
+  "travel_start_date": "2026-10-13",
+  "travel_end_date": "2026-10-16",
+  "submission_date": "2026-10-19",
+  "claimed_amount": 530.15,
+  "currency": "INR",
+  "category": "cabs",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0025",
+      "bill_uuid": "cdaf888b-31dc-58bd-bb67-15371f4db7c2",
+      "vendor_name": "QuickRide Cabs",
+      "vendor_normalized": "quickride cabs",
+      "bill_number": "INV-DEV-023",
+      "bill_date": "2026-10-16",
+      "bill_date_raw": "2026-10-16",
+      "amount": 530.15,
+      "category": "cabs",
+      "gst_number": "27SYNTH2786F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "pickup_time": "22:15",
+        "route": "Office to Residence",
+        "is_airport_travel": false
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0025.txt"
+    }
+  ]
+}

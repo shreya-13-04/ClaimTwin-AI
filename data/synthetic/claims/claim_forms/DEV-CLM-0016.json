@@ -1,0 +1,34 @@
+{
+  "claim_id": "DEV-CLM-0016",
+  "claim_uuid": "bee9167f-6cae-5c8d-9cd9-3293d7b75811",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-016",
+  "employee_uuid": "2b78a8ef-d885-5fe3-937d-dced8e89acef",
+  "employee_grade": "L4",
+  "department": "Sales",
+  "trip_purpose": "Enterprise customer QBR in Pune",
+  "travel_start_date": "2026-10-19",
+  "travel_end_date": "2026-10-21",
+  "submission_date": "2026-10-22",
+  "claimed_amount": 420.0,
+  "currency": "INR",
+  "category": "meals",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0018",
+      "bill_uuid": "6f8ff22d-016a-5c2c-90f8-e4fb02777660",
+      "vendor_name": null,
+      "vendor_normalized": null,
+      "bill_number": "INV-DEV-016",
+      "bill_date": "2026-10-20",
+      "bill_date_raw": "2026-10-20",
+      "amount": 420.0,
+      "category": "meals",
+      "gst_number": "07SYNTH6419F1Z5",
+      "currency": "INR",
+      "supporting_info": {},
+      "source_document": "claims/bill_documents/DEV-BILL-0018.txt"
+    }
+  ]
+}

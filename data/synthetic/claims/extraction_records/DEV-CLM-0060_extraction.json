@@ -1,0 +1,23 @@
+{
+  "claim_id": "DEV-CLM-0060",
+  "vendor": "RailConnect Express",
+  "date": "2026-10-17",
+  "amount": 1496.06,
+  "category": "trains",
+  "gst_number": "27SYNTH6768F1Z5",
+  "extraction_status": "complete",
+  "missing_fields": [],
+  "source_document": "claims/bill_documents/DEV-BILL-0062.txt",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0062",
+      "vendor": "RailConnect Express",
+      "date": "2026-10-17",
+      "amount": 1496.06,
+      "category": "trains",
+      "gst_number": "27SYNTH6768F1Z5",
+      "bill_number": "INV-DEV-060",
+      "source_document": "claims/bill_documents/DEV-BILL-0062.txt"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "claim_id": "DEV-CLM-0056",
+  "claim_uuid": "fdd5f966-e47f-57e2-b83c-cdc8f7063195",
+  "dataset_split": "dev",
+  "policy_version": "v1",
+  "synthetic_employee_id": "DEV-EMP-006",
+  "employee_uuid": "691b9b3c-6e4f-5f6a-88a8-3c9a557caa5b",
+  "employee_grade": "L2",
+  "department": "Engineering",
+  "trip_purpose": "Client onboarding workshop in Bengaluru",
+  "travel_start_date": "2026-10-20",
+  "travel_end_date": "2026-10-22",
+  "submission_date": "2026-10-23",
+  "claimed_amount": 727.34,
+  "currency": "INR",
+  "category": "trains",
+  "bills": [
+    {
+      "bill_id": "DEV-BILL-0058",
+      "bill_uuid": "53089a52-1998-5727-bce8-48c4a1fa47c6",
+      "vendor_name": "Southern Rail Desk",
+      "vendor_normalized": "southern rail desk",
+      "bill_number": "INV-DEV-056",
+      "bill_date": "2026-10-21",
+      "bill_date_raw": "2026-10-21",
+      "amount": 727.34,
+      "category": "trains",
+      "gst_number": "07SYNTH1513F1Z5",
+      "currency": "INR",
+      "supporting_info": {
+        "ticket_number": "PNR6778445",
+        "route": "DEL -> JAI",
+        "ticket_travel_date": "2026-10-21"
+      },
+      "source_document": "claims/bill_documents/DEV-BILL-0058.txt"
+    }
+  ]
+}
