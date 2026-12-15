@@ -126,7 +126,7 @@ def api_env(tmp_path: Path, monkeypatch: pytest.MonkeyPatch):
 
 
 def test_system_endpoints_and_dual_prefix_routing(api_env) -> None:
-    """Preserve /, /health, /version and serve both /api/v1 and /api compatibility routes."""
+    """Preserve system endpoints and verify M5 integration on both API prefixes."""
     client, _app, SessionFactory, emp, _upload_dir = api_env
 
     assert client.get("/").status_code == 200
@@ -136,6 +136,8 @@ def test_system_endpoints_and_dual_prefix_routing(api_env) -> None:
     sim_payload = {
         "employee_code": emp.employee_code,
         "policy_version": "v1",
+        "currency": "INR",
+        "claimed_amount": "350.00",
         "trip_purpose": "Client workshop",
         "travel_start_date": "2026-10-12",
         "travel_end_date": "2026-10-12",
@@ -156,23 +158,52 @@ def test_system_endpoints_and_dual_prefix_routing(api_env) -> None:
     with SessionFactory() as verify_session:
         before = _snapshot_all_tables(verify_session)
 
-    # Canonical /api/v1 prefix (static /claims/simulate must match before /claims/{id})
-    res_v1 = client.post("/api/v1/claims/simulate", json=sim_payload)
+    # Canonical /api/v1 prefix
+    res_v1 = client.post(
+        "/api/v1/claims/simulate",
+        json=sim_payload,
+    )
+
     assert res_v1.status_code == 200
     body_v1 = res_v1.json()
+
     assert body_v1["projected_decision"] == "approve"
-    assert body_v1["is_authoritative_decision"] is False
-    assert body_v1["evaluation_source"] == "twin_preview_fallback"
-    assert Decimal(body_v1["expense_delta"]["total_amount_delta"]) == Decimal("350.00")
+    assert body_v1["is_authoritative_decision"] is True
+    assert body_v1["evaluation_source"] == "milestone5_engine"
+    assert body_v1["requires_authoritative_engine"] is False
+
+    assert Decimal(
+        body_v1["expense_delta"]["total_amount_delta"]
+    ) == Decimal("350.00")
 
     # Compatibility /api prefix
-    res_compat = client.post("/api/claims/simulate", json=sim_payload)
+    res_compat = client.post(
+        "/api/claims/simulate",
+        json=sim_payload,
+    )
+
     assert res_compat.status_code == 200
-    assert res_compat.json()["projected_state"]["total_active_amount"] == "350.00"
+    body_compat = res_compat.json()
+
+    assert body_compat["projected_decision"] == "approve"
+    assert body_compat["is_authoritative_decision"] is True
+    assert body_compat["evaluation_source"] == "milestone5_engine"
+    assert body_compat["requires_authoritative_engine"] is False
+
+    assert (
+        body_compat["projected_state"]["total_active_amount"]
+        == "350.00"
+    )
 
     # Employee expense-state on both prefixes
-    state_v1 = client.get(f"/api/v1/employees/{emp.employee_code}/expense-state")
-    state_compat = client.get(f"/api/employees/{emp.employee_code}/expense-state")
+    state_v1 = client.get(
+        f"/api/v1/employees/{emp.employee_code}/expense-state"
+    )
+
+    state_compat = client.get(
+        f"/api/employees/{emp.employee_code}/expense-state"
+    )
+
     assert state_v1.status_code == 200
     assert state_compat.status_code == 200
     assert state_v1.json()["employee_code"] == emp.employee_code
@@ -180,6 +211,7 @@ def test_system_endpoints_and_dual_prefix_routing(api_env) -> None:
     # Strictly read-only verification
     with SessionFactory() as verify_session:
         after = _snapshot_all_tables(verify_session)
+
     assert after == before
 
 

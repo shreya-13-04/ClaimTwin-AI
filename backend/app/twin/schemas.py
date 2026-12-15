@@ -74,6 +74,7 @@ class CandidateClaimInput(TwinBaseModel):
     submission_date: Optional[date] = None
     claimed_amount: Optional[Decimal] = Field(default=None, ge=Decimal("0.00"))
     category: Optional[str] = Field(default=None, max_length=64)
+    currency: Optional[str] = Field(default=None, max_length=16)
     bills: list[CandidateBillInput] = Field(min_length=1)
 
     @field_validator("claimed_amount", mode="before")
