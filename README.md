@@ -139,3 +139,20 @@ Manual validation includes:
 ## Team
 
 Team 10— ValueHealth AI Hackathon 2026**
+## Team 10 - Member Contributions
+
+| Member | Contributions |
+
+| Shreya | Project foundation, PostgreSQL schema, synthetic data generation, policy setup and repository management (M1-M3). |
+| Harsha | Receipt extraction, RAG, deterministic compliance engine, LLM integration and M5-M6 adapter (M4-M5). |
+| Gnaneswar Reddy | Employee Digital Twin, what-if simulation, FastAPI endpoints, Streamlit UI, reviewer workflow, module integration and regression testing (M6-M7). |
+## Final Project Documentation
+
+- [Architecture](docs/architecture.md)
+- [Database Design](docs/database-design.md)
+- [API Reference](docs/api-reference.md)
+- [Runbook](docs/runbook.md)
+- [Known Limitations](docs/known-limitations.md)
+- [Query Plan Analysis](docs/query-plan-analysis.md)
+- [Dataset Documentation](DATA.md)
+- [AI Usage](AI_USAGE.md)
