@@ -783,7 +783,8 @@ def evaluate_claim(
         )
 
     policy_version = (payload.policy_version if payload and payload.policy_version else claim.policy_version)
-    with ensure_readonly_session(db) as ro_db:
+    with db.no_autoflush:
+        ro_db = db
         emp = ro_db.execute(
             select(Employee).where(Employee.employee_id == claim.employee_id)
         ).scalar_one()
