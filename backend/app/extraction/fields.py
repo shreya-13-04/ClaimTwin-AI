@@ -13,36 +13,39 @@ from .schemas import (
 )
 
 
+
 FIELD_PATTERNS = {
     "vendor": [
-        r"^\s*(?:Vendor|Merchant Name|Merchant|Supplier)\s*:\s*(.+)$",
-        r"^\s*\*{3}\s*(.+?)\s*\*{3}\s*$",
+        r"^[ \t]*(?:Vendor|Merchant Name|Merchant|Supplier|Shop)[ \t]*:[ \t]*(.+)$",
+        r"^[ \t]*\*{3}[ \t]*(.+?)[ \t]*\*{3}[ \t]*$",
+        r"^[ \t]*={3}[ \t]*(.+?)[ \t]*={3}[ \t]*$",
     ],
     "bill_number": [
-        r"(?:Invoice Number|Invoice No\.?|Bill Number|Bill No\.?|Bill\s*#|Document Number)\s*:\s*([^|\r\n]+)",
+        r"(?:^|\|)[ \t]*(?:Invoice Number|Invoice No\.?|Bill Number|Bill No\.?|Bill[ \t]*#|Document Number|Receipt No\.?|Receipt Number|Memo[ \t]*#)[ \t]*:[ \t]*([^|\r\n]+)",
     ],
     "bill_date": [
-        r"(?:Invoice Date|Bill Date|Document Date|\bDate)\s*:\s*([^|\r\n]+)",
+        r"(?:^|\|)[ \t]*(?:Invoice Date|Bill Date|Document Date|Receipt Date|Date)[ \t]*:[ \t]*([^|\r\n]+)",
     ],
     "category": [
-        r"^\s*(?:Service Category|Expense Category|Category)\s*:\s*(.+)$",
+        r"^[ \t]*(?:Service Category|Expense Category|Category)[ \t]*:[ \t]*(.+)$",
     ],
     "gstin": [
-        r"^\s*(?:Tax ID\s*\(GSTIN\)|GST Registration|GSTIN|GST Number)\s*:\s*(.+)$",
+        r"^[ \t]*(?:Tax ID[ \t]*\(GSTIN\)|GST Registration|GSTIN|GST Number)[ \t]*:[ \t]*(.+)$",
     ],
     "amount": [
-        r"^\s*(?:Grand Total|Total Amount|Amount Paid|Total|Net Amount)\s*:\s*(.+)$",
+        r"^[ \t]*(?:Grand Total|Total Amount|Amount Paid|Total|Net Amount|Printed Total|Hand-noted Final Paid\??|Total Marked[ \t]*\([^)\r\n]+\))[ \t]*:[ \t]*(.+)$",
     ],
     "subtotal": [
-        r"^\s*(?:Subtotal|Sub Total|Sub-total)\s*:\s*(.+)$",
+        r"^[ \t]*(?:Subtotal|Sub Total|Sub-total)(?:[ \t]*\([^)\r\n]+\))?[ \t]*:[ \t]*(.+)$",
     ],
     "tax": [
-        r"^\s*(?:GST|Tax|GST Amount|Tax Amount)\s*:\s*(.+)$",
+        r"^[ \t]*(?:GST|Tax|GST Amount|Tax Amount|CGST[ \t]*\+[ \t]*SGST)(?:[ \t]*\([^)\r\n]+\))?[ \t]*:[ \t]*(.+)$",
     ],
     "currency": [
-        r"^\s*Currency\s*:\s*(.+)$",
+        r"^[ \t]*Currency[ \t]*:[ \t]*(.+)$",
     ],
 }
+
 
 
 MISSING_VALUES = {
@@ -100,8 +103,9 @@ def normalize_vendor(value: str) -> str:
     return normalize_text(value).upper()
 
 
+
 def normalize_date(value: str) -> date:
-    """Convert supported date formats to a Python date."""
+    """Normalize dates using the Indian day-first convention."""
 
     value = normalize_text(value)
 
@@ -117,6 +121,18 @@ def normalize_date(value: str) -> date:
         "%d-%B-%Y",
     )
 
+    short_date = re.fullmatch(
+        r"(\d{1,2})([/.-])(\d{1,2})\2(\d{2})",
+        value,
+    )
+
+    if short_date:
+        day = int(short_date.group(1))
+        month = int(short_date.group(3))
+        year = 2000 + int(short_date.group(4))
+
+        return date(year, month, day)
+
     for fmt in formats:
         try:
             return datetime.strptime(value, fmt).date()
@@ -126,13 +142,14 @@ def normalize_date(value: str) -> date:
     raise ValueError(f"Unsupported date: {value}")
 
 
+
 def normalize_money(value: str) -> Decimal:
     """Convert formatted monetary values into Decimal."""
 
     value = normalize_text(value)
 
     value = re.sub(
-        r"(?i)\b(?:INR|RS\.?|USD|EUR|GBP)\b",
+        r"(?i)\b(?:INR|RS|USD|EUR|GBP)\b\.?",
         "",
         value,
     )
@@ -250,12 +267,26 @@ def extract_field(
                 try:
                     value = normalize_field(name, raw_value)
 
+                
                 except ValueError:
                     warnings.append(
                         f"Invalid {name} on page "
                         f"{page.page_number}: {raw_value}"
                     )
+
+                    if name in {
+                        "amount",
+                        "bill_date",
+                        "subtotal",
+                        "tax",
+                    }:
+                        ambiguities.append(
+                            f"Unusable {name} evidence on page "
+                            f"{page.page_number}: {raw_value}"
+                        )
+
                     continue
+
 
                 candidates.append(
                     ExtractedField(
@@ -356,6 +387,74 @@ def extract_currency(
     return ExtractedField()
 
 
+def infer_category(
+    document: ParsedDocument,
+    ambiguities: list[str],
+) -> ExtractedField[str]:
+    """Infer category only from identifiable document evidence."""
+
+    patterns = {
+        "meals": [
+            r"^[ \t]*(?:Description|Item)[ \t]*:[^\r\n]*\b(?:meals?|lunch|dinner|breakfast|food)\b[^\r\n]*",
+        ],
+        "cab": [
+            r"^[ \t]*Airport Travel[ \t]*:[ \t]*(?:Yes|No)[ \t]*$",
+            r"^[ \t]*Pickup Time[ \t]*:[ \t]*[^\r\n]+",
+        ],
+        "hotel": [
+            r"^[ \t]*Check[- ]?in(?: Date)?[ \t]*:[ \t]*[^\r\n]+",
+            r"^[ \t]*Check[- ]?out(?: Date)?[ \t]*:[ \t]*[^\r\n]+",
+            r"^[ \t]*Room(?: Number| Rate| Tariff)[ \t]*:[ \t]*[^\r\n]+",
+        ],
+        "train": [
+            r"^[ \t]*(?:Ticket[ \t]*/[ \t]*PNR|PNR|PNR Number)[ \t]*:[ \t]*[^\r\n]+",
+            r"^[ \t]*Train(?: Number| No\.?)[ \t]*:[ \t]*[^\r\n]+",
+        ],
+    }
+
+    candidates = []
+
+    for page in document.pages:
+        for category, category_patterns in patterns.items():
+            for pattern in category_patterns:
+                match = re.search(
+                    pattern,
+                    page.text,
+                    flags=re.IGNORECASE | re.MULTILINE,
+                )
+
+                if match:
+                    candidates.append(
+                        ExtractedField[str](
+                            value=category,
+                            confidence=(
+                                0.65 if page.method == "ocr"
+                                else 0.75
+                            ),
+                            source_file=document.filename,
+                            source_page=page.page_number,
+                            source_text=match.group(0).strip(),
+                            method=page.method,
+                        )
+                    )
+
+    categories = {
+        candidate.value for candidate in candidates
+    }
+
+    if len(categories) > 1:
+        ambiguities.append(
+            "Conflicting category evidence: "
+            + ", ".join(sorted(categories))
+        )
+        return ExtractedField[str]()
+
+    if candidates:
+        return candidates[0]
+
+    return ExtractedField[str]()
+
+
 def validate_evidence(
     fields: BillFields,
     ambiguities: list[str],
@@ -414,6 +513,25 @@ def extract_fields(
         ).model_dump()
 
     fields = BillFields.model_validate(extracted)
+    inferred_category = infer_category(
+        document,
+        ambiguities,
+    )
+
+    if fields.category.value is None:
+        if not any(
+            message.startswith("Conflicting values for category:")
+            for message in ambiguities
+        ):
+            fields.category = inferred_category
+
+    elif (
+        inferred_category.value is not None
+        and inferred_category.value != fields.category.value
+    ):
+        ambiguities.append(
+            "Explicit category conflicts with document evidence"
+        )
 
     currency = extract_currency(
         document,
