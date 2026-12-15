@@ -4,6 +4,7 @@ uvicorn[standard]
 python-multipart
 pydantic
 pydantic-settings
+python-dotenv
 sqlalchemy
 psycopg[binary]
 pymupdf
@@ -11,5 +12,3 @@ pillow
 pytest
 httpx
 streamlit
-groq==1.7.0
-python-dotenv==1.2.4
