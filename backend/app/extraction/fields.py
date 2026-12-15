@@ -2,7 +2,7 @@
 """Deterministic bill field extraction and evidence validation."""
 
 import re
-from datetime import date, datetime
+from datetime import date, datetime, time
 from decimal import Decimal, InvalidOperation
 
 from .schemas import (
@@ -44,6 +44,47 @@ FIELD_PATTERNS = {
     "currency": [
         r"^[ \t]*Currency[ \t]*:[ \t]*(.+)$",
     ],
+
+    "purpose_ref": [
+        r"^[ \t]*Purpose Ref[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "description": [
+        r"^[ \t]*(?:Description|Item)[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "service_charge": [
+        r"^[ \t]*Service Charge(?:[ \t]*\([^)\r\n]+\))?[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "pickup_time": [
+        r"^[ \t]*Pickup Time[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "route": [
+        r"^[ \t]*Route[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "airport_travel": [
+        r"^[ \t]*Airport Travel[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "check_in": [
+        r"(?:^|\|)[ \t]*Check[- ]?In(?: Date)?[ \t]*:[ \t]*([^|\r\n]+)",
+    ],
+    "check_out": [
+        r"(?:^|\|)[ \t]*Check[- ]?Out(?: Date)?[ \t]*:[ \t]*([^|\r\n]+)",
+    ],
+    "nights": [
+        r"(?:^|\|)[ \t]*Nights[ \t]*:[ \t]*([^|\r\n]+)",
+    ],
+    "nightly_rate": [
+        r"(?:^|\|)[ \t]*Nightly Rate[ \t]*:[ \t]*([^|\r\n]+)",
+    ],
+    "prior_approval_ref": [
+        r"^[ \t]*Prior Approval Ref[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "pnr": [
+        r"^[ \t]*(?:Ticket[ \t]*/[ \t]*PNR|PNR Number|PNR)[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+    "travel_date": [
+        r"^[ \t]*Travel Date[ \t]*:[ \t]*([^\r\n]+)$",
+    ],
+
 }
 
 
@@ -97,6 +138,28 @@ def normalize_text(value: str) -> str:
     return " ".join(value.strip().split())
 
 
+def is_missing_value(value: str) -> bool:
+    """Recognize explicit missing or unreadable evidence."""
+
+    cleaned = normalize_text(value).lower()
+
+    if cleaned in MISSING_VALUES:
+        return True
+
+    if cleaned.startswith("[") and cleaned.endswith("]"):
+        inner = cleaned[1:-1].strip()
+
+        return bool(
+            re.search(
+                r"\b(?:missing|illegible|unreadable|"
+                r"not provided|not recorded|"
+                r"not available|unknown)\b",
+                inner,
+            )
+        )
+
+    return False
+
 def normalize_vendor(value: str) -> str:
     """Normalize vendor names for consistent comparisons."""
 
@@ -104,34 +167,59 @@ def normalize_vendor(value: str) -> str:
 
 
 
+
 def normalize_date(value: str) -> date:
-    """Normalize dates using the Indian day-first convention."""
+    """Normalize dates without guessing ambiguous numeric dates."""
 
     value = normalize_text(value)
+
+    numeric_date = re.fullmatch(
+        r"(\d{1,2})([/.-])(\d{1,2})\2(\d{2}|\d{4})",
+        value,
+    )
+
+    if numeric_date:
+        first = int(numeric_date.group(1))
+        second = int(numeric_date.group(3))
+        year_text = numeric_date.group(4)
+
+        year = int(year_text)
+
+        if len(year_text) == 2:
+            year += 2000
+
+        candidates = set()
+
+        # Day-first interpretation.
+        try:
+            candidates.add(date(year, second, first))
+        except ValueError:
+            pass
+
+        # Month-first interpretation.
+        try:
+            candidates.add(date(year, first, second))
+        except ValueError:
+            pass
+
+        if len(candidates) > 1:
+            raise ValueError(
+                f"Ambiguous numeric date: {value}"
+            )
+
+        if len(candidates) == 1:
+            return next(iter(candidates))
+
+        raise ValueError(f"Invalid date: {value}")
 
     formats = (
         "%Y-%m-%d",
         "%Y/%m/%d",
-        "%d-%m-%Y",
-        "%d/%m/%Y",
-        "%d.%m.%Y",
         "%d %b %Y",
         "%d %B %Y",
         "%d-%b-%Y",
         "%d-%B-%Y",
     )
-
-    short_date = re.fullmatch(
-        r"(\d{1,2})([/.-])(\d{1,2})\2(\d{2})",
-        value,
-    )
-
-    if short_date:
-        day = int(short_date.group(1))
-        month = int(short_date.group(3))
-        year = 2000 + int(short_date.group(4))
-
-        return date(year, month, day)
 
     for fmt in formats:
         try:
@@ -144,38 +232,63 @@ def normalize_date(value: str) -> date:
 
 
 def normalize_money(value: str) -> Decimal:
-    """Convert formatted monetary values into Decimal."""
+    """Normalize monetary values without guessing malformed amounts."""
 
     value = normalize_text(value)
 
     value = re.sub(
-        r"(?i)\b(?:INR|RS|USD|EUR|GBP)\b\.?",
+        r"(?i)^(?:INR|RS|USD|EUR|GBP)\b\.?[ \t]*",
         "",
         value,
     )
 
-    value = (
-        value.replace("₹", "")
-        .replace("$", "")
-        .replace("€", "")
-        .replace("£", "")
-        .replace(",", "")
-        .replace(" ", "")
-        .strip()
+    value = re.sub(
+        r"(?i)[ \t]*(?:INR|RS|USD|EUR|GBP)\.?$",
+        "",
+        value,
     )
 
-    if not re.fullmatch(r"-?\d+(?:\.\d+)?", value):
-        raise ValueError(f"Invalid monetary value: {value}")
+    value = value.strip()
+
+    if value.startswith(("₹", "$", "€", "£")):
+        value = value[1:].strip()
+
+    plain_pattern = r"\d+(?:\.\d{1,2})?"
+
+    western_pattern = (
+        r"\d{1,3}(?:,\d{3})+(?:\.\d{1,2})?"
+    )
+
+    indian_pattern = (
+        r"\d{1,2}(?:,\d{2})*,\d{3}(?:\.\d{1,2})?"
+    )
+
+    if not any(
+        re.fullmatch(pattern, value)
+        for pattern in (
+            plain_pattern,
+            western_pattern,
+            indian_pattern,
+        )
+    ):
+        raise ValueError(
+            f"Invalid monetary value: {value}"
+        )
 
     try:
-        amount = Decimal(value)
+        amount = Decimal(value.replace(",", ""))
     except InvalidOperation as exc:
-        raise ValueError("Invalid monetary value") from exc
+        raise ValueError(
+            "Invalid monetary value"
+        ) from exc
 
     if not amount.is_finite() or amount < 0:
-        raise ValueError("Amount must be finite and non-negative")
+        raise ValueError(
+            "Amount must be finite and non-negative"
+        )
 
     return amount
+
 
 
 def normalize_category(value: str) -> str:
@@ -210,21 +323,94 @@ def normalize_currency(value: str) -> str:
     return aliases[value]
 
 
-def normalize_field(name: str, value: str):
-    """Apply the appropriate normalization function."""
+def normalize_time(value: str) -> time:
+    """Normalize supported receipt time formats."""
 
     value = normalize_text(value)
 
-    if value.lower() in MISSING_VALUES:
+    formats = (
+        "%H:%M",
+        "%H:%M:%S",
+        "%I:%M %p",
+    )
+
+    for fmt in formats:
+        try:
+            return datetime.strptime(
+                value, fmt
+            ).time()
+        except ValueError:
+            continue
+
+    raise ValueError(
+        f"Unsupported time: {value}"
+    )
+
+
+def normalize_boolean(value: str) -> bool:
+    """Normalize explicit yes/no evidence."""
+
+    value = normalize_text(value).lower()
+
+    if value in {"yes", "true", "1"}:
+        return True
+
+    if value in {"no", "false", "0"}:
+        return False
+
+    raise ValueError(
+        f"Unsupported boolean value: {value}"
+    )
+
+
+def normalize_positive_integer(value: str) -> int:
+    """Normalize positive integer evidence."""
+
+    value = normalize_text(value)
+
+    if not re.fullmatch(r"\d+", value):
+        raise ValueError(
+            f"Invalid integer: {value}"
+        )
+
+    number = int(value)
+
+    if number <= 0:
+        raise ValueError(
+            "Value must be greater than zero"
+        )
+
+    return number
+
+
+
+
+def normalize_field(name: str, value: str):
+    """Apply field-specific normalization."""
+
+    value = normalize_text(value)
+
+    if is_missing_value(value):
         raise ValueError("Field value is missing")
 
     if name == "vendor":
         return normalize_vendor(value)
 
-    if name == "bill_date":
+    if name in {
+        "bill_date",
+        "check_in",
+        "check_out",
+        "travel_date",
+    }:
         return normalize_date(value)
 
-    if name in {"amount", "subtotal", "tax"}:
+    if name in {
+        "amount",
+        "subtotal",
+        "tax",
+        "nightly_rate",
+        "service_charge",
+    }:
         return normalize_money(value)
 
     if name == "category":
@@ -233,10 +419,20 @@ def normalize_field(name: str, value: str):
     if name == "currency":
         return normalize_currency(value)
 
-    if name == "gstin":
+    if name == "pickup_time":
+        return normalize_time(value)
+
+    if name == "airport_travel":
+        return normalize_boolean(value)
+
+    if name == "nights":
+        return normalize_positive_integer(value)
+
+    if name in {"gstin", "pnr"}:
         return value.upper()
 
     return value
+
 
 
 def extract_field(
@@ -261,17 +457,23 @@ def extract_field(
 
                 raw_value = match.group(1).strip()
 
-                if raw_value.lower() in MISSING_VALUES:
+                if is_missing_value(raw_value):
+                    warnings.append(
+                        f"Missing {name} evidence on page "
+                        f"{page.page_number}: {raw_value}"
+                    )
                     continue
 
                 try:
                     value = normalize_field(name, raw_value)
 
                 
-                except ValueError:
+                
+                except ValueError as exc:
                     warnings.append(
                         f"Invalid {name} on page "
-                        f"{page.page_number}: {raw_value}"
+                        f"{page.page_number}: {raw_value}. "
+                        f"Reason: {exc}"
                     )
 
                     if name in {
@@ -279,13 +481,23 @@ def extract_field(
                         "bill_date",
                         "subtotal",
                         "tax",
+                        "pickup_time",
+                        "airport_travel",
+                        "check_in",
+                        "check_out",
+                        "travel_date",
+                        "nights",
+                        "nightly_rate",
+                        "service_charge",
                     }:
                         ambiguities.append(
                             f"Unusable {name} evidence on page "
-                            f"{page.page_number}: {raw_value}"
+                            f"{page.page_number}: {raw_value}. "
+                            f"Reason: {exc}"
                         )
 
                     continue
+
 
 
                 candidates.append(
@@ -455,6 +667,64 @@ def infer_category(
     return ExtractedField[str]()
 
 
+def validate_category_evidence(
+    fields: BillFields,
+    missing_fields: list[str],
+    ambiguities: list[str],
+) -> None:
+    """Validate category-specific receipt evidence."""
+
+    def require(name: str) -> None:
+        field = getattr(fields, name)
+
+        if field.value is None:
+            if name not in missing_fields:
+                missing_fields.append(name)
+
+    category = fields.category.value
+
+    if category == "cab":
+
+        if fields.airport_travel.value is not True:
+            require("pickup_time")
+
+    elif category == "hotel":
+
+        require("check_in")
+        require("check_out")
+        require("nightly_rate")
+
+        check_in = fields.check_in.value
+        check_out = fields.check_out.value
+        nights = fields.nights.value
+
+        if check_in is not None and check_out is not None:
+
+            actual_nights = (check_out - check_in).days
+
+            if actual_nights <= 0:
+                ambiguities.append(
+                    "Hotel check-out must be after check-in"
+                )
+
+            elif (
+                nights is not None
+                and nights != actual_nights
+            ):
+                ambiguities.append(
+                    f"Hotel nights mismatch: "
+                    f"document states {nights}, "
+                    f"stay dates indicate {actual_nights}"
+                )
+
+    elif category == "train":
+
+        require("pnr")
+        require("travel_date")
+        require("route")
+
+
+
 def validate_evidence(
     fields: BillFields,
     ambiguities: list[str],
@@ -473,6 +743,11 @@ def validate_evidence(
     tax = fields.tax.value
     total = fields.amount.value
 
+    if tax is not None and tax > Decimal("0"):
+        if fields.gstin.value is None:
+            if "gstin" not in missing_fields:
+                missing_fields.append("gstin")
+
     if (
         subtotal is not None
         and tax is not None
@@ -488,6 +763,11 @@ def validate_evidence(
                 f"but document total is {total}"
             )
 
+    validate_category_evidence(
+        fields,
+        missing_fields,
+        ambiguities,
+    )
     return missing_fields
 
 

@@ -1,7 +1,7 @@
 
 """Typed schemas for document extraction and evidence validation."""
 
-from datetime import date
+from datetime import date, time
 from decimal import Decimal
 from typing import Generic, Literal, TypeVar
 
@@ -107,6 +107,68 @@ class BillFields(BaseModel):
         default_factory=ExtractedField[Decimal]
     )
 
+
+    # General supporting evidence
+
+    purpose_ref: ExtractedField[str] = Field(
+        default_factory=ExtractedField[str]
+    )
+
+    description: ExtractedField[str] = Field(
+        default_factory=ExtractedField[str]
+    )
+
+    service_charge: ExtractedField[Decimal] = Field(
+        default_factory=ExtractedField[Decimal]
+    )
+
+    # Cab-specific evidence
+
+    pickup_time: ExtractedField[time] = Field(
+        default_factory=ExtractedField[time]
+    )
+
+    route: ExtractedField[str] = Field(
+        default_factory=ExtractedField[str]
+    )
+
+    airport_travel: ExtractedField[bool] = Field(
+        default_factory=ExtractedField[bool]
+    )
+
+    # Hotel-specific evidence
+
+    check_in: ExtractedField[date] = Field(
+        default_factory=ExtractedField[date]
+    )
+
+    check_out: ExtractedField[date] = Field(
+        default_factory=ExtractedField[date]
+    )
+
+    nights: ExtractedField[int] = Field(
+        default_factory=ExtractedField[int]
+    )
+
+    nightly_rate: ExtractedField[Decimal] = Field(
+        default_factory=ExtractedField[Decimal]
+    )
+
+    prior_approval_ref: ExtractedField[str] = Field(
+        default_factory=ExtractedField[str]
+    )
+
+    # Train-specific evidence
+
+    pnr: ExtractedField[str] = Field(
+        default_factory=ExtractedField[str]
+    )
+
+    travel_date: ExtractedField[date] = Field(
+        default_factory=ExtractedField[date]
+    )
+
+
     line_items: list[LineItem] = Field(default_factory=list)
 
 
@@ -123,7 +185,7 @@ class ExtractionResult(BaseModel):
     ambiguities: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
 
-    extraction_version: str = "extractor-v1"
+    extraction_version: str = "extractor-v2"
 
     @property
     def needs_more_info(self) -> bool:
