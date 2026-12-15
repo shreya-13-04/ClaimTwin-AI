@@ -168,8 +168,13 @@ def get_claim_decision_engine() -> Optional[ClaimDecisionEngineProtocol]:
 
 
 def get_twin_compliance_evaluator() -> Optional[ComplianceEvaluatorProtocol]:
-    """Return the Milestone 5 evaluator adapter for Twin simulations, or None for preview."""
-    return None
+    """Provide the deterministic M5 evaluator for Twin simulations."""
+
+    from backend.app.twin.milestone5_adapter import (
+        Milestone5TwinEvaluator,
+    )
+
+    return Milestone5TwinEvaluator()
 
 
 def get_twin_simulator(

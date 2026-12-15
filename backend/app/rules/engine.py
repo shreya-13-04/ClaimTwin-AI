@@ -21,6 +21,9 @@ def evaluate_claim(
     db,
     extraction,
     approval_statuses=None,
+    *,
+    duplicate_provider=None,
+    meal_total_provider=None,
 ):
     context = extraction.claim_context
     policy = load_policy(context.policy_version)
@@ -87,7 +90,10 @@ def evaluate_claim(
                     )
                 )
 
-        duplicate = detect_duplicate(db, item)
+        if duplicate_provider is not None:
+            duplicate = duplicate_provider(item)
+        else:
+            duplicate = detect_duplicate(db, item)
 
         if duplicate:
             record(*duplicate)
@@ -164,12 +170,19 @@ def evaluate_claim(
                 )
 
         for bill_date, current_total in daily_meals.items():
-            other_total = get_other_daily_meal_total(
-                db,
-                context.employee_uuid,
-                bill_date,
-                context.claim_uuid,
-            )
+            if meal_total_provider is not None:
+                other_total = meal_total_provider(
+                    context.employee_uuid,
+                    bill_date,
+                    context.claim_uuid,
+                )
+            else:
+                other_total = get_other_daily_meal_total(
+                    db,
+                    context.employee_uuid,
+                    bill_date,
+                    context.claim_uuid,
+                )
 
             combined = current_total + other_total
 
