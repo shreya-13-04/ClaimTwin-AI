@@ -121,3 +121,11 @@ measured classification accuracy.
 - Development evaluation is not sealed-set evaluation.
 - No calibrated decision confidence score is produced.
 - Batch results use the initial ledger state.
+
+## Optional LLM-powered explanations
+
+Groq-hosted GPT-OSS 20B provides policy-grounded explanations
+without changing deterministic decisions or financial records.
+
+See [LLM integration](llm-integration.md) for configuration,
+service interfaces, safety controls, tests and limitations.
