@@ -4,6 +4,7 @@
 from pathlib import Path
 
 from .fields import extract_fields
+from .line_items import extract_line_items
 from .ocr import OCRAdapter, OCRUnavailableError
 from .parser import parse_document
 from .schemas import DocumentPage, ExtractionResult
@@ -21,6 +22,8 @@ def extract_bill(
     path = Path(file_path)
 
     document = parse_document(path)
+
+    # Optional OCR fallback for unreadable pages.
 
     for index, page in enumerate(document.pages):
 
@@ -49,10 +52,13 @@ def extract_bill(
             )
 
         else:
+
             document.warnings.append(
                 f"OCR returned no text for "
                 f"page {page.page_number}"
             )
+
+    # Extract general and category-specific fields.
 
     result = extract_fields(
         document,
@@ -60,9 +66,24 @@ def extract_bill(
         bill_code=bill_code or path.stem,
     )
 
+    # Extract explicitly itemized receipt rows.
+
+    items, item_ambiguities = extract_line_items(
+        document
+    )
+
+    result.fields.line_items = items
+
+    result.ambiguities.extend(
+        item_ambiguities
+    )
+
+    # Flag any remaining unreadable pages.
+
     for page in document.pages:
 
         if not page.text.strip():
+
             result.ambiguities.append(
                 f"Unreadable document page: "
                 f"{page.page_number}"

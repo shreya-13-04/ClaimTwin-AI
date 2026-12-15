@@ -49,7 +49,7 @@ FIELD_PATTERNS = {
         r"^[ \t]*Purpose Ref[ \t]*:[ \t]*([^\r\n]+)$",
     ],
     "description": [
-        r"^[ \t]*(?:Description|Item)[ \t]*:[ \t]*([^\r\n]+)$",
+        r"^[ \t]*(?:Description|Item)[ \t]*:[ \t]*([^|\r\n]+)$",
     ],
     "service_charge": [
         r"^[ \t]*Service Charge(?:[ \t]*\([^)\r\n]+\))?[ \t]*:[ \t]*([^\r\n]+)$",
@@ -467,8 +467,8 @@ def extract_field(
                 try:
                     value = normalize_field(name, raw_value)
 
-                
-                
+
+
                 except ValueError as exc:
                     warnings.append(
                         f"Invalid {name} on page "

@@ -60,12 +60,41 @@ class ExtractedField(BaseModel, Generic[T]):
 
 
 class LineItem(BaseModel):
-    """An optional item appearing on a receipt."""
+    """An item extracted from explicit receipt evidence."""
 
     description: str
-    quantity: Decimal | None = None
-    unit_price: Decimal | None = None
-    amount: Decimal | None = None
+
+    quantity: Decimal | None = Field(
+        default=None,
+        gt=0,
+    )
+
+    unit_price: Decimal | None = Field(
+        default=None,
+        ge=0,
+    )
+
+    amount: Decimal | None = Field(
+        default=None,
+        ge=0,
+    )
+
+    confidence: float = Field(
+        default=0.0,
+        ge=0.0,
+        le=1.0,
+    )
+
+    source_file: str | None = None
+
+    source_page: int | None = Field(
+        default=None,
+        ge=1,
+    )
+
+    source_text: str | None = None
+
+    method: ExtractionMethod = "not_found"
 
 
 class BillFields(BaseModel):
@@ -185,7 +214,7 @@ class ExtractionResult(BaseModel):
     ambiguities: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
 
-    extraction_version: str = "extractor-v2"
+    extraction_version: str = "extractor-v3"
 
     @property
     def needs_more_info(self) -> bool:
