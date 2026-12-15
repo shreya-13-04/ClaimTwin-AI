@@ -387,7 +387,10 @@ def _render_submit_and_simulate(client: ClaimTwinApiClient) -> None:
                         parsed_amt = f"{amt_dec:.2f}"
                 except InvalidOperation:
                     validation_errors.append(f"Bill #{idx + 1} amount '{amt_str}' is not a valid decimal.")
-
+            if cat == "hotels" and parsed_amt is not None:
+                supporting_info["nightly_rate"] = str(
+                    Decimal(parsed_amt) / Decimal(int(nights))
+                )
             bills_payload.append(
                 {
                     "bill_code": f"UI-BILL-{idx + 1}",
@@ -436,6 +439,7 @@ def _render_submit_and_simulate(client: ClaimTwinApiClient) -> None:
             "travel_start_date": travel_start.isoformat(),
             "travel_end_date": travel_end.isoformat(),
             "submission_date": submission_dt.isoformat(),
+            "currency": "INR",
             "claimed_amount": claimed_amount_str.strip() or None,
             "bills": bills_payload,
         }
@@ -443,7 +447,9 @@ def _render_submit_and_simulate(client: ClaimTwinApiClient) -> None:
         if run_sim:
             try:
                 with st.spinner("Running read-only Digital Twin simulation..."):
-                    sim_result = client.simulate_claim(payload)
+                    sim_result = client.simulate_claim(
+                        {**payload, "currency": "INR"}
+                    )
                 st.session_state["last_simulation"] = sim_result
             except ApiClientError as exc:
                 _render_api_error(exc, "Simulation")
