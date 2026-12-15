@@ -234,7 +234,7 @@ def _render_simulation_results(sim: dict[str, Any]) -> None:
                 }
             )
         comp_df = pd.DataFrame(chart_rows).set_index("Category")
-        st.bar_chart(comp_df)
+        st.bar_chart(comp_df, stack=False)
 
     # Policy Limits & Remaining Allowance
     c1, c2 = st.columns(2)
