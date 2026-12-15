@@ -155,12 +155,16 @@ def get_readonly_twin_session() -> Generator[Session, None, None]:
 
 def get_bill_extractor() -> Optional[BillExtractorProtocol]:
     """Return the Milestone 4 bill extractor implementation, or None if unavailable."""
-    return None
+    from backend.app.api.integration import Milestone4Extractor
+
+    return Milestone4Extractor()
 
 
 def get_claim_decision_engine() -> Optional[ClaimDecisionEngineProtocol]:
     """Return the Milestone 5 deterministic decision engine, or None if unavailable."""
-    return None
+    from backend.app.api.integration import Milestone5Engine
+
+    return Milestone5Engine()
 
 
 def get_twin_compliance_evaluator() -> Optional[ComplianceEvaluatorProtocol]:

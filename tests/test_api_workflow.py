@@ -313,6 +313,9 @@ def test_document_upload_validation_and_preservation(api_env) -> None:
     assert up_body["original_filename"] == "receipt_01.txt"
     stored_path = upload_dir / up_body["relative_path"]
     assert stored_path.exists()
+    from backend.app.api.dependencies import get_bill_extractor
+
+    client.app.dependency_overrides[get_bill_extractor] = lambda: None
 
     # Uploading a valid PDF to /extract while M4 is unavailable preserves the PDF and returns 503
     extract_503 = client.post(
@@ -525,7 +528,10 @@ def test_mock_milestone4_and_milestone5_adapters_separate_from_real_integration(
     """Verify pluggable Milestone 4/5 adapter contracts using explicit mock test doubles."""
     client, app, _SessionFactory, emp, _upload_dir = api_env
 
-    # Without overrides, /evaluate returns explicit 503
+    # Explicitly simulate an unavailable M5 adapter
+    from backend.app.api.dependencies import get_claim_decision_engine
+
+    app.dependency_overrides[get_claim_decision_engine] = lambda: None
     claim_res = client.post(
         "/api/v1/claims",
         json={
