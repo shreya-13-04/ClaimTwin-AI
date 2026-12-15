@@ -23,6 +23,7 @@ data/generated/
 data/synthetic/historical/
 data/sealed/labels/
 data/sealed/predictions/
+data/uploads/
 *.db
 
 # OS
