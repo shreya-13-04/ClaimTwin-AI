@@ -214,7 +214,7 @@ class ExtractionResult(BaseModel):
     ambiguities: list[str] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
 
-    extraction_version: str = "extractor-v3"
+    extraction_version: str = "extractor-v4"
 
     @property
     def needs_more_info(self) -> bool:

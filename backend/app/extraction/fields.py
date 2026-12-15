@@ -532,46 +532,58 @@ def extract_field(
     return candidates[0]
 
 
+
 def extract_currency(
     document: ParsedDocument,
     fields: BillFields,
     ambiguities: list[str],
 ) -> ExtractedField:
-    """Identify currency from monetary evidence."""
-
-    if fields.currency.value is not None:
-        return fields.currency
+    """Identify currency and detect conflicting evidence."""
 
     candidates = []
+
+    if fields.currency.value is not None:
+        candidates.append(fields.currency)
 
     for field in (
         fields.amount,
         fields.subtotal,
         fields.tax,
+        fields.service_charge,
+        fields.nightly_rate,
     ):
 
         if not field.source_text:
             continue
 
         text = field.source_text
-
         currencies = []
 
         if "₹" in text or re.search(
-            r"\b(?:INR|RS\.?)\b", text, re.IGNORECASE
+            r"\b(?:INR|RS)\b",
+            text,
+            re.IGNORECASE,
         ):
             currencies.append("INR")
 
-        if re.search(r"\bUSD\b", text, re.IGNORECASE):
+        if re.search(
+            r"\bUSD\b",
+            text,
+            re.IGNORECASE,
+        ):
             currencies.append("USD")
 
         if "€" in text or re.search(
-            r"\bEUR\b", text, re.IGNORECASE
+            r"\bEUR\b",
+            text,
+            re.IGNORECASE,
         ):
             currencies.append("EUR")
 
         if "£" in text or re.search(
-            r"\bGBP\b", text, re.IGNORECASE
+            r"\bGBP\b",
+            text,
+            re.IGNORECASE,
         ):
             currencies.append("GBP")
 
@@ -587,16 +599,31 @@ def extract_currency(
                 )
             )
 
-    unique_values = {item.value for item in candidates}
+    unique_values = {
+        item.value for item in candidates
+    }
 
-    if len(unique_values) > 1:
-        ambiguities.append("Conflicting currencies detected")
+    existing_conflict = any(
+        message.startswith(
+            "Conflicting values for currency"
+        )
+        for message in ambiguities
+    )
+
+    if len(unique_values) > 1 or existing_conflict:
+
+        ambiguities.append(
+            "Conflicting currencies detected: "
+            + ", ".join(sorted(unique_values))
+        )
+
         return ExtractedField()
 
     if candidates:
         return candidates[0]
 
     return ExtractedField()
+
 
 
 def infer_category(
@@ -743,10 +770,22 @@ def validate_evidence(
     tax = fields.tax.value
     total = fields.amount.value
 
-    if tax is not None and tax > Decimal("0"):
-        if fields.gstin.value is None:
+    gstin = fields.gstin.value
+
+    if tax is not None:
+        if gstin is None:
             if "gstin" not in missing_fields:
                 missing_fields.append("gstin")
+
+    if gstin is not None:
+        if not re.fullmatch(
+            r"[0-9]{2}[A-Z]{5}[0-9]{4}"
+            r"[A-Z][1-9A-Z]Z[0-9A-Z]",
+            gstin,
+        ):
+            ambiguities.append(
+                f"Invalid GSTIN format: {gstin}"
+            )
 
     if (
         subtotal is not None

@@ -79,7 +79,8 @@ def load_claim_context(
     path = Path(file_path)
 
     payload = json.loads(
-        path.read_text(encoding="utf-8-sig")
+        path.read_text(encoding="utf-8-sig"),
+        parse_float=Decimal,
     )
 
     context = ClaimContext.model_validate(

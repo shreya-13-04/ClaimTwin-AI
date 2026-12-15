@@ -414,3 +414,58 @@ def test_document_path_escape_rejected(tmp_path):
         match="Document path escapes",
     ):
         extract_claim(claim_file, root)
+
+
+def test_claim_receipt_currency_mismatch(tmp_path):
+
+    claim_file, root = make_claim(
+        tmp_path,
+        receipts=[
+            "Vendor: Test Restaurant\n"
+            "Bill Number: INV-001\n"
+            "Date: 2026-10-07\n"
+            "Category: meals\n"
+            "Total: USD 100.00\n"
+        ],
+    )
+
+    result = extract_claim(claim_file, root)
+
+    assert result.extracted_total is None
+    assert result.needs_more_info is True
+
+    assert any(
+        "conflicts with claim currency" in message
+        for message in result.ambiguities
+    )
+
+
+def test_mixed_currency_multi_bill_claim(tmp_path):
+
+    claim_file, root = make_claim(
+        tmp_path,
+        claimed_amount="200.00",
+        receipts=[
+            "Vendor: Restaurant A\n"
+            "Bill Number: INV-001\n"
+            "Date: 2026-10-07\n"
+            "Category: meals\n"
+            "Total: INR 100.00\n",
+
+            "Vendor: Restaurant B\n"
+            "Bill Number: INV-002\n"
+            "Date: 2026-10-07\n"
+            "Category: meals\n"
+            "Total: USD 100.00\n",
+        ],
+    )
+
+    result = extract_claim(claim_file, root)
+
+    assert result.extracted_total is None
+    assert result.needs_more_info is True
+
+    assert any(
+        "Multiple receipt currencies" in message
+        for message in result.ambiguities
+    )

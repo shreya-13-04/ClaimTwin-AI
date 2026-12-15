@@ -2,7 +2,7 @@
 """High-level document extraction service."""
 
 from pathlib import Path
-
+from decimal import Decimal
 from .fields import extract_fields
 from .line_items import extract_line_items
 from .ocr import OCRAdapter, OCRUnavailableError
@@ -77,6 +77,32 @@ def extract_bill(
     result.ambiguities.extend(
         item_ambiguities
     )
+    subtotal = result.fields.subtotal.value
+
+    if (
+        items
+        and not item_ambiguities
+        and subtotal is not None
+        and all(
+            item.amount is not None
+            for item in items
+        )
+    ):
+
+        item_total = sum(
+            (item.amount for item in items),
+            Decimal("0.00"),
+        )
+
+        if abs(
+            item_total - subtotal
+        ) > Decimal("0.01"):
+
+            result.ambiguities.append(
+                f"Line item subtotal mismatch: "
+                f"items total {item_total}, "
+                f"document subtotal {subtotal}"
+            )
 
     # Flag any remaining unreadable pages.
 

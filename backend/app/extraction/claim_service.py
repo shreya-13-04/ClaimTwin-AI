@@ -73,7 +73,7 @@ class ClaimExtractionResult(BaseModel):
         default_factory=list
     )
 
-    extraction_version: str = "claim-extractor-v1"
+    extraction_version: str = "claim-extractor-v2"
 
     @property
     def needs_more_info(self) -> bool:
@@ -227,14 +227,70 @@ def extract_claim(
     if not claim.trip_purpose or not claim.trip_purpose.strip():
         missing_fields.append("trip_purpose")
 
+
     amounts = [
         result.extraction.fields.amount.value
         for result in results
     ]
 
+    receipt_currencies = [
+        result.extraction.fields.currency.value
+        for result in results
+    ]
+
+    declared_currency = (
+        claim.currency.strip().upper()
+        if claim.currency
+        else None
+    )
+
+    known_currencies = {
+        currency
+        for currency in receipt_currencies
+        if currency is not None
+    }
+
+    currency_conflict = False
+
+    if declared_currency is None:
+        missing_fields.append("currency")
+
+    if any(
+        currency is None
+        for currency in receipt_currencies
+    ):
+        ambiguities.append(
+            "One or more receipt currencies "
+            "could not be established"
+        )
+        currency_conflict = True
+
+    if len(known_currencies) > 1:
+        ambiguities.append(
+            "Multiple receipt currencies detected: "
+            + ", ".join(sorted(known_currencies))
+        )
+        currency_conflict = True
+
+    if declared_currency is not None:
+        for currency in sorted(known_currencies):
+            if currency != declared_currency:
+                ambiguities.append(
+                    f"Receipt currency {currency} "
+                    f"conflicts with claim currency "
+                    f"{declared_currency}"
+                )
+                currency_conflict = True
+
     extracted_total = None
 
-    if all(amount is not None for amount in amounts):
+    if (
+        not currency_conflict
+        and all(
+            amount is not None
+            for amount in amounts
+        )
+    ):
         extracted_total = sum(
             amounts,
             Decimal("0.00"),
@@ -243,7 +299,10 @@ def extract_claim(
     if claim.claimed_amount is None:
         missing_fields.append("claimed_amount")
 
-    elif extracted_total is not None:
+    elif (
+        extracted_total is not None
+        and declared_currency is not None
+    ):
 
         if abs(
             claim.claimed_amount - extracted_total
@@ -254,6 +313,8 @@ def extract_claim(
                 f"does not match extracted receipt "
                 f"total {extracted_total}"
             )
+
+
 
     return ClaimExtractionResult(
         claim_context=claim,

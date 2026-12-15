@@ -109,7 +109,7 @@ Total: INR 105.00
     assert result.fields.amount.source_file == "receipt.txt"
     assert result.fields.amount.method == "text"
     assert result.fields.amount.source_text
-    assert result.extraction_version == "extractor-v3"
+    assert result.extraction_version == "extractor-v4"
     assert not result.needs_more_info
 
 
